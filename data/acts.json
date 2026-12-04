@@ -1,29 +1,567 @@
 {
- "generated_at": "2026-12-03T06:00:05+00:00",
+ "generated_at": "2026-12-04T06:00:04+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2622,
- "new_this_run": 0,
+ "total": 2654,
+ "new_this_run": 32,
  "pages_scanned": 6,
  "categories": {
-  "Altele": 239,
-  "Educație și cercetare": 415,
-  "Fiscalitate și buget": 192,
-  "Energie și mediu": 378,
-  "Administrație publică": 348,
-  "Sănătate": 106,
-  "Protecție socială și pensii": 52,
-  "Economie, IMM și comerț": 191,
+  "Altele": 244,
+  "Fiscalitate și buget": 201,
+  "Agricultură și dezvoltare rurală": 83,
+  "Administrație publică": 349,
+  "Economie, IMM și comerț": 192,
+  "Protecție socială și pensii": 53,
+  "Justiție și afaceri interne": 320,
+  "Energie și mediu": 380,
+  "Educație și cercetare": 416,
+  "Sănătate": 111,
   "Transporturi și infrastructură": 153,
-  "Justiție și afaceri interne": 316,
   "Muncă și dialog social": 41,
   "Digitalizare și comunicații": 27,
   "Afaceri externe și UE": 23,
   "Economie socială": 10,
   "Apărare și securitate națională": 19,
-  "Agricultură și dezvoltare rurală": 80,
   "Cultură, culte și sport": 32
  },
  "acts": [
+  {
+   "id": "317015",
+   "tip": "RECTIFICARE",
+   "numar": "45",
+   "data_act": "2026-11-24",
+   "titlu": "RECTIFICARE nr. 45 din 24 noiembrie 2026",
+   "descriere": "referitoare la Ordonanţa de urgenţă a Guvernului nr. 45/2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317014",
+   "tip": "ORDIN",
+   "numar": "1667",
+   "data_act": "2026-12-02",
+   "titlu": "ORDIN nr. 1.667 din 2 decembrie 2026",
+   "descriere": "privind revocarea măsurii blocării fondurilor şi resurselor economice deţinute de Societatea ARTROM STEEL TUBES - S.A. (fostă TMK ARTROM - S.A.)",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317013",
+   "tip": "ORDIN",
+   "numar": "1666",
+   "data_act": "2026-12-02",
+   "titlu": "ORDIN nr. 1.666 din 2 decembrie 2026",
+   "descriere": "privind revocarea măsurii blocării fondurilor şi resurselor economice deţinute de entitatea ARTROM INVESTMENT GmbH (fostă TMK EUROPE GMBH)",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317012",
+   "tip": "ORDIN",
+   "numar": "1216",
+   "data_act": "2026-11-26",
+   "titlu": "ORDIN nr. 1.216 din 26 noiembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli modificat pe anul 2026 al Autorităţii de Investigaţii şi Analiză pentru Siguranţa Aviaţiei Civile",
+   "emitenti": [
+    "Ministerul Transporturilor și Infrastructurii"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317011",
+   "tip": "ORDIN",
+   "numar": "319",
+   "data_act": "2026-11-18",
+   "titlu": "ORDIN nr. 319 din 18 noiembrie 2026",
+   "descriere": "pentru aprobarea Ghidului solicitantului aferent acţiunii 2.1.1 - Investiţii în acvacultură, versiunea 3",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317010",
+   "tip": "DECIZIE",
+   "numar": "517",
+   "data_act": "2026-12-03",
+   "titlu": "DECIZIE nr. 517 din 3 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Antonia Obreja a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Agenţiei pentru Monitorizarea şi Evaluarea Performanţelor Întreprinderilor Publice",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317009",
+   "tip": "HOTARARE",
+   "numar": "1004",
+   "data_act": "2026-11-26",
+   "titlu": "HOTĂRÂRE nr. 1.004 din 26 noiembrie 2026",
+   "descriere": "privind aprobarea sistării execuţiei obiectivului de investiţii \"Remodelarea, consolidarea şi supraetajarea Sălii Omnia pentru conversia în Centrul Naţional al Dansului Bucureşti\", precum şi pentru actualizarea valorii de inventar a unui imobil, aflat în domeniul public al statului şi în administrarea Centrului Naţional al Dansului Bucureşti, şi pentru schimbarea titularului dreptului de administrare a unor imobile",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317008",
+   "tip": "DECIZIE",
+   "numar": "329",
+   "data_act": "2026-04-16",
+   "titlu": "DECIZIA nr. 329 din 16 aprilie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 55 alin. (1) din Legea nr. 263/2010 privind sistemul unitar de pensii publice",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [
+    "pensii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317007",
+   "tip": "DECIZIE",
+   "numar": "10",
+   "data_act": "2026-10-12",
+   "titlu": "DECIZIA nr. 10 din 12 octombrie 2026",
+   "descriere": "referitoare la interpretarea şi aplicarea unitară a dispoziţiilor art. 20 alin. (2) lit. a) din Legea nr. 140/2022 , prin raportare la art. 20 alin. (1) şi alin. (3 )-( 5) din acelaşi act normativ şi la art. 168 alin. (3) din Codul civil",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317006",
+   "tip": "DECIZIE",
+   "numar": "603",
+   "data_act": "2026-11-23",
+   "titlu": "DECIZIE nr. 603 din 23 noiembrie 2026",
+   "descriere": "privind cuantumul tarifului de utilizare a resurselor de numerotaţie, aferent anului 2027",
+   "emitenti": [
+    "Autoritatea Națională pentru Administrare și Reglementare în Comunicații"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317005",
+   "tip": "ORDIN",
+   "numar": "2363",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 2.363 din 24 noiembrie 2026",
+   "descriere": "pentru modificarea Regulamentului privind atribuirea în gestiune a faunei cinegetice, aprobat prin Ordinul ministrului mediului, apelor şi pădurilor nr. 2.020/2016",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317004",
+   "tip": "ORDIN",
+   "numar": "777",
+   "data_act": "2026-12-02",
+   "titlu": "ORDIN nr. 777 din 2 decembrie 2026",
+   "descriere": "pentru reînnoirea delegării atribuţiei privind organizarea programelor de formare continuă",
+   "emitenti": [
+    "Autoritatea pentru Supravegherea Publică a Activității de Audit Statutar"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317003",
+   "tip": "ORDIN",
+   "numar": "776",
+   "data_act": "2026-12-02",
+   "titlu": "ORDIN nr. 776 din 2 decembrie 2026",
+   "descriere": "pentru reînnoirea delegării atribuţiei privind organizarea examenului de competenţă profesională",
+   "emitenti": [
+    "Autoritatea pentru Supravegherea Publică a Activității de Audit Statutar"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317002",
+   "tip": "ORDIN",
+   "numar": "468",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 468 din 24 noiembrie 2026",
+   "descriere": "pentru completarea Ordinului ministrului sănătăţii nr. 1.124/2026 pentru aprobarea listei unităţilor sanitare publice nominalizate să desfăşoare AP-ROBOTICĂ în condiţiile prevăzute de Ordinul ministrului sănătăţii nr. 991/2026 privind aprobarea modului de administrare, finanţare şi implementare a acţiunilor prioritare pentru asigurarea tratamentului, monitorizării şi îngrijirii pacienţilor care beneficiază de chirurgie robotică - \"AP-ROBOTICĂ\"",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": true
+  },
+  {
+   "id": "317001",
+   "tip": "ORDIN",
+   "numar": "411",
+   "data_act": "2026-11-23",
+   "titlu": "ORDIN nr. 411 din 23 noiembrie 2026",
+   "descriere": "pentru completarea Ordinului ministrului sănătăţii nr. 448/2015 privind aprobarea modului de administrare, finanţare şi implementare a acţiunilor prioritare pentru profilaxia morţii subite cardiace de cauză aritmică prin implantarea de defibrilatoare cardiace interne",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": true
+  },
+  {
+   "id": "317000",
+   "tip": "ORDIN",
+   "numar": "305",
+   "data_act": "2026-11-12",
+   "titlu": "ORDIN nr. 305 din 12 noiembrie 2026",
+   "descriere": "privind aprobarea Regulamentului de organizare şi funcţionare al Institutului Naţional de Geriatrie şi Gerontologie \"Ana Aslan\"",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316999",
+   "tip": "ORDIN",
+   "numar": "2372",
+   "data_act": "2026-11-26",
+   "titlu": "ORDIN nr. 2.372 din 26 noiembrie 2026",
+   "descriere": "pentru modificarea anexelor nr. 3 - 5 la Ordinul ministrului mediului, apelor şi pădurilor nr. 1.394/2026 privind aprobarea cotelor de recoltă pentru unele specii de faună de interes cinegetic, la care vânătoarea este permisă, pentru perioada iulie 2026-14 mai 2027",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316998",
+   "tip": "ORDIN",
+   "numar": "470",
+   "data_act": "2026-11-25",
+   "titlu": "ORDIN nr. 470 din 25 noiembrie 2026",
+   "descriere": "pentru completarea Ordinului ministrului sănătăţii nr. 6/2020 privind aprobarea modului de administrare, finanţare şi implementare a acţiunilor prioritare pentru tratamentul pacienţilor cu infarct miocardic acut",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": true
+  },
+  {
+   "id": "316997",
+   "tip": "ORDIN",
+   "numar": "440",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 440 din 24 noiembrie 2026",
+   "descriere": "pentru modificarea şi completarea anexei nr. 1 la Ordinul ministrului sănătăţii nr. 477/2009 privind înfiinţarea Registrului Naţional de Transplant, desemnarea persoanelor responsabile cu gestionarea datelor din Registrul Naţional de Transplant din cadrul unităţilor sanitare acreditate pentru efectuarea de transplant de organe, ţesuturi şi celule de origine umană în scop terapeutic şi stabilirea datelor necesare înregistrării unei persoane pentru atribuirea codului unic de înregistrare la Agenţia Naţională de Transplant",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": true
+  },
+  {
+   "id": "316996",
+   "tip": "ORDIN",
+   "numar": "321",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 321 din 24 noiembrie 2026",
+   "descriere": "pentru aprobarea transmiterii unor bunuri din infrastructura secundară de irigaţii aparţinând domeniului privat al statului, aflată în administrarea Agenţiei Naţionale de Îmbunătăţiri Funciare şi situată pe teritoriul Organizaţiei utilizatorilor de apă pentru irigaţii Fântâna Banului din judeţul Dolj, în proprietatea acestei organizaţii",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316995",
+   "tip": "ORDIN",
+   "numar": "320",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 320 din 24 noiembrie 2026",
+   "descriere": "pentru aprobarea transmiterii unor bunuri din infrastructura secundară de irigaţii aparţinând domeniului privat al statului, aflată în administrarea Agenţiei Naţionale de Îmbunătăţiri Funciare şi situată pe teritoriul Organizaţiei utilizatorilor de apă pentru irigaţii SPP45A1 Valea Gerului din judeţul Galaţi, în proprietatea acestei organizaţii",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316994",
+   "tip": "DECIZIE",
+   "numar": "327",
+   "data_act": "2026-04-16",
+   "titlu": "DECIZIA nr. 327 din 16 aprilie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 31 alin. (1) lit. b) şi ale art. 36 alin. (1) lit. b) şi d) din Legea nr. 218/2002 privind organizarea şi funcţionarea Poliţiei Române",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316993",
+   "tip": "DECIZIE",
+   "numar": "198",
+   "data_act": "2026-03-05",
+   "titlu": "DECIZIA nr. 198 din 5 martie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 7 alin. (2) din Legea nr. 39/2003 privind prevenirea şi combaterea criminalităţii organizate, în interpretarea dată prin Decizia nr. 75 din 4 noiembrie 2021 , pronunţată de Înalta Curte de Casaţie şi Justiţie - Completul pentru dezlegarea unor chestiuni de drept în materie penală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316992",
+   "tip": "DECRET",
+   "numar": "918",
+   "data_act": "2026-12-02",
+   "titlu": "DECRET nr. 918 din 2 decembrie 2026",
+   "descriere": "privind acordarea gradului de general de brigadă cu o stea, în retragere, unui colonel, în retragere, din Ministerul Afacerilor Interne",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316991",
+   "tip": "DECRET",
+   "numar": "917",
+   "data_act": "2026-12-02",
+   "titlu": "DECRET nr. 917 din 2 decembrie 2026",
+   "descriere": "privind acordarea gradului de general de brigadă cu o stea, în retragere, unui colonel, în retragere, din Ministerul Afacerilor Interne",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "994",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316378",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-02",
+   "titlu": "COMUNICAT din 2 decembrie 2026",
+   "descriere": "privind adaptarea contractului de credit în etapa executării silite – mecanism de reechilibrare contractuală în temeiul Legii nr. 77/2016",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
   {
    "id": "316990",
    "tip": "DECIZIE",
@@ -320,6 +858,126 @@
     "pensii"
    ],
    "first_seen": "2026-12-02",
+   "are_text": false
+  },
+  {
+   "id": "316976",
+   "tip": "ANEXA",
+   "numar": "",
+   "data_act": "2026-11-25",
+   "titlu": "ANEXE din 25 noiembrie 2026",
+   "descriere": "referitoare la modelul şi conţinutul unor formulare",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "991",
+   "data_publicare": "2026-11-27",
+   "data_vigoare": "2026-11-27",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316975",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-11-25",
+   "titlu": "PROCEDURA din 25 noiembrie 2026",
+   "descriere": "de scoatere din evidenţa contribuabililor/plătitorilor declaraţi inactivi a contribuabililor/plătitorilor radiaţi",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "991",
+   "data_publicare": "2026-11-27",
+   "data_vigoare": "2026-11-27",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316974",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-11-25",
+   "titlu": "PROCEDURA din 25 noiembrie 2026",
+   "descriere": "de organizare a Registrului contribuabililor/plătitorilor inactivi/reactivaţi",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "991",
+   "data_publicare": "2026-11-27",
+   "data_vigoare": "2026-11-27",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316973",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-11-25",
+   "titlu": "PROCEDURA din 25 noiembrie 2026",
+   "descriere": "de îndreptare a erorilor",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "991",
+   "data_publicare": "2026-11-27",
+   "data_vigoare": "2026-11-27",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316972",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-11-25",
+   "titlu": "PROCEDURA din 25 noiembrie 2026",
+   "descriere": "de reactivare a contribuabililor/plătitorilor declaraţi inactivi fiscal",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "991",
+   "data_publicare": "2026-11-27",
+   "data_vigoare": "2026-11-27",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "316971",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-11-25",
+   "titlu": "PROCEDURĂ din 25 noiembrie 2026",
+   "descriere": "privind declararea ca inactivi a contribuabililor/plătitorilor, potrivit art. 92 alin. (1) şi alin. (1^2) din Codul de procedură fiscală",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "991",
+   "data_publicare": "2026-11-27",
+   "data_vigoare": "2026-11-27",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
    "are_text": false
   },
   {

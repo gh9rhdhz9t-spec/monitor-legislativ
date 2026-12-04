@@ -6859,3 +6859,67 @@ Cele mai relevante acte din aceasta rulare:
   [8] Fiscalitate și buget — ORDIN nr. 685 din 29 mai 2026
   [8] Muncă și dialog social — DECIZIA nr. 40 din 9 martie 2026
 dist/radar-legislativ.html — 1200 acte, 161 cu text integral, 3.96 MB
+[2026-12-03 08:03:51] Gata: 0 acte noi, 2622 în total. Artefactul poate fi republicat.
+[2026-12-03 08:03:51] Date noi publicate pe GitHub; rutina din cloud le va prelua.
+[2026-12-03 16:00:05] ── pornesc actualizarea ──
+  ! nu am putut initializa sesiunea: <urlopen error timed out>
+  ! <urlopen error timed out> (incercarea 1/5), reincerc in 5s
+  ! <urlopen error timed out> (incercarea 2/5), reincerc in 10s
+  ! nu am putut initializa sesiunea: <urlopen error timed out>
+  ! <urlopen error timed out> (incercarea 3/5), reincerc in 20s
+  ! <urlopen error timed out> (incercarea 4/5), reincerc in 40s
+  ! <urlopen error timed out> (incercarea 5/5), reincerc in 60s
+Baza existenta: 2622 acte
+→ pagina 1/6
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: <urlopen error timed out>
+[2026-12-03 16:09:21] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-03 16:09:21] Colectarea a eșuat (cod 1).
+[2026-12-04 08:00:03] ── pornesc actualizarea ──
+Baza existenta: 2622 acte
+→ pagina 1/6
+  · sesiune initializata (1 cookie-uri)
+  50 acte (total unic: 50)
+→ pagina 2/6
+  40 acte (total unic: 90)
+→ pagina 3/6
+  50 acte (total unic: 140)
+→ pagina 4/6
+  50 acte (total unic: 190)
+→ pagina 5/6
+  48 acte (total unic: 238)
+→ pagina 6/6
+  50 acte (total unic: 288)
+
+Text integral: 4 de descarcat (0 in coada)
+  · sesiune initializata (1 cookie-uri)
+  ✓ ORDIN 468
+  ✓ ORDIN 411
+  ✓ ORDIN 470
+  ✓ ORDIN 440
+Text integral disponibil pentru 451 acte (0 fisiere eliminate)
+
+2654 acte in baza (32 noi, 0 eliminate prin retentie)
+
+Cele mai relevante acte din aceasta rulare:
+  [8] Muncă și dialog social — DECIZIA nr. 92 din 12 octombrie 2026
+  [10] Muncă și dialog social — ORDIN nr. 1.018 din 6 noiembrie 2026
+  [8] Protecție socială și pensii — ORDIN nr. 1.277 din 14 septembrie 2026
+  [10] Muncă și dialog social — HOTĂRÂRE nr. 726 din 11 septembrie 2026
+  [9] Protecție socială și pensii — DECIZIA nr. 182 din 26 februarie 2026
+  [8] Muncă și dialog social — DECIZIA nr. 77 din 22 iunie 2026
+  [8] Protecție socială și pensii — ANEXE din 12 august 2026
+  [8] Protecție socială și pensii — ORDIN nr. 197 din 12 august 2026
+  [8] Fiscalitate și buget — ORDIN nr. 685 din 29 mai 2026
+  [8] Muncă și dialog social — DECIZIA nr. 40 din 9 martie 2026
+dist/radar-legislativ.html — 1200 acte, 154 cu text integral, 3.91 MB
