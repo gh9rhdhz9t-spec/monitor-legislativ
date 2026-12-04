@@ -1,29 +1,283 @@
 {
- "generated_at": "2026-12-04T06:00:04+00:00",
+ "generated_at": "2026-12-04T14:00:06+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2654,
- "new_this_run": 32,
+ "total": 2666,
+ "new_this_run": 12,
  "pages_scanned": 6,
  "categories": {
-  "Altele": 244,
+  "Apărare și securitate națională": 21,
+  "Educație și cercetare": 418,
+  "Administrație publică": 351,
+  "Sănătate": 113,
+  "Protecție socială și pensii": 54,
+  "Justiție și afaceri interne": 321,
+  "Altele": 245,
+  "Agricultură și dezvoltare rurală": 84,
   "Fiscalitate și buget": 201,
-  "Agricultură și dezvoltare rurală": 83,
-  "Administrație publică": 349,
   "Economie, IMM și comerț": 192,
-  "Protecție socială și pensii": 53,
-  "Justiție și afaceri interne": 320,
   "Energie și mediu": 380,
-  "Educație și cercetare": 416,
-  "Sănătate": 111,
   "Transporturi și infrastructură": 153,
   "Muncă și dialog social": 41,
   "Digitalizare și comunicații": 27,
   "Afaceri externe și UE": 23,
   "Economie socială": 10,
-  "Apărare și securitate națională": 19,
   "Cultură, culte și sport": 32
  },
  "acts": [
+  {
+   "id": "317027",
+   "tip": "NORMA",
+   "numar": "(R)",
+   "data_act": "2015-07-28",
+   "titlu": "NORME din 28 iulie 2015",
+   "descriere": "privind organizarea şi funcţionarea sistemului de ierarhizare şi selecţie în vederea evoluţiei în carieră a cadrelor militare",
+   "emitenti": [
+    "Ministerul Apărării Naționale"
+   ],
+   "monitor_nr": "998",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Apărare și securitate națională",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317026",
+   "tip": "ORDIN",
+   "numar": "",
+   "data_act": null,
+   "titlu": "ORDIN nr. M.69 din 28 iulie 2015",
+   "descriere": "pentru aprobarea Normelor privind organizarea şi funcţionarea sistemului de ierarhizare şi selecţie în vederea evoluţiei în carieră a cadrelor militare",
+   "emitenti": [
+    "Ministerul Apărării Naționale"
+   ],
+   "monitor_nr": "998",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Apărare și securitate națională",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317025",
+   "tip": "ORDIN",
+   "numar": "6073",
+   "data_act": "2026-11-16",
+   "titlu": "ORDIN nr. 6.073 din 16 noiembrie 2026",
+   "descriere": "privind aprobarea unor programe şcolare pentru discipline opţionale incluse în oferta naţională a curriculumului la decizia elevului din oferta şcolii (CDEOŞ)",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "998",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317024",
+   "tip": "REGULAMENT",
+   "numar": "",
+   "data_act": "2026-11-20",
+   "titlu": "REGULAMENT din 20 noiembrie 2026",
+   "descriere": "privind organizarea şi desfăşurarea concursului naţional de admitere la Programul de formare specializată pentru ocuparea unei funcţii publice corespunzătoare categoriei înalţilor funcţionari publici - anul 2027",
+   "emitenti": [
+    "Ministerul Dezvoltarii, Lucrarilor Publice si Administratiei"
+   ],
+   "monitor_nr": "998",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317023",
+   "tip": "ORDIN",
+   "numar": "1467",
+   "data_act": "2026-11-20",
+   "titlu": "ORDIN nr. 1.467 din 20 noiembrie 2026",
+   "descriere": "pentru aprobarea Regulamentului privind organizarea şi desfăşurarea concursului naţional de admitere la Programul de formare specializată pentru ocuparea unei funcţii publice corespunzătoare categoriei înalţilor funcţionari publici - anul 2027",
+   "emitenti": [
+    "Ministerul Dezvoltarii, Lucrarilor Publice si Administratiei"
+   ],
+   "monitor_nr": "998",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317022",
+   "tip": "ORDIN",
+   "numar": "1020",
+   "data_act": "2026-11-09",
+   "titlu": "ORDIN nr. 1.020 din 9 noiembrie 2026",
+   "descriere": "privind modificarea anexei nr. 6 la Ordinul preşedintelui Autorităţii Naţionale Sanitare Veterinare şi pentru Siguranţa Alimentelor nr. 96/2014 privind aprobarea tarifelor aplicabile în domeniul sanitar-veterinar şi pentru siguranţa alimentelor",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "998",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317021",
+   "tip": "NORMA",
+   "numar": "19",
+   "data_act": "2026-11-13",
+   "titlu": "NORMĂ nr. 19 din 13 noiembrie 2026",
+   "descriere": "privind activitatea de marketing a furnizorilor de pensii private",
+   "emitenti": [
+    "Autoritatea de Supraveghere Financiară"
+   ],
+   "monitor_nr": "997",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2027-01-05",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 4,
+   "termeni": [
+    "pensii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": true
+  },
+  {
+   "id": "317020",
+   "tip": "DECIZIE",
+   "numar": "57",
+   "data_act": "2026-11-19",
+   "titlu": "DECIZIE nr. 57 din 19 noiembrie 2026",
+   "descriere": "privind desemnarea persoanelor împuternicite să constate şi să aplice contravenţiile prevăzute la art. 190 şi 191 din Legea nr. 8/1996 privind dreptul de autor şi drepturile conexe",
+   "emitenti": [
+    "Oficiul Român pentru Drepturile de Autor"
+   ],
+   "monitor_nr": "997",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317019",
+   "tip": "ORDIN",
+   "numar": "6074",
+   "data_act": "2026-11-16",
+   "titlu": "ORDIN nr. 6.074 din 16 noiembrie 2026",
+   "descriere": "pentru aprobarea curriculumului pentru cultura de specialitate şi pregătirea practică săptămânală din aria curriculară Tehnologii, precum şi pentru stagiile de pregătire practică - curriculum la decizia elevului din oferta şcolii (CDEOŞ), învăţământ liceal tehnologic, inclusiv dual, pentru calificarea profesională de nivel 4 al Cadrului naţional al calificărilor logistician responsabil comenzi şi calificarea profesională de nivel 3 al Cadrului naţional al calificărilor operator platformă logistică, pentru clasele IX-XII",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "997",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 5,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": true
+  },
+  {
+   "id": "317018",
+   "tip": "ORDIN",
+   "numar": "306",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 306 din 27 noiembrie 2026",
+   "descriere": "pentru modificarea şi completarea Normelor de aplicare a prevederilor Legii nr. 129/2019 pentru prevenirea şi combaterea spălării banilor şi finanţării terorismului, precum şi pentru modificarea şi completarea unor acte normative, pentru entităţile raportoare supravegheate şi controlate de Oficiul Naţional de Prevenire şi Combatere a Spălării Banilor, aprobate prin Ordinul preşedintelui Oficiului Naţional de Prevenire şi Combatere a Spălării Banilor nr. 37/2021",
+   "emitenti": [
+    "Oficiul Național de Prevenire și Combatere a Spălării Banilor"
+   ],
+   "monitor_nr": "997",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317017",
+   "tip": "HOTARARE",
+   "numar": "1003",
+   "data_act": "2026-11-26",
+   "titlu": "HOTĂRÂRE nr. 1.003 din 26 noiembrie 2026",
+   "descriere": "privind acordarea unui sprijin financiar de urgenţă în agricultură pentru compensarea creşterii preţurilor la îngrăşăminte în anul 2026, în contextul crizei din Orientul Mijlociu",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "997",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317016",
+   "tip": "REGULAMENT",
+   "numar": "",
+   "data_act": "2026-11-12",
+   "titlu": "REGULAMENT din 12 noiembrie 2026",
+   "descriere": "de organizare şi funcţionare al Institutului Naţional de Geriatrie şi Gerontologie \"Ana Aslan\"",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "995",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-04",
+   "are_text": false
+  },
   {
    "id": "317015",
    "tip": "RECTIFICARE",
