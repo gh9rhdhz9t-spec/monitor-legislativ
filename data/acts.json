@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-07T06:00:05+00:00",
+ "generated_at": "2026-12-07T14:00:06+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2666,
- "new_this_run": 0,
+ "total": 2687,
+ "new_this_run": 21,
  "pages_scanned": 6,
  "categories": {
+  "Fiscalitate și buget": 204,
+  "Transporturi și infrastructură": 154,
+  "Administrație publică": 363,
+  "Justiție și afaceri interne": 323,
+  "Energie și mediu": 383,
   "Apărare și securitate națională": 21,
   "Educație și cercetare": 418,
-  "Administrație publică": 351,
   "Sănătate": 113,
   "Protecție socială și pensii": 54,
-  "Justiție și afaceri interne": 321,
   "Altele": 245,
   "Agricultură și dezvoltare rurală": 84,
-  "Fiscalitate și buget": 201,
   "Economie, IMM și comerț": 192,
-  "Energie și mediu": 380,
-  "Transporturi și infrastructură": 153,
   "Muncă și dialog social": 41,
   "Digitalizare și comunicații": 27,
   "Afaceri externe și UE": 23,
@@ -24,6 +24,452 @@
   "Cultură, culte și sport": 32
  },
  "acts": [
+  {
+   "id": "317049",
+   "tip": "ORDIN",
+   "numar": "1674",
+   "data_act": "2026-12-03",
+   "titlu": "ORDIN nr. 1.674 din 3 decembrie 2026",
+   "descriere": "privind procedurile de agreare şi selecţie a practicienilor în insolvenţă de către Agenţia Naţională de Administrare Fiscală",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "1001",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317048",
+   "tip": "DECIZIE",
+   "numar": "526",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 526 din 4 decembrie 2026",
+   "descriere": "privind constituirea, organizarea şi stabilirea atribuţiilor Comitetului interinstituţional pentru dezvoltarea portului Constanţa",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317047",
+   "tip": "DECIZIE",
+   "numar": "525",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 525 din 4 decembrie 2026",
+   "descriere": "pentru numirea domnului Radu-Mihai Popa în funcţia de secretar de stat în cadrul Ministerului Energiei",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317046",
+   "tip": "DECIZIE",
+   "numar": "524",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 524 din 4 decembrie 2026",
+   "descriere": "privind numirea doamnei Elena Tudor în funcţia de preşedinte, cu rang de secretar de stat, al Autorităţii Naţionale pentru Protecţia Drepturilor Copilului şi Adopţie",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317045",
+   "tip": "DECIZIE",
+   "numar": "523",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 523 din 4 decembrie 2026",
+   "descriere": "privind eliberarea doamnei Raluca Rogoz din funcţia de preşedinte, cu rang de secretar de stat, al Agenţiei Naţionale pentru Achiziţii Publice",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317044",
+   "tip": "DECIZIE",
+   "numar": "522",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 522 din 4 decembrie 2026",
+   "descriere": "privind numirea domnului Dorin-Valeriu Bădulescu în funcţia de preşedinte, cu rang de secretar de stat, al Autorităţii Naţionale pentru Cetăţenie",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317043",
+   "tip": "DECIZIE",
+   "numar": "521",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 521 din 4 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Ana-Maria Alexandru-Trotea a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Mehedinţi",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317042",
+   "tip": "DECIZIE",
+   "numar": "520",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 520 din 4 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Mihaela-Otilia Aroşoaie a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Botoşani",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317041",
+   "tip": "DECIZIE",
+   "numar": "519",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 519 din 4 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Elena Novac a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Braşov",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317040",
+   "tip": "DECIZIE",
+   "numar": "267",
+   "data_act": "2026-03-19",
+   "titlu": "DECIZIA nr. 267 din 19 martie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 80 alin. (2) din Codul penal",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1000",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317039",
+   "tip": "DECIZIE",
+   "numar": "12",
+   "data_act": "2026-11-09",
+   "titlu": "DECIZIA nr. 12 din 9 noiembrie 2026",
+   "descriere": "referitoare la fapta de folosire fără drept a unui card bancar pentru efectuarea de plăţi prin terminal POS, exclusiv prin apropierea cardului în limita valorii ce nu necesită introducerea codului PIN, în concurs ideal cu infracţiunea de efectuare de operaţiuni financiare în mod fraudulos, prevăzută de art. 250 alin. (1) din Codul penal",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317038",
+   "tip": "ORDIN",
+   "numar": "1630",
+   "data_act": "2026-12-02",
+   "titlu": "ORDIN nr. 1.630 din 2 decembrie 2026",
+   "descriere": "privind prospectul de emisiune a titlurilor de stat destinate populaţiei, prin intermediul unităţilor operative ale Trezoreriei Statului şi prin subunităţile poştale din reţeaua Companiei Naţionale \"Poşta Română\" - S.A. şi în mediul online utilizând platforma ghiseul.ro, în cadrul Programului Tezaur, în perioada decembrie 2026-ianuarie 2027",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317037",
+   "tip": "DECIZIE",
+   "numar": "518",
+   "data_act": "2026-12-04",
+   "titlu": "DECIZIE nr. 518 din 4 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către domnul Cătălin Oţel a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general adjunct al Guvernului",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317036",
+   "tip": "HOTARARE",
+   "numar": "1011",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.011 din 4 decembrie 2026",
+   "descriere": "privind alocarea de sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea bugetului Serviciului Român de Informaţii pe anul 2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": true
+  },
+  {
+   "id": "317035",
+   "tip": "HOTARARE",
+   "numar": "1010",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.010 din 4 decembrie 2026",
+   "descriere": "privind alocarea unei sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru municipiul Drobeta-Turnu Severin, judeţul Mehedinţi",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": true
+  },
+  {
+   "id": "317034",
+   "tip": "HOTARARE",
+   "numar": "1009",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.009 din 4 decembrie 2026",
+   "descriere": "privind numirea domnului Stancu Marius în funcţia de subprefect al judeţului Teleorman",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317033",
+   "tip": "HOTARARE",
+   "numar": "1008",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.008 din 4 decembrie 2026",
+   "descriere": "privind numirea domnului Staicu Florin-Mihail în funcţia de subprefect al judeţului Sibiu",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317032",
+   "tip": "HOTARARE",
+   "numar": "1007",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.007 din 4 decembrie 2026",
+   "descriere": "privind numirea domnului Sârca Romeo-Constantin în funcţia de subprefect al judeţului Sălaj",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317031",
+   "tip": "HOTARARE",
+   "numar": "1006",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.006 din 4 decembrie 2026",
+   "descriere": "privind numirea doamnei Târsu Elena-Gabriela în funcţia de subprefect al judeţului Gorj",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317030",
+   "tip": "DECRET",
+   "numar": "919",
+   "data_act": "2026-12-04",
+   "titlu": "DECRET nr. 919 din 4 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru modificarea Ordonanţei de urgenţă a Guvernului nr. 5/2015 privind deşeurile de echipamente electrice şi electronice",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-07",
+   "are_text": false
+  },
+  {
+   "id": "317029",
+   "tip": "LEGE",
+   "numar": "220",
+   "data_act": "2026-12-04",
+   "titlu": "LEGE nr. 220 din 4 decembrie 2026",
+   "descriere": "pentru modificarea Ordonanţei de urgenţă a Guvernului nr. 5/2015 privind deşeurile de echipamente electrice şi electronice",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "999",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 4,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-07",
+   "are_text": true
+  },
   {
    "id": "317027",
    "tip": "NORMA",
