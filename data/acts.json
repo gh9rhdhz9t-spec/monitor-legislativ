@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-08T06:00:05+00:00",
+ "generated_at": "2026-12-08T14:00:52+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2687,
- "new_this_run": 0,
+ "total": 2729,
+ "new_this_run": 42,
  "pages_scanned": 6,
  "categories": {
+  "Altele": 255,
+  "Educație și cercetare": 428,
+  "Economie, IMM și comerț": 193,
+  "Justiție și afaceri interne": 330,
+  "Energie și mediu": 391,
+  "Sănătate": 118,
+  "Protecție socială și pensii": 55,
   "Fiscalitate și buget": 204,
   "Transporturi și infrastructură": 154,
   "Administrație publică": 363,
-  "Justiție și afaceri interne": 323,
-  "Energie și mediu": 383,
   "Apărare și securitate națională": 21,
-  "Educație și cercetare": 418,
-  "Sănătate": 113,
-  "Protecție socială și pensii": 54,
-  "Altele": 245,
   "Agricultură și dezvoltare rurală": 84,
-  "Economie, IMM și comerț": 192,
   "Muncă și dialog social": 41,
   "Digitalizare și comunicații": 27,
   "Afaceri externe și UE": 23,
@@ -24,6 +24,851 @@
   "Cultură, culte și sport": 32
  },
  "acts": [
+  {
+   "id": "317091",
+   "tip": "REGULAMENT",
+   "numar": "10",
+   "data_act": "2026-11-27",
+   "titlu": "REGULAMENT nr. 10 din 27 noiembrie 2026",
+   "descriere": "pentru modificarea şi completarea Regulamentului Autorităţii de Supraveghere Financiară nr. 16/2014 privind veniturile Autorităţii de Supraveghere Financiară",
+   "emitenti": [
+    "Autoritatea de Supraveghere Financiară"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2027-01-05",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317090",
+   "tip": "NORMA",
+   "numar": "1",
+   "data_act": "2026-12-03",
+   "titlu": "NORMĂ nr. 1 din 3 decembrie 2026",
+   "descriere": "pentru completarea Normelor Băncii Naţionale a României nr. 4/1995 privind funcţionarea pieţei monetare interbancare",
+   "emitenti": [
+    "Banca Națională a României"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317089",
+   "tip": "ORDIN",
+   "numar": "6146",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 6.146 din 27 noiembrie 2026",
+   "descriere": "privind acreditarea domeniului de studii universitare de doctorat \"Silvicultură\" din cadrul Şcolii Doctorale de Ştiinţe Inginereşti a Universităţii din Oradea",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317088",
+   "tip": "ORDIN",
+   "numar": "6145",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 6.145 din 27 noiembrie 2026",
+   "descriere": "privind acreditarea domeniului de studii universitare de doctorat \"Informatică economică\" din cadrul Şcolii Doctorale a Universităţii \"Petrol-Gaze\" din Ploieşti",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": true
+  },
+  {
+   "id": "317087",
+   "tip": "ORDIN",
+   "numar": "6149",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 6.149 din 27 noiembrie 2026",
+   "descriere": "privind completarea Listei specializărilor şi a perfecţionărilor pentru care furnizorii de formare profesională a adulţilor au dreptul să organizeze programe de formare profesională finalizate cu certificate de absolvire cu recunoaştere naţională pentru absolvenţii de studii universitare, prevăzută în anexa la Ordinul ministrului muncii şi justiţiei sociale şi al ministrului educaţiei naţionale nr. 1.151/4.115/2018",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 5,
+   "termeni": [
+    "formare profesionala",
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": true
+  },
+  {
+   "id": "317086",
+   "tip": "ORDIN",
+   "numar": "1704",
+   "data_act": "2026-11-10",
+   "titlu": "ORDIN nr. 1.704 din 10 noiembrie 2026",
+   "descriere": "privind completarea Listei specializărilor şi a perfecţionărilor pentru care furnizorii de formare profesională a adulţilor au dreptul să organizeze programe de formare profesională finalizate cu certificate de absolvire cu recunoaştere naţională pentru absolvenţii de studii universitare, prevăzută în anexa la Ordinul ministrului muncii şi justiţiei sociale şi al ministrului educaţiei naţionale nr. 1.151/4.115/2018",
+   "emitenti": [
+    "Ministerul Muncii, Familiei, Tineretului și Solidarității Sociale"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 7,
+   "termeni": [
+    "formare profesionala",
+    "ministerul muncii"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": true
+  },
+  {
+   "id": "317085",
+   "tip": "ORDIN",
+   "numar": "1517",
+   "data_act": "2026-12-02",
+   "titlu": "ORDIN nr. 1.517 din 2 decembrie 2026",
+   "descriere": "privind modificarea şi completarea anexei la Ordinul ministrului transporturilor, construcţiilor şi turismului nr. 2.319/2004 pentru aprobarea Actului constitutiv al Companiei Naţionale de Investiţii \"C.N.I.\" - S.A.",
+   "emitenti": [
+    "Ministerul Dezvoltarii, Lucrarilor Publice si Administratiei"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317084",
+   "tip": "ORDIN",
+   "numar": "1487",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 1.487 din 27 noiembrie 2026",
+   "descriere": "privind acordarea titlului de parc industrial Societăţii CTPARK ZETA - S.R.L.",
+   "emitenti": [
+    "Ministerul Dezvoltarii, Lucrarilor Publice si Administratiei"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317083",
+   "tip": "DECIZIE",
+   "numar": "266",
+   "data_act": "2026-03-19",
+   "titlu": "DECIZIA nr. 266 din 19 martie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 318 alin. (15) partea introductivă din Codul de procedură penală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317082",
+   "tip": "DECIZIE",
+   "numar": "208",
+   "data_act": "2026-03-05",
+   "titlu": "DECIZIA nr. 208 din 5 martie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 40 alin. (5) din Legea nr. 254/2013 privind executarea pedepselor şi a măsurilor privative de libertate dispuse de organele judiciare în cursul procesului penal",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1006",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317081",
+   "tip": "RECTIFICARE",
+   "numar": "",
+   "data_act": "2026-11-26",
+   "titlu": "RECTIFICARE nr. 502 din 26 noiembrie 2026",
+   "descriere": "referitoare la Decizia prim-ministrului nr. 502/2026",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317080",
+   "tip": "RAPORT",
+   "numar": "22325",
+   "data_act": "2026-11-18",
+   "titlu": "RAPORT nr. 22.325 din 18 noiembrie 2026",
+   "descriere": "privind verificarea respectării prevederilor legale privind veniturile şi cheltuielile înregistrate de Uniunea Democrată Maghiară din România, în anul 2026",
+   "emitenti": [
+    "Autoritatea Electorală Permanentă"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317079",
+   "tip": "RAPORT",
+   "numar": "19924",
+   "data_act": "2026-10-27",
+   "titlu": "RAPORT nr. 19.924 din 27 octombrie 2026",
+   "descriere": "privind rezultatul controlului efectuat de Autoritatea Electorală Permanentă la Partidul Mişcarea România Suverană",
+   "emitenti": [
+    "Autoritatea Electorală Permanentă"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317078",
+   "tip": "RAPORT",
+   "numar": "17711",
+   "data_act": "2026-10-01",
+   "titlu": "RAPORT nr. 17.711 din 1 octombrie 2026",
+   "descriere": "privind rezultatul controlului de fond efectuat de Autoritatea Electorală Permanentă la Partidul Social Democrat Unit în anul 2026",
+   "emitenti": [
+    "Autoritatea Electorală Permanentă"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317077",
+   "tip": "RAPORT",
+   "numar": "17373",
+   "data_act": "2026-09-29",
+   "titlu": "RAPORT nr. 17.373 din 29 septembrie 2026",
+   "descriere": "privind rezultatul controlului efectuat de Autoritatea Electorală Permanentă la Partidul Bunăstării Decente",
+   "emitenti": [
+    "Autoritatea Electorală Permanentă"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317076",
+   "tip": "RAPORT",
+   "numar": "15622",
+   "data_act": "2026-09-02",
+   "titlu": "RAPORT nr. 15.622 din 2 septembrie 2026",
+   "descriere": "privind rezultatul controlului efectuat de Autoritatea Electorală Permanentă la Partidul Naţional Conservator Român",
+   "emitenti": [
+    "Autoritatea Electorală Permanentă"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2026-12-08",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317075",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-11-19",
+   "titlu": "PROCEDURĂ din 19 noiembrie 2026",
+   "descriere": "de creditare a formelor de educaţie farmaceutică continuă (EFC)",
+   "emitenti": [
+    "Colegiul Farmaciștilor din România"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317074",
+   "tip": "DECIZIE",
+   "numar": "5",
+   "data_act": "2026-11-19",
+   "titlu": "DECIZIE nr. 5 din 19 noiembrie 2026",
+   "descriere": "privind aprobarea Procedurii de creditare a formelor de educaţie farmaceutică continuă (EFC) şi stabilirea numărului de credite de educaţie farmaceutică continuă pentru farmaciştii cu drept de liberă practică",
+   "emitenti": [
+    "Colegiul Farmaciștilor din România"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317073",
+   "tip": "DECIZIE",
+   "numar": "4",
+   "data_act": "2026-11-19",
+   "titlu": "DECIZIE nr. 4 din 19 noiembrie 2026",
+   "descriere": "pentru completarea Deciziei Consiliului naţional al Colegiului Farmaciştilor din România nr. 1/2018 privind aprobarea unor taxe pentru serviciile prestate de către Colegiul Farmaciştilor din România",
+   "emitenti": [
+    "Colegiul Farmaciștilor din România"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317072",
+   "tip": "DECIZIE",
+   "numar": "3",
+   "data_act": "2026-11-19",
+   "titlu": "DECIZIE nr. 3 din 19 noiembrie 2026",
+   "descriere": "pentru modificarea şi completarea Deciziei Consiliului naţional al Colegiului Farmaciştilor din România nr. 3/2008 privind aprobarea cuantumului cotizaţiei de membru al Colegiului Farmaciştilor din România şi stabilirea procedurii de încasare",
+   "emitenti": [
+    "Colegiul Farmaciștilor din România"
+   ],
+   "monitor_nr": "1007",
+   "data_publicare": "2026-12-08",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317071",
+   "tip": "NORMA",
+   "numar": "20",
+   "data_act": "2026-11-27",
+   "titlu": "NORMĂ nr. 20 din 27 noiembrie 2026",
+   "descriere": "pentru modificarea şi completarea Normei Autorităţii de Supraveghere Financiară nr. 13/2019 privind cadrul unitar de desfăşurare a auditului statutar la entităţile autorizate, reglementate şi supravegheate de către Autoritatea de Supraveghere Financiară",
+   "emitenti": [
+    "Autoritatea de Supraveghere Financiară"
+   ],
+   "monitor_nr": "1005",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317070",
+   "tip": "HOTARARE",
+   "numar": "170",
+   "data_act": "2026-12-07",
+   "titlu": "HOTĂRÂRE nr. 170 din 7 decembrie 2026",
+   "descriere": "pentru modificarea Hotărârii Senatului nr. 134/2024 privind aprobarea componenţei numerice şi nominale a comisiilor permanente ale Senatului",
+   "emitenti": [
+    "Senatul"
+   ],
+   "monitor_nr": "1005",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "senatul"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317069",
+   "tip": "ORDIN",
+   "numar": "255",
+   "data_act": "2026-12-03",
+   "titlu": "ORDIN nr. M.255 din 3 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Instrucţiunilor privind repartizarea, închirierea şi folosirea locuinţelor de serviciu şi a locuinţelor de intervenţie din administrarea Ministerului Apărării Naţionale, aprobate prin Ordinul ministrului apărării naţionale nr. M.84/2009",
+   "emitenti": [
+    "Ministerul Apărării Naționale"
+   ],
+   "monitor_nr": "1004",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317068",
+   "tip": "HOTARARE",
+   "numar": "1012",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.012 din 4 decembrie 2026",
+   "descriere": "pentru modificarea pct. VII poziţia 4 din anexa la Hotărârea Guvernului nr. 392/2026 privind aprobarea cifrelor de şcolarizare pentru învăţământul preuniversitar de stat şi pentru învăţământul superior de stat în anul şcolar/universitar 2026-2027",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1004",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317067",
+   "tip": "DECIZIE",
+   "numar": "515",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 515 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 483 alin. (2) teza a şasea din Codul de procedură civilă",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1004",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317066",
+   "tip": "DECRET",
+   "numar": "922",
+   "data_act": "2026-12-07",
+   "titlu": "DECRET nr. 922 din 7 decembrie 2026",
+   "descriere": "privind conferirea Ordinului Meritul Sanitar",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1004",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317065",
+   "tip": "DECRET",
+   "numar": "921",
+   "data_act": "2026-12-07",
+   "titlu": "DECRET nr. 921 din 7 decembrie 2026",
+   "descriere": "privind conferirea unor decoraţii",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1004",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317064",
+   "tip": "DECRET",
+   "numar": "920",
+   "data_act": "2026-12-07",
+   "titlu": "DECRET nr. 920 din 7 decembrie 2026",
+   "descriere": "privind conferirea Ordinului Naţional Steaua României",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1004",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317063",
+   "tip": "DECIZIE",
+   "numar": "120",
+   "data_act": "2026-11-26",
+   "titlu": "DECIZIA nr. 120 din 26 octombrie 2026",
+   "descriere": "referitoare la interpretarea şi aplicarea dispoziţiilor art. 28 alin. (1) lit. l) din Legea nr. 360/2023 privind sistemul public de pensii",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1003",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [
+    "pensii"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317062",
+   "tip": "ORDIN",
+   "numar": "2378",
+   "data_act": "2026-11-26",
+   "titlu": "ORDIN nr. 2.378 din 26 noiembrie 2026",
+   "descriere": "pentru aprobarea derogării pentru unele specii din fauna sălbatică",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "1003",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317061",
+   "tip": "ORDIN",
+   "numar": "2377",
+   "data_act": "2026-11-26",
+   "titlu": "ORDIN nr. 2.377 din 26 noiembrie 2026",
+   "descriere": "de aprobare a derogării pentru unele specii din fauna sălbatică",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "1003",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317060",
+   "tip": "ORDIN",
+   "numar": "1046",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 1.046 din 27 noiembrie 2026",
+   "descriere": "pentru actualizarea tarifelor prevăzute în anexa nr. 3 la Hotărârea Guvernului nr. 1.156/2013 pentru aprobarea acţiunilor sanitar-veterinare cuprinse în Programul acţiunilor de supraveghere, prevenire, control şi eradicare a bolilor la animale, a celor transmisibile de la animale la om, protecţia animalelor şi protecţia mediului, de imobilizare a animalelor care ameninţă viaţa sau integritatea corporală a persoanelor prin utilizarea şi administrarea substanţelor din categoria stupefiante, psihotrope, de identificare şi înregistrare a bovinelor, porcinelor, ovinelor, caprinelor şi ecvideelor, a acţiunilor prevăzute în Programul de supraveghere şi control în domeniul siguranţei alimentelor, precum şi a tarifelor aferente acestora, în funcţie de rata medie anuală a inflaţiei din anii 2020, 2021, 2022, 2023 şi 2024 şi de procentul de indexare a salariului minim pe economie la data de 1.01.2020, la data de 1.01.2021, la data de 1.01.2022, la data de 1.01.2023, la data de 1.10.2023, respectiv la data de 1.07.2024, conform Sentinţei civile nr. 154 din 30.05.2025, pronunţată de Curtea de Apel Iaşi - Secţia de contencios administrativ şi fiscal, definitivă prin Decizia civilă nr. 3.725 din 23.09.2026, pronunţată de Înalta Curte de Casaţie şi Justiţie - Secţia de contencios administrativ şi fiscal în Dosarul nr. 166/45/2025",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "1003",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 6,
+   "termeni": [
+    "salariul minim",
+    "salariu"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": true
+  },
+  {
+   "id": "317059",
+   "tip": "ORDIN",
+   "numar": "2186",
+   "data_act": "2026-11-26",
+   "titlu": "ORDIN nr. 2.186 din 26 noiembrie 2026",
+   "descriere": "privind modificarea şi completarea anexei nr. 2 la Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 1.605/875/2014 privind aprobarea modului de calcul, a listei denumirilor comerciale şi a preţurilor de decontare ale medicamentelor care se acordă bolnavilor în cadrul programelor naţionale de sănătate şi a metodologiei de calcul al acestora",
+   "emitenti": [
+    "Casa Națională de Asigurări de Sănătate"
+   ],
+   "monitor_nr": "1003",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "casa nationala de asigurari de sanatate"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": true
+  },
+  {
+   "id": "317058",
+   "tip": "ORDIN",
+   "numar": "527",
+   "data_act": "2026-12-03",
+   "titlu": "ORDIN nr. 527 din 3 decembrie 2026",
+   "descriere": "privind modificarea şi completarea anexei nr. 2 la Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 1.605/875/2014 privind aprobarea modului de calcul, a listei denumirilor comerciale şi a preţurilor de decontare ale medicamentelor care se acordă bolnavilor în cadrul programelor naţionale de sănătate şi a metodologiei de calcul al acestora",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1003",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": true
+  },
+  {
+   "id": "317056",
+   "tip": "DECIZIE",
+   "numar": "123",
+   "data_act": "2026-10-26",
+   "titlu": "DECIZIA nr. 123 din 26 octombrie 2026",
+   "descriere": "referitoare la interpretarea prevederilor art. 38 alin. (7) din Ordonanţa de urgenţă a Guvernului nr. 50/2010 privind contractele de credit pentru consumatori, aprobată cu modificări şi completări prin Legea nr. 288/2010 , cu modificările şi completările ulterioare",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1002",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317055",
+   "tip": "ORDIN",
+   "numar": "2366",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 2.366 din 24 noiembrie 2026",
+   "descriere": "pentru aprobarea derogării în scopul cercetării ştiinţifice pentru unele specii de peşti",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "1002",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317054",
+   "tip": "ORDIN",
+   "numar": "2365",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 2.365 din 24 noiembrie 2026",
+   "descriere": "pentru aprobarea derogării în scopul cercetării ştiinţifice pentru unele specii de peşti",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "1002",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317053",
+   "tip": "ORDIN",
+   "numar": "2364",
+   "data_act": "2026-11-24",
+   "titlu": "ORDIN nr. 2.364 din 24 noiembrie 2026",
+   "descriere": "pentru aprobarea derogării în scopul cercetării ştiinţifice pentru unele specii de peşti",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "1002",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317052",
+   "tip": "ORDIN",
+   "numar": "182",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 182 din 27 noiembrie 2026",
+   "descriere": "pentru modificarea anexei la Ordinul ministrului afacerilor interne nr. 106/2018 pentru desemnarea personalului Ministerului Afacerilor Interne competent să constate contravenţii şi să aplice sancţiuni contravenţionale prevăzute în acte normative",
+   "emitenti": [
+    "Ministerul Afacerilor Interne"
+   ],
+   "monitor_nr": "1002",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "316379",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-07",
+   "titlu": "COMUNICAT din 7 decembrie 2026",
+   "descriere": "privind semnificația termenului de „militari” folosit la art. 13 alin. (2) lit. a) din Legea nr. 295/2004",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-07",
+   "data_vigoare": "2026-12-07",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
+  {
+   "id": "317057",
+   "tip": "ANEXA",
+   "numar": "",
+   "data_act": "2026-11-16",
+   "titlu": "ANEXE din 16 noiembrie 2026",
+   "descriere": "privind aprobarea unor programe şcolare pentru discipline opţionale incluse în oferta naţională a curriculumului la decizia elevului din oferta şcolii (CDEOŞ)",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "998",
+   "data_publicare": "2026-12-04",
+   "data_vigoare": "2026-12-04",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": false
+  },
   {
    "id": "317049",
    "tip": "ORDIN",
@@ -1057,6 +1902,28 @@
    ],
    "first_seen": "2026-12-04",
    "are_text": false
+  },
+  {
+   "id": "317051",
+   "tip": "METODOLOGIE",
+   "numar": "",
+   "data_act": "2026-10-19",
+   "titlu": "METODOLOGIA-CADRU din 19 octombrie 2026",
+   "descriere": "de organizare şi desfăşurare a repartizării şi admiterii în învăţământul liceal",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "993",
+   "data_publicare": "2026-12-02",
+   "data_vigoare": "2026-12-02",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-08",
+   "are_text": true
   },
   {
    "id": "316999",
