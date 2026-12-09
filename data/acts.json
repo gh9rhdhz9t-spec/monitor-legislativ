@@ -1,29 +1,235 @@
 {
- "generated_at": "2026-12-09T06:00:26+00:00",
+ "generated_at": "2026-12-09T14:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2729,
- "new_this_run": 0,
+ "total": 2739,
+ "new_this_run": 10,
  "pages_scanned": 6,
  "categories": {
-  "Altele": 255,
-  "Educație și cercetare": 428,
+  "Administrație publică": 365,
+  "Justiție și afaceri interne": 332,
+  "Altele": 257,
+  "Fiscalitate și buget": 205,
+  "Educație și cercetare": 430,
+  "Afaceri externe și UE": 24,
   "Economie, IMM și comerț": 193,
-  "Justiție și afaceri interne": 330,
   "Energie și mediu": 391,
   "Sănătate": 118,
   "Protecție socială și pensii": 55,
-  "Fiscalitate și buget": 204,
   "Transporturi și infrastructură": 154,
-  "Administrație publică": 363,
   "Apărare și securitate națională": 21,
   "Agricultură și dezvoltare rurală": 84,
   "Muncă și dialog social": 41,
   "Digitalizare și comunicații": 27,
-  "Afaceri externe și UE": 23,
   "Economie socială": 10,
   "Cultură, culte și sport": 32
  },
  "acts": [
+  {
+   "id": "317103",
+   "tip": "DECIZIE",
+   "numar": "527",
+   "data_act": "2026-12-09",
+   "titlu": "DECIZIE nr. 527 din 9 decembrie 2026",
+   "descriere": "privind exercitarea atribuţiilor directorului Directoratului Naţional de Securitate Cibernetică, cu rang de secretar de stat",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1009",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317102",
+   "tip": "DECIZIE",
+   "numar": "477",
+   "data_act": "2026-05-19",
+   "titlu": "DECIZIA nr. 477 din 19 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. V din Ordonanţa de urgenţă a Guvernului nr. 18/2016 pentru modificarea şi completarea Legii nr. 286/2009 privind Codul penal , Legii nr. 135/2010 privind Codul de procedură penală , precum şi pentru completarea art. 31 alin. (1) din Legea nr. 304/2004 privind organizarea judiciară, ale art. 318 alin. (12) şi (14) din Codul de procedură penală , în redactarea ulterioară intrării în vigoare a Ordonanţei de urgenţă a Guvernului nr. 18/2016 , ale art. 339 alin. (2) prin raportare la art. 318 , 328 şi 329 din Codul de procedură penală , precum şi ale art. 339 alin. (4) , art. 340 şi 341 din Codul de procedură penală , toate în redactarea anterioară intrării în vigoare a Ordonanţei de urgenţă a Guvernului nr. 18/2016",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1009",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317101",
+   "tip": "DECRET",
+   "numar": "924",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 924 din 9 decembrie 2026",
+   "descriere": "pentru desemnarea unui membru al Guvernului ca ministru interimar",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1009",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317100",
+   "tip": "DECRET",
+   "numar": "923",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 923 din 9 decembrie 2026",
+   "descriere": "pentru constatarea vacanţei unei funcţii de membru al Guvernului",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1009",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317098",
+   "tip": "RECTIFICARE",
+   "numar": "1667",
+   "data_act": "2026-12-02",
+   "titlu": "RECTIFICARE nr. 1.667 din 2 decembrie 2026",
+   "descriere": "referitoare la Ordinul preşedintelui Agenţiei Naţionale de Administrare Fiscală nr. 1.667/2026",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "1008",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317097",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-11-27",
+   "titlu": "PROCEDURĂ din 27 noiembrie 2026",
+   "descriere": "privind asigurarea condiţiilor de egalizare a şanselor pentru elevii cu deficienţe de vedere/deficienţe de auz/tulburări de neurodezvoltare care susţin examenele naţionale: evaluarea naţională pentru absolvenţii clasei a VIII-a şi examenul naţional de bacalaureat",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1008",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317096",
+   "tip": "ORDIN",
+   "numar": "6143",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 6.143 din 27 noiembrie 2026",
+   "descriere": "pentru aprobarea Procedurii privind asigurarea condiţiilor de egalizare a şanselor pentru elevii cu deficienţe de vedere/deficienţe de auz/tulburări de neurodezvoltare care susţin examenele naţionale: evaluarea naţională pentru absolvenţii clasei a VIII-a şi examenul naţional de bacalaureat",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1008",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317095",
+   "tip": "ORDIN",
+   "numar": "671",
+   "data_act": "2026-11-25",
+   "titlu": "ORDIN nr. 671 din 25 noiembrie 2026",
+   "descriere": "pentru modificarea şi completarea Instrucţiunilor de organizare şi desfăşurare a sesiunilor de pregătire de specialitate şi consultanţă, precum şi stabilirea tarifelor aferente acestora, aprobate prin Ordinul preşedintelui Autorităţii Naţionale de Reglementare în Domeniul Minier, Petrolier şi al Stocării Geologice a Dioxidului de Carbon nr. 174/2026",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Minier, Petrolier și al Stocării geologice a dioxidului de carbon"
+   ],
+   "monitor_nr": "1008",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317094",
+   "tip": "HOTARARE",
+   "numar": "973",
+   "data_act": "2026-11-12",
+   "titlu": "HOTĂRÂRE nr. 973 din 12 noiembrie 2026",
+   "descriere": "privind aprobarea modelului steagului comunei Crizbav, judeţul Braşov",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1008",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
+  {
+   "id": "317093",
+   "tip": "DECIZIE",
+   "numar": "509",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 509 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 24 din Ordonanţa Guvernului nr. 1/2000 privind organizarea activităţii şi funcţionarea instituţiilor de medicină legală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1008",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-09",
+   "are_text": false
+  },
   {
    "id": "317091",
    "tip": "REGULAMENT",
@@ -237,7 +443,7 @@
   {
    "id": "317081",
    "tip": "RECTIFICARE",
-   "numar": "",
+   "numar": "502",
    "data_act": "2026-11-26",
    "titlu": "RECTIFICARE nr. 502 din 26 noiembrie 2026",
    "descriere": "referitoare la Decizia prim-ministrului nr. 502/2026",
