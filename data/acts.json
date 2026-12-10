@@ -1,29 +1,398 @@
 {
- "generated_at": "2026-12-10T06:00:05+00:00",
+ "generated_at": "2026-12-10T14:00:06+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2739,
- "new_this_run": 0,
+ "total": 2758,
+ "new_this_run": 19,
  "pages_scanned": 6,
  "categories": {
+  "Energie și mediu": 393,
+  "Educație și cercetare": 431,
+  "Cultură, culte și sport": 33,
+  "Justiție și afaceri interne": 334,
+  "Fiscalitate și buget": 207,
+  "Altele": 259,
+  "Muncă și dialog social": 42,
+  "Afaceri externe și UE": 31,
   "Administrație publică": 365,
-  "Justiție și afaceri interne": 332,
-  "Altele": 257,
-  "Fiscalitate și buget": 205,
-  "Educație și cercetare": 430,
-  "Afaceri externe și UE": 24,
   "Economie, IMM și comerț": 193,
-  "Energie și mediu": 391,
   "Sănătate": 118,
   "Protecție socială și pensii": 55,
   "Transporturi și infrastructură": 154,
   "Apărare și securitate națională": 21,
-  "Agricultură și dezvoltare rurală": 84,
-  "Muncă și dialog social": 41,
+  "Agricultură și dezvoltare rurală": 85,
   "Digitalizare și comunicații": 27,
-  "Economie socială": 10,
-  "Cultură, culte și sport": 32
+  "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317121",
+   "tip": "RAPORT",
+   "numar": "19728",
+   "data_act": "2026-10-26",
+   "titlu": "RAPORT nr. 19.728 din 26 octombrie 2026",
+   "descriere": "privind rezultatul controlului efectuat de Autoritatea Electorală Permanentă la Partidul Social Democrat",
+   "emitenti": [
+    "Autoritatea Electorală Permanentă"
+   ],
+   "monitor_nr": "1011",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317120",
+   "tip": "RAPORT",
+   "numar": "19723",
+   "data_act": "2026-10-26",
+   "titlu": "RAPORT nr. 19.723 din 26 octombrie 2026",
+   "descriere": "privind verificarea respectării prevederilor legale privind veniturile şi cheltuielile înregistrate de Partidul Naţional Liberal",
+   "emitenti": [
+    "Autoritatea Electorală Permanentă"
+   ],
+   "monitor_nr": "1011",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317119",
+   "tip": "ORDIN",
+   "numar": "6134",
+   "data_act": "2026-11-25",
+   "titlu": "ORDIN nr. 6.134 din 25 noiembrie 2026",
+   "descriere": "pentru aprobarea Standardului de pregătire profesională pentru calificarea profesională tehnician responsabil afacere, metode logistică de nivel 5 al Cadrului naţional al calificărilor pentru care se asigură pregătirea prin învăţământul postliceal şi postliceal dual",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1011",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 5,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-10",
+   "are_text": true
+  },
+  {
+   "id": "317118",
+   "tip": "ORDIN",
+   "numar": "256",
+   "data_act": "2026-12-03",
+   "titlu": "ORDIN nr. M.256 din 3 decembrie 2026",
+   "descriere": "privind modificarea şi completarea Ordinului ministrului apărării naţionale nr. M.120/2015 pentru folosirea căminelor militare, cabanelor militare, sanatoriilor şi a altor facilităţi recreative şi sportive aflate în patrimoniul Ministerului Apărării Naţionale",
+   "emitenti": [
+    "Ministerul Apărării Naționale"
+   ],
+   "monitor_nr": "1011",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Cultură, culte și sport",
+   "scor": 4,
+   "termeni": [
+    "spor"
+   ],
+   "first_seen": "2026-12-10",
+   "are_text": true
+  },
+  {
+   "id": "317117",
+   "tip": "DECIZIE",
+   "numar": "511",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 511 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 103 din Codul de procedură penală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1011",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317116",
+   "tip": "DECIZIE",
+   "numar": "502",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 502 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 72 şi 75 din Codul de procedură penală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1011",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317115",
+   "tip": "DECIZIE",
+   "numar": "121",
+   "data_act": "2026-10-26",
+   "titlu": "DECIZIA nr. 121 din 26 octombrie 2026",
+   "descriere": "referitoare la interpretarea dispozițiilor art. 6 și 8 din Legea nr. 36/1991 , art. 67 - 69 din Legea societăţilor nr. 31/1990 precum și a art. 7 pct. 11 subpct. (ii) din Codul fiscal",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317114",
+   "tip": "DECIZIE",
+   "numar": "529",
+   "data_act": "2026-12-09",
+   "titlu": "DECIZIE nr. 529 din 9 decembrie 2026",
+   "descriere": "privind constituirea, organizarea şi stabilirea atribuţiilor Comitetului interministerial pentru coordonarea contribuţiei României la procesul de reconstrucţie a Ucrainei",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317113",
+   "tip": "DECIZIE",
+   "numar": "528",
+   "data_act": "2026-12-09",
+   "titlu": "DECIZIE nr. 528 din 9 decembrie 2026",
+   "descriere": "pentru constituirea, organizarea şi funcţionarea Comitetului naţional pentru guvernare deschisă",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317112",
+   "tip": "DECIZIE",
+   "numar": "174",
+   "data_act": "2026-02-26",
+   "titlu": "DECIZIA nr. 174 din 26 februarie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 6 alin. (1) din Ordonanţa de urgenţă a Guvernului nr. 1/2010 privind unele măsuri de reîncadrare în funcţii a unor categorii de personal din sectorul bugetar şi stabilirea salariilor acestora, precum şi alte măsuri în domeniul bugetar, ale art. 1 alin. (5) din Legea nr. 285/2010 privind salarizarea în anul 2011 a personalului plătit din fonduri publice şi ale art. 31 alin. (5) şi (6) din Ordonanţa de urgenţă a Guvernului nr. 57/2015 privind salarizarea personalului plătit din fonduri publice în anul 2016, prorogarea unor termene, precum şi unele măsuri fiscal-bugetare",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Muncă și dialog social",
+   "scor": 5,
+   "termeni": [
+    "salarizarea personalului",
+    "salarizare"
+   ],
+   "first_seen": "2026-12-10",
+   "are_text": true
+  },
+  {
+   "id": "317111",
+   "tip": "DECRET",
+   "numar": "931",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 931 din 9 decembrie 2026",
+   "descriere": "privind rechemarea unui ambasador",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317110",
+   "tip": "DECRET",
+   "numar": "930",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 930 din 9 decembrie 2026",
+   "descriere": "privind rechemarea unui ambasador",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317109",
+   "tip": "DECRET",
+   "numar": "929",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 929 din 9 decembrie 2026",
+   "descriere": "privind rechemarea unui ambasador",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317108",
+   "tip": "DECRET",
+   "numar": "928",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 928 din 9 decembrie 2026",
+   "descriere": "privind rechemarea unui ambasador",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317107",
+   "tip": "DECRET",
+   "numar": "927",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 927 din 9 decembrie 2026",
+   "descriere": "privind rechemarea unui ambasador",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317106",
+   "tip": "DECRET",
+   "numar": "926",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 926 din 9 decembrie 2026",
+   "descriere": "privind rechemarea unui ambasador",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317105",
+   "tip": "DECRET",
+   "numar": "925",
+   "data_act": "2026-12-09",
+   "titlu": "DECRET nr. 925 din 9 decembrie 2026",
+   "descriere": "privind rechemarea unui ambasador",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
+  {
+   "id": "317104",
+   "tip": "HOTARARE",
+   "numar": "171",
+   "data_act": "2026-12-09",
+   "titlu": "HOTĂRÂRE nr. 171 din 9 decembrie 2026",
+   "descriere": "pentru modificarea Hotărârii Senatului nr. 134/2024 privind aprobarea componenţei numerice şi nominale a comisiilor permanente ale Senatului",
+   "emitenti": [
+    "Senatul"
+   ],
+   "monitor_nr": "1010",
+   "data_publicare": "2026-12-09",
+   "data_vigoare": "2026-12-09",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "senatul"
+   ],
+   "first_seen": "2026-12-10",
+   "are_text": false
+  },
   {
    "id": "317103",
    "tip": "DECIZIE",
@@ -1751,6 +2120,26 @@
     "guvernul"
    ],
    "first_seen": "2026-12-04",
+   "are_text": false
+  },
+  {
+   "id": "317092",
+   "tip": "GHID",
+   "numar": "",
+   "data_act": "2026-11-18",
+   "titlu": "GHIDUL SOLICITANTULUI din 18 noiembrie 2026",
+   "descriere": "aferent acţiunii 2.1.1 - Investiţii în acvacultură, versiunea 3",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "996",
+   "data_publicare": "2026-12-03",
+   "data_vigoare": "2026-12-03",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-10",
    "are_text": false
   },
   {
