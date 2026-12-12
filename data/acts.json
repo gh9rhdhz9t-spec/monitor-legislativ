@@ -1,29 +1,733 @@
 {
- "generated_at": "2026-12-11T06:00:04+00:00",
+ "generated_at": "2026-12-12T06:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2758,
- "new_this_run": 0,
+ "total": 2791,
+ "new_this_run": 33,
  "pages_scanned": 6,
  "categories": {
+  "Justiție și afaceri interne": 339,
+  "Transporturi și infrastructură": 155,
+  "Sănătate": 123,
+  "Altele": 262,
+  "Economie, IMM și comerț": 196,
+  "Muncă și dialog social": 43,
+  "Protecție socială și pensii": 57,
+  "Educație și cercetare": 434,
+  "Fiscalitate și buget": 209,
+  "Administrație publică": 372,
+  "Cultură, culte și sport": 34,
   "Energie și mediu": 393,
-  "Educație și cercetare": 431,
-  "Cultură, culte și sport": 33,
-  "Justiție și afaceri interne": 334,
-  "Fiscalitate și buget": 207,
-  "Altele": 259,
-  "Muncă și dialog social": 42,
   "Afaceri externe și UE": 31,
-  "Administrație publică": 365,
-  "Economie, IMM și comerț": 193,
-  "Sănătate": 118,
-  "Protecție socială și pensii": 55,
-  "Transporturi și infrastructură": 154,
   "Apărare și securitate națională": 21,
   "Agricultură și dezvoltare rurală": 85,
   "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317154",
+   "tip": "DECIZIE",
+   "numar": "14",
+   "data_act": "2026-11-09",
+   "titlu": "DECIZIA nr. 14 din 9 noiembrie 2026",
+   "descriere": "referitoare la interpretarea şi aplicarea unitară a dispoziţiilor art. 34 alin. (2) , art. 663 alin. (1) şi (4) , art. 666 alin. (5) pct. 4 , art. 674 , art. 781 alin. (4) şi ale art. 784 alin. (2) din Codul de procedură civilă",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1016",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317153",
+   "tip": "ORDIN",
+   "numar": "1244",
+   "data_act": "2026-12-10",
+   "titlu": "ORDIN nr. 1.244 din 10 decembrie 2026",
+   "descriere": "privind modificarea anexei la Ordinul ministrului transporturilor şi infrastructurii nr. 1.318/2025 pentru aprobarea Schemei de ajutor de stat privind promovarea infrastructurii pentru o mobilitate cu emisii zero în sprijinul întreprinderilor şi comunităţilor (e-MOVE RO)",
+   "emitenti": [
+    "Ministerul Transporturilor și Infrastructurii"
+   ],
+   "monitor_nr": "1016",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317152",
+   "tip": "ORDIN",
+   "numar": "1058",
+   "data_act": "2026-12-07",
+   "titlu": "ORDIN nr. 1.058 din 7 decembrie 2026",
+   "descriere": "pentru modificarea anexelor nr. 1-3 la Ordinul preşedintelui Autorităţii Naţionale Sanitare Veterinare şi pentru Siguranţa Alimentelor nr. 110/2010 privind aprobarea modelului de legitimaţii de serviciu pentru personalul din cadrul aparatului propriu şi al unităţilor subordonate ale Autorităţii Naţionale Sanitare Veterinare şi pentru Siguranţa Alimentelor",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "1016",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317151",
+   "tip": "ORDIN",
+   "numar": "596",
+   "data_act": "2026-12-09",
+   "titlu": "ORDIN nr. 596 din 9 decembrie 2026",
+   "descriere": "privind modificarea şi completarea anexelor nr. 1 şi 2 la Ordinul ministrului sănătăţii nr. 5.994/2024 pentru aprobarea preţurilor maximale ale medicamentelor de uz uman, valabile în România, care pot fi utilizate/comercializate de către deţinătorii de autorizaţie de punere pe piaţă a medicamentelor sau reprezentanţii acestora, distribuitorii angro şi furnizorii de servicii medicale şi medicamente pentru acele medicamente care fac obiectul unei relaţii contractuale cu Ministerul Sănătăţii, casele de asigurări de sănătate şi/sau direcţiile de sănătate publică judeţene şi a municipiului Bucureşti, cuprinse în Catalogul naţional al preţurilor medicamentelor autorizate de punere pe piaţă în România, a preţurilor de referinţă generice şi a preţurilor de referinţă inovative",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1016",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": true
+  },
+  {
+   "id": "317150",
+   "tip": "DECRET",
+   "numar": "937",
+   "data_act": "2026-12-11",
+   "titlu": "DECRET nr. 937 din 11 decembrie 2026",
+   "descriere": "pentru numirea unui membru al Guvernului",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1016",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317149",
+   "tip": "HOTARARE",
+   "numar": "1019",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.019 din 10 decembrie 2026",
+   "descriere": "privind acordarea unor ajutoare de urgenţă",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317148",
+   "tip": "NOTA",
+   "numar": "",
+   "data_act": "2026-12-10",
+   "titlu": "NOTĂ DE FUNDAMENTARE din 10 decembrie 2026",
+   "descriere": "privind necesitatea şi oportunitatea efectuării cheltuielilor aferente proiectului de investiţii \"Achiziţie navă maritimă de patrulare costieră necesară Frontex\"",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1015",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 2,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317147",
+   "tip": "HOTARARE",
+   "numar": "1023",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.023 din 10 decembrie 2026",
+   "descriere": "pentru aprobarea Notei de fundamentare privind necesitatea şi oportunitatea efectuării cheltuielilor aferente proiectului de investiţii \"Achiziţie navă maritimă de patrulare costieră necesară Frontex\"",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1015",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317146",
+   "tip": "ORD DE URGENTA",
+   "numar": "50",
+   "data_act": "2026-12-10",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 50 din 10 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea unor acte normative",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1015",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317145",
+   "tip": "ORD DE URGENTA",
+   "numar": "49",
+   "data_act": "2026-12-10",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 49 din 10 decembrie 2026",
+   "descriere": "privind modificarea şi completarea unor acte normative din domeniul sănătăţii, precum şi pentru stabilirea unor măsuri în cadrul sistemului de sănătate",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1015",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317144",
+   "tip": "DECIZIE",
+   "numar": "503",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 503 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 39 şi 43 din Codul penal şi ale art. 10 din Legea nr. 187/2012 pentru punerea în aplicare a Legii nr. 286/2009 privind Codul penal",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1015",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317143",
+   "tip": "DECIZIE",
+   "numar": "341",
+   "data_act": "2026-04-16",
+   "titlu": "DECIZIA nr. 341 din 16 aprilie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 10 alin. (3) din Legea contenciosului administrativ nr. 554/2004",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1015",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317142",
+   "tip": "DECIZIE",
+   "numar": "537",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 537 din 10 decembrie 2026",
+   "descriere": "privind numirea domnului Alexandru Luchici în calitatea de membru al Consiliului de administraţie şi în funcţia de preşedinte, cu rang de secretar de stat, al Agenţiei Naţionale pentru Ocuparea Forţei de Muncă",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Muncă și dialog social",
+   "scor": 3,
+   "termeni": [
+    "ocuparea fortei de munca"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317141",
+   "tip": "DECIZIE",
+   "numar": "536",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 536 din 10 decembrie 2026",
+   "descriere": "pentru numirea domnului Irinel-Ioan Stativă în funcţia de vicepreşedinte, cu rang de subsecretar de stat, al Autorităţii Naţionale pentru Protecţia Drepturilor Persoanelor cu Dizabilităţi",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317140",
+   "tip": "DECIZIE",
+   "numar": "535",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 535 din 10 decembrie 2026",
+   "descriere": "privind numirea domnului Costin Ştefan în funcţia de secretar de stat în cadrul Ministerului Sănătăţii",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317139",
+   "tip": "HOTARARE",
+   "numar": "1022",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.022 din 10 decembrie 2026",
+   "descriere": "privind aprobarea plăţii şi a cuantumului contribuţiei financiare a Ministerului Educaţiei şi Cercetării pentru implementarea programelor FLEX Global şi FLEX Global Abroad în cooperare cu Consiliile Americane pentru Educaţie Internaţională, în anul şcolar 2027-2028",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": true
+  },
+  {
+   "id": "317138",
+   "tip": "HOTARARE",
+   "numar": "1021",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.021 din 10 decembrie 2026",
+   "descriere": "privind alocarea unor sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea bugetului Serviciului de Protecţie şi Pază pe anul 2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": true
+  },
+  {
+   "id": "317137",
+   "tip": "HOTARARE",
+   "numar": "1020",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.020 din 10 decembrie 2026",
+   "descriere": "pentru reaprobarea Notei de fundamentare privind necesitatea şi oportunitatea efectuării cheltuielilor aferente proiectului de investiţii \"Creşterea capacităţii operaţionale a FRONTEX - Aeronavă cu aripi fixe - AvionFrontex\"",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317136",
+   "tip": "HOTARARE",
+   "numar": "1018",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.018 din 10 decembrie 2026",
+   "descriere": "privind aprobarea bugetului Trezoreriei Statului pe anul 2027",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317135",
+   "tip": "DECIZIE",
+   "numar": "485",
+   "data_act": "2026-05-19",
+   "titlu": "DECIZIA nr. 485 din 19 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 31^1 din Legea nr. 304/2004 privind organizarea judiciară",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1014",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317134",
+   "tip": "DECIZIE",
+   "numar": "119",
+   "data_act": "2026-10-26",
+   "titlu": "DECIZIA nr. 119 din 26 octombrie 2026",
+   "descriere": "referitoare la art. 192^1 alin. (1) din Legea nr. 263/2010 privind sistemul unitar de pensii publice",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [
+    "pensii"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317133",
+   "tip": "DECIZIE",
+   "numar": "534",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 534 din 10 decembrie 2026",
+   "descriere": "privind numirea domnului Nicolae Ivăşchescu în funcţia de preşedinte, cu rang de secretar de stat, al Oficiului pentru Licenţă Industrială",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317132",
+   "tip": "DECIZIE",
+   "numar": "533",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 533 din 10 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, prin detaşare, de către domnul Gabriel Turcu a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general adjunct al Ministerului Economiei, Digitalizării, Antreprenoriatului şi Turismului",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317131",
+   "tip": "DECIZIE",
+   "numar": "532",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 532 din 10 decembrie 2026",
+   "descriere": "privind încetarea exercitării, cu caracter temporar, de către domnul Gabriel Turcu a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Agenţiei Naţionale pentru Mediu şi Arii Protejate",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317130",
+   "tip": "HOTARARE",
+   "numar": "1016",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.016 din 10 decembrie 2026",
+   "descriere": "privind numirea domnului Chitic Lucian în funcţia de subprefect al judeţului Constanţa",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317129",
+   "tip": "HOTARARE",
+   "numar": "1015",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.015 din 10 decembrie 2026",
+   "descriere": "privind numirea domnului Ichim Andrei-Ionuţ în funcţia de subprefect al judeţului Brăila",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317128",
+   "tip": "HOTARARE",
+   "numar": "1014",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.014 din 10 decembrie 2026",
+   "descriere": "privind numirea domnului Chirilă Florin-Bujor în funcţia de subprefect al judeţului Bihor",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317127",
+   "tip": "DECRET",
+   "numar": "932",
+   "data_act": "2026-12-10",
+   "titlu": "DECRET nr. 932 din 10 decembrie 2026",
+   "descriere": "pentru numirea unui membru în Consiliul de conducere al Institutului Cultural Român",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1013",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Cultură, culte și sport",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317126",
+   "tip": "DECIZIE",
+   "numar": "124",
+   "data_act": "2026-11-09",
+   "titlu": "DECIZIA nr. 124 din 9 noiembrie 2026",
+   "descriere": "referitoare la interpretarea dispozițiilor art. XL alin. (2) şi ale art. LXXI alin. (4) şi (5) din Legea nr. 296/2023",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1012",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317125",
+   "tip": "DECIZIE",
+   "numar": "39",
+   "data_act": "2026-11-27",
+   "titlu": "DECIZIE nr. 39 din 27 noiembrie 2026",
+   "descriere": "privind instituirea legitimaţiei profesionale digitale a medicului membru al Colegiului Medicilor din România",
+   "emitenti": [
+    "Colegiul Medicilor din România"
+   ],
+   "monitor_nr": "1012",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317124",
+   "tip": "DECIZIE",
+   "numar": "531",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 531 din 10 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, prin detaşare, de către doamna Ioana Lazăr a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general adjunct al Ministerului Afacerilor Interne",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1012",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317123",
+   "tip": "DECIZIE",
+   "numar": "530",
+   "data_act": "2026-12-10",
+   "titlu": "DECIZIE nr. 530 din 10 decembrie 2026",
+   "descriere": "privind încetarea exercitării, cu caracter temporar, prin detaşare, de către doamna Ioana Lazăr a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Ministerului Educaţiei şi Cercetării",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1012",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 2,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
+  {
+   "id": "317122",
+   "tip": "DECIZIE",
+   "numar": "971",
+   "data_act": "2026-10-06",
+   "titlu": "DECIZIA nr. 971 din 6 octombrie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 34 alin. (3) din Legea nr. 188/1999 privind Statutul funcţionarilor publici, în redactarea anterioară intrării în vigoare a Legii nr. 156/2018 pentru modificarea şi completarea Legii nr. 188/1999 privind Statutul funcţionarilor publici",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1012",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-12",
+   "are_text": false
+  },
   {
    "id": "317121",
    "tip": "RAPORT",
