@@ -1,29 +1,373 @@
 {
- "generated_at": "2026-12-12T14:01:11+00:00",
+ "generated_at": "2026-12-13T06:16:37+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2791,
- "new_this_run": 0,
+ "total": 2807,
+ "new_this_run": 16,
  "pages_scanned": 6,
  "categories": {
+  "Fiscalitate și buget": 211,
+  "Economie, IMM și comerț": 197,
+  "Administrație publică": 377,
+  "Altele": 264,
+  "Protecție socială și pensii": 59,
+  "Transporturi și infrastructură": 156,
+  "Sănătate": 124,
+  "Agricultură și dezvoltare rurală": 86,
+  "Educație și cercetare": 435,
   "Justiție și afaceri interne": 339,
-  "Transporturi și infrastructură": 155,
-  "Sănătate": 123,
-  "Altele": 262,
-  "Economie, IMM și comerț": 196,
   "Muncă și dialog social": 43,
-  "Protecție socială și pensii": 57,
-  "Educație și cercetare": 434,
-  "Fiscalitate și buget": 209,
-  "Administrație publică": 372,
   "Cultură, culte și sport": 34,
   "Energie și mediu": 393,
   "Afaceri externe și UE": 31,
   "Apărare și securitate națională": 21,
-  "Agricultură și dezvoltare rurală": 85,
   "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317178",
+   "tip": "ORD DE URGENTA",
+   "numar": "52",
+   "data_act": "2026-12-11",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 52 din 11 decembrie 2026",
+   "descriere": "privind modificarea şi completarea unor acte normative, precum şi instituirea unor măsuri pentru consolidarea capacităţii financiare a unităţilor administrativ-teritoriale şi unele măsuri fiscal-bugetare",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317175",
+   "tip": "ORD DE URGENTA",
+   "numar": "51",
+   "data_act": "2026-12-10",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 51 din 10 decembrie 2026",
+   "descriere": "pentru instituirea unor măsuri privind activitatea de înregistrare în registrul comerţului, precum şi pentru completarea Legii nr. 265/2022 privind registrul comerţului şi pentru modificarea şi completarea altor acte normative cu incidenţă asupra înregistrării în registrul comerţului",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 2,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317173",
+   "tip": "DECRET",
+   "numar": "936",
+   "data_act": "2026-12-10",
+   "titlu": "DECRET nr. 936 din 10 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru modificarea unor dispoziţii din Legea nr. 161/2003 privind unele măsuri pentru asigurarea transparenţei în exercitarea demnităţilor publice, a funcţiilor publice şi în mediul de afaceri, prevenirea şi sancţionarea corupţiei",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "functie publica"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317172",
+   "tip": "LEGE",
+   "numar": "224",
+   "data_act": "2026-12-11",
+   "titlu": "LEGE nr. 224 din 11 decembrie 2026",
+   "descriere": "pentru modificarea unor dispoziţii din Legea nr. 161/2003 privind unele măsuri pentru asigurarea transparenţei în exercitarea demnităţilor publice, a funcţiilor publice şi în mediul de afaceri, prevenirea şi sancţionarea corupţiei",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 5,
+   "termeni": [
+    "functie publica",
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": true
+  },
+  {
+   "id": "317171",
+   "tip": "DECRET",
+   "numar": "935",
+   "data_act": "2026-12-10",
+   "titlu": "DECRET nr. 935 din 10 decembrie 2026",
+   "descriere": "pentru promulgarea Legii privind trecerea oraşului Căzăneşti, judeţul Ialomiţa, la rangul de comună",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317170",
+   "tip": "LEGE",
+   "numar": "223",
+   "data_act": "2026-12-11",
+   "titlu": "LEGE nr. 223 din 11 decembrie 2026",
+   "descriere": "privind trecerea oraşului Căzăneşti, judeţul Ialomiţa, la rangul de comună",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2027-01-10",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 4,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": true
+  },
+  {
+   "id": "317166",
+   "tip": "DECRET",
+   "numar": "933",
+   "data_act": "2026-12-10",
+   "titlu": "DECRET nr. 933 din 10 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru modificarea art. 1^1 din Legea nr. 147/2000 privind reducerile acordate pensionarilor pentru transportul intern, pentru modificarea Legii nr. 44/1994 privind veteranii de război, precum şi unele drepturi ale invalizilor şi văduvelor de război, precum şi pentru modificarea Ordonanţei Guvernului nr. 8/2011 pentru modificarea şi completarea legislaţiei cu privire la eliberarea, gestionarea şi monitorizarea documentelor de călătorie acordate pensionarilor, veteranilor de război şi văduvelor de război",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 4,
+   "termeni": [
+    "pensii"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": true
+  },
+  {
+   "id": "317165",
+   "tip": "LEGE",
+   "numar": "221",
+   "data_act": "2026-12-11",
+   "titlu": "LEGE nr. 221 din 11 decembrie 2026",
+   "descriere": "pentru modificarea art. 1^1 din Legea nr. 147/2000 privind reducerile acordate pensionarilor pentru transportul intern, pentru modificarea Legii nr. 44/1994 privind veteranii de război, precum şi unele drepturi ale invalizilor şi văduvelor de război, precum şi pentru modificarea Ordonanţei Guvernului nr. 8/2011 pentru modificarea şi completarea legislaţiei cu privire la eliberarea, gestionarea şi monitorizarea documentelor de călătorie acordate pensionarilor, veteranilor de război şi văduvelor de război",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2027-01-10",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 6,
+   "termeni": [
+    "pensii",
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": true
+  },
+  {
+   "id": "317164",
+   "tip": "CIRCULARA",
+   "numar": "31",
+   "data_act": "2026-12-03",
+   "titlu": "CIRCULARĂ nr. 31 din 3 decembrie 2026",
+   "descriere": "privind lansarea în circuitul numismatic a unui set de monede de circulaţie 2026 cu tema 160 de ani de la urcarea pe tronul României a lui Carol I",
+   "emitenti": [
+    "Banca Națională a României"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317163",
+   "tip": "ORDIN",
+   "numar": "2235",
+   "data_act": "2026-12-04",
+   "titlu": "ORDIN nr. 2.235 din 4 decembrie 2026",
+   "descriere": "pentru completarea Normelor tehnice de realizare a programelor naţionale de sănătate curative, aprobate prin Ordinul preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 180/2022",
+   "emitenti": [
+    "Casa Națională de Asigurări de Sănătate"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "casa nationala de asigurari de sanatate"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": true
+  },
+  {
+   "id": "317162",
+   "tip": "DECIZIE",
+   "numar": "541",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 541 din 11 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către domnul Mihail Spătărelu Puţintei a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Ministerului Agriculturii şi Dezvoltării Rurale",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317161",
+   "tip": "DECIZIE",
+   "numar": "540",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 540 din 11 decembrie 2026",
+   "descriere": "privind numirea doamnei Carmen-Elena Dobrotă în funcţia de vicepreşedinte, cu rang de subsecretar de stat, al Autorităţii Naţionale pentru Cercetare",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317160",
+   "tip": "DECIZIE",
+   "numar": "539",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 539 din 11 decembrie 2026",
+   "descriere": "pentru eliberarea domnului Daniel-George Surdu din funcţia de vicepreşedinte, cu rang de subsecretar de stat, al Autorităţii Naţionale pentru Cercetare",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317159",
+   "tip": "DECIZIE",
+   "numar": "538",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 538 din 11 decembrie 2026",
+   "descriere": "privind numirea doamnei Steluţa Gustica Cătăniciu în funcţia de secretar de stat la Departamentul pentru relaţia cu Parlamentul",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317158",
+   "tip": "HOTARARE",
+   "numar": "1033",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.033 din 10 decembrie 2026",
+   "descriere": "privind suplimentarea bugetului Serviciului de Informaţii Externe din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
+  {
+   "id": "317157",
+   "tip": "HOTARARE",
+   "numar": "1032",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.032 din 10 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Hotărârii Guvernului nr. 731/2024 privind organizarea şi funcţionarea Ministerului Educaţiei şi Cercetării",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1017",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-13",
+   "are_text": false
+  },
   {
    "id": "317154",
    "tip": "DECIZIE",
