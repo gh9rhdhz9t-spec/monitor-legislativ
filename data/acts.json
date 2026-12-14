@@ -1,29 +1,358 @@
 {
- "generated_at": "2026-12-14T06:00:05+00:00",
+ "generated_at": "2026-12-14T14:00:04+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2807,
- "new_this_run": 0,
+ "total": 2824,
+ "new_this_run": 17,
  "pages_scanned": 6,
  "categories": {
-  "Fiscalitate și buget": 211,
+  "Justiție și afaceri interne": 344,
+  "Altele": 267,
+  "Sănătate": 126,
+  "Educație și cercetare": 437,
+  "Protecție socială și pensii": 60,
+  "Agricultură și dezvoltare rurală": 87,
+  "Administrație publică": 378,
+  "Fiscalitate și buget": 212,
+  "Afaceri externe și UE": 32,
   "Economie, IMM și comerț": 197,
-  "Administrație publică": 377,
-  "Altele": 264,
-  "Protecție socială și pensii": 59,
   "Transporturi și infrastructură": 156,
-  "Sănătate": 124,
-  "Agricultură și dezvoltare rurală": 86,
-  "Educație și cercetare": 435,
-  "Justiție și afaceri interne": 339,
   "Muncă și dialog social": 43,
   "Cultură, culte și sport": 34,
   "Energie și mediu": 393,
-  "Afaceri externe și UE": 31,
   "Apărare și securitate națională": 21,
   "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317187",
+   "tip": "DECIZIE",
+   "numar": "510",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 510 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 150 alin. (3) teza finală din Codul de procedură penală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1020",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317186",
+   "tip": "DECIZIE",
+   "numar": "460",
+   "data_act": "2026-05-19",
+   "titlu": "DECIZIA nr. 460 din 19 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 107 alin. (1^1) şi ale art. 109 alin. (1^1) din Legea nr. 46/2008 - Codul silvic",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1020",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317185",
+   "tip": "DECIZIE",
+   "numar": "16",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 16 din 11 decembrie 2026",
+   "descriere": "privind delegarea atribuţiilor preşedintelui Camerei Deputaţilor",
+   "emitenti": [
+    "Camera Deputaților"
+   ],
+   "monitor_nr": "1020",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [
+    "camera deputatilor"
+   ],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317189",
+   "tip": "ANEXA",
+   "numar": "",
+   "data_act": "2026-12-09",
+   "titlu": "ANEXĂ din 9 decembrie 2026",
+   "descriere": "privind modificarea şi completarea anexelor nr. 1 şi 2 la Ordinul ministrului sănătăţii nr. 5.994/2024 pentru aprobarea preţurilor maximale ale medicamentelor de uz uman, valabile în România, care pot fi utilizate/comercializate de către deţinătorii de autorizaţie de punere pe piaţă a medicamentelor sau reprezentanţii acestora, distribuitorii angro şi furnizorii de servicii medicale şi medicamente pentru acele medicamente care fac obiectul unei relaţii contractuale cu Ministerul Sănătăţii, casele de asigurări de sănătate şi/sau direcţiile de sănătate publică judeţene şi a municipiului Bucureşti, cuprinse în Catalogul naţional al preţurilor medicamentelor autorizate de punere pe piaţă în România, a preţurilor de referinţă generice şi a preţurilor de referinţă inovative",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1016",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317184",
+   "tip": "DECIZIE",
+   "numar": "546",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 546 din 11 decembrie 2026",
+   "descriere": "pentru numirea domnului Constantin-Ionuţ Gârtoi în funcţia de secretar de stat în cadrul Ministerului Educaţiei şi Cercetării",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317183",
+   "tip": "DECIZIE",
+   "numar": "545",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 545 din 11 decembrie 2026",
+   "descriere": "pentru numirea doamnei Alexandra-Ana-Maria Zară în funcţia de preşedinte, cu rang de secretar de stat, al Autorităţii Naţionale pentru Protecţia Drepturilor Persoanelor cu Dizabilităţi",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317182",
+   "tip": "DECIZIE",
+   "numar": "544",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 544 din 11 decembrie 2026",
+   "descriere": "pentru numirea doamnei Petronela-Sidonia Susanu în funcţia de secretar de stat în cadrul Ministerului Sănătăţii",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317181",
+   "tip": "DECIZIE",
+   "numar": "543",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 543 din 11 decembrie 2026",
+   "descriere": "privind numirea domnului Radu-Gheorghe Antohe în funcţia de secretar de stat în cadrul Ministerului Agriculturii şi Dezvoltării Rurale",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317180",
+   "tip": "DECIZIE",
+   "numar": "542",
+   "data_act": "2026-12-11",
+   "titlu": "DECIZIE nr. 542 din 11 decembrie 2026",
+   "descriere": "privind numirea domnului Nicu-Alexandru Cojocaru în funcţia de secretar de stat în cadrul Ministerului Investiţiilor şi Proiectelor Europene",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317179",
+   "tip": "HOTARARE",
+   "numar": "1035",
+   "data_act": "2026-12-11",
+   "titlu": "HOTĂRÂRE nr. 1.035 din 11 decembrie 2026",
+   "descriere": "privind alocarea unor sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea bugetului Ministerului Dezvoltării, Lucrărilor Publice şi Administraţiei",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-14",
+   "are_text": true
+  },
+  {
+   "id": "317177",
+   "tip": "DECIZIE",
+   "numar": "508",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 508 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 371 din Codul penal , în redactarea anterioară intrării în vigoare a Legii nr. 248/2023 pentru modificarea şi completarea Legii nr. 286/2009 privind Codul penal",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317176",
+   "tip": "DECIZIE",
+   "numar": "385",
+   "data_act": "2026-04-28",
+   "titlu": "DECIZIA nr. 385 din 28 aprilie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a sintagmei \"obiecţiile şi explicaţiile persoanelor care au participat la efectuarea percheziţiei\" din cuprinsul dispoziţiilor art. 161 alin. (2) lit. h) şi a dispoziţiilor art. 168 alin. (12) din Codul de procedură penală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1019",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317174",
+   "tip": "DECIZIE",
+   "numar": "512",
+   "data_act": "2026-05-21",
+   "titlu": "DECIZIA nr. 512 din 21 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 147 din Legea nr. 302/2004 privind cooperarea judiciară internaţională în materie penală",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317169",
+   "tip": "DECRET",
+   "numar": "934",
+   "data_act": "2026-12-10",
+   "titlu": "DECRET nr. 934 din 10 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru ratificarea Acordului dintre Consiliul de Miniştri al Bosniei şi Herţegovinei şi guvernele celorlalte părţi la Iniţiativa de Pregătire şi Prevenire a Dezastrelor din Sud-Estul Europei privind aranjamentele ţării gazdă pentru Secretariatul Iniţiativei de Pregătire şi Prevenire a Dezastrelor din Sud-Estul Europei, deschis spre semnare la 4 aprilie 2018 la Ankara şi semnat de Guvernul României la 4 iulie 2018 la Sarajevo",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317168",
+   "tip": "ACORD",
+   "numar": "",
+   "data_act": "2018-07-04",
+   "titlu": "ACORD din 4 iulie 2018",
+   "descriere": "între Consiliul de Miniştri al Bosniei şi Herţegovinei şi guvernele celorlalte părţi la Iniţiativa de Pregătire şi Prevenire a Dezastrelor din Sud-Estul Europei privind aranjamentele ţării gazdă pentru Secretariatul Iniţiativei de Pregătire şi Prevenire a Dezastrelor din Sud-Estul Europei",
+   "emitenti": [
+    "Act Internațional"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-11",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-14",
+   "are_text": false
+  },
+  {
+   "id": "317167",
+   "tip": "LEGE",
+   "numar": "222",
+   "data_act": "2026-12-11",
+   "titlu": "LEGE nr. 222 din 11 decembrie 2026",
+   "descriere": "pentru ratificarea Acordului dintre Consiliul de Miniştri al Bosniei şi Herţegovinei şi guvernele celorlalte părţi la Iniţiativa de Pregătire şi Prevenire a Dezastrelor din Sud-Estul Europei privind aranjamentele ţării gazdă pentru Secretariatul Iniţiativei de Pregătire şi Prevenire a Dezastrelor din Sud-Estul Europei, deschis spre semnare la 4 aprilie 2018 la Ankara şi semnat de Guvernul României la 4 iulie 2018 la Sarajevo",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1018",
+   "data_publicare": "2026-12-11",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 4,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-14",
+   "are_text": true
+  },
   {
    "id": "317178",
    "tip": "ORD DE URGENTA",
@@ -469,6 +798,28 @@
    "termeni": [],
    "first_seen": "2026-12-12",
    "are_text": false
+  },
+  {
+   "id": "317155",
+   "tip": "STANDARD",
+   "numar": "",
+   "data_act": "2026-11-25",
+   "titlu": "STANDARD DE PREGĂTIRE PROFESIONALĂ din 25 noiembrie 2026",
+   "descriere": "pentru calificarea profesională tehnician responsabil afacere, metode logistică de nivel 5 al Cadrului naţional al calificărilor pentru care se asigură pregătirea prin învăţământul postliceal şi postliceal dual",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1011",
+   "data_publicare": "2026-12-10",
+   "data_vigoare": "2026-12-10",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-14",
+   "are_text": true
   },
   {
    "id": "317149",
