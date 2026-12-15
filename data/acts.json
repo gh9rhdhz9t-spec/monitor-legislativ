@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-14T14:00:04+00:00",
+ "generated_at": "2026-12-15T06:00:14+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2824,
- "new_this_run": 17,
+ "total": 2829,
+ "new_this_run": 5,
  "pages_scanned": 6,
  "categories": {
+  "Transporturi și infrastructură": 157,
+  "Altele": 268,
+  "Economie, IMM și comerț": 199,
+  "Fiscalitate și buget": 213,
   "Justiție și afaceri interne": 344,
-  "Altele": 267,
   "Sănătate": 126,
   "Educație și cercetare": 437,
   "Protecție socială și pensii": 60,
   "Agricultură și dezvoltare rurală": 87,
   "Administrație publică": 378,
-  "Fiscalitate și buget": 212,
   "Afaceri externe și UE": 32,
-  "Economie, IMM și comerț": 197,
-  "Transporturi și infrastructură": 156,
   "Muncă și dialog social": 43,
   "Cultură, culte și sport": 34,
   "Energie și mediu": 393,
@@ -24,6 +24,110 @@
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317194",
+   "tip": "DECIZIE",
+   "numar": "11",
+   "data_act": "2026-10-12",
+   "titlu": "DECIZIA nr. 11 din 12 octombrie 2026",
+   "descriere": "referitoare la interpretarea dispoziţiilor art. 39 alin. (1) din Ordonanţa de urgenţă a Guvernului nr. 195/2002 privind circulaţia pe drumurile publice, republicată",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1022",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317193",
+   "tip": "DECIZIE",
+   "numar": "547",
+   "data_act": "2026-12-14",
+   "titlu": "DECIZIE nr. 547 din 14 decembrie 2026",
+   "descriere": "pentru modificarea Deciziei prim-ministrului nr. 331/2021 privind constituirea şi atribuţiile Comitetului pentru e-guvernare şi reducerea birocraţiei",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1022",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317192",
+   "tip": "ORDIN",
+   "numar": "2019",
+   "data_act": "2026-12-10",
+   "titlu": "ORDIN nr. 2.019 din 10 decembrie 2026",
+   "descriere": "pentru completarea art. 24 din Schema de ajutor de stat şi de minimis \"Granturi pentru sprijinirea antreprenorilor în dezvoltarea tehnologiilor digitale avansate\", aprobată prin Ordinul ministrului investiţiilor şi proiectelor europene nr. 464/2024",
+   "emitenti": [
+    "Ministerul Investitiilor si Proiectelor Europene"
+   ],
+   "monitor_nr": "1021",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317191",
+   "tip": "ORDIN",
+   "numar": "1668",
+   "data_act": "2026-12-11",
+   "titlu": "ORDIN nr. 1.668 din 11 decembrie 2026",
+   "descriere": "privind aprobarea Termenilor finali ai emisiunilor de titluri de stat, denominate în lei şi euro, lansate în perioada 15-22 decembrie 2026, în baza Prospectului de bază pentru Programul FIDELIS de emisiuni de titluri de stat destinate exclusiv investitorilor persoane fizice emise de Ministerul Finanţelor, ce urmează a fi listate pe piaţa reglementată administrată de Bursa de Valori Bucureşti - S.A. şi supravegheată de către Autoritatea de Supraveghere Financiară, aprobat prin Ordinul ministrului finanţelor publice nr. 2.118/2020",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1021",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317190",
+   "tip": "ORDIN",
+   "numar": "1667",
+   "data_act": "2026-12-11",
+   "titlu": "ORDIN nr. 1.667 din 11 decembrie 2026",
+   "descriere": "privind prospectele de emisiune a certificatelor de trezorerie cu discont şi a obligaţiunilor de stat cu cupon denominate în euro aferente lunii decembrie 2026",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1021",
+   "data_publicare": "2026-12-14",
+   "data_vigoare": "2026-12-14",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
   {
    "id": "317187",
    "tip": "DECIZIE",
