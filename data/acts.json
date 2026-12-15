@@ -1,29 +1,371 @@
 {
- "generated_at": "2026-12-15T06:00:14+00:00",
+ "generated_at": "2026-12-15T14:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2829,
- "new_this_run": 5,
+ "total": 2845,
+ "new_this_run": 16,
  "pages_scanned": 6,
  "categories": {
+  "Altele": 270,
+  "Sănătate": 130,
+  "Fiscalitate și buget": 214,
+  "Economie, IMM și comerț": 200,
+  "Cultură, culte și sport": 35,
+  "Administrație publică": 379,
+  "Muncă și dialog social": 44,
+  "Protecție socială și pensii": 61,
+  "Energie și mediu": 395,
+  "Educație și cercetare": 439,
   "Transporturi și infrastructură": 157,
-  "Altele": 268,
-  "Economie, IMM și comerț": 199,
-  "Fiscalitate și buget": 213,
   "Justiție și afaceri interne": 344,
-  "Sănătate": 126,
-  "Educație și cercetare": 437,
-  "Protecție socială și pensii": 60,
   "Agricultură și dezvoltare rurală": 87,
-  "Administrație publică": 378,
   "Afaceri externe și UE": 32,
-  "Muncă și dialog social": 43,
-  "Cultură, culte și sport": 34,
-  "Energie și mediu": 393,
   "Apărare și securitate națională": 21,
   "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317210",
+   "tip": "DECIZIE",
+   "numar": "1294",
+   "data_act": "2026-12-07",
+   "titlu": "DECIZIE nr. 1.294 din 7 decembrie 2026",
+   "descriere": "privind aprobarea, la cerere, a suspendării activităţii companiei de brokeraj COMISASIG BROKER DE ASIGURARE - S.R.L.",
+   "emitenti": [
+    "Autoritatea de Supraveghere Financiară"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317209",
+   "tip": "DECIZIE",
+   "numar": "6",
+   "data_act": "2026-11-19",
+   "titlu": "DECIZIE nr. 6 din 19 noiembrie 2026",
+   "descriere": "privind aprobarea procedurii de control şi evaluare a unităţilor farmaceutice cu privire la Regulile de bună practică farmaceutică",
+   "emitenti": [
+    "Colegiul Farmaciștilor din România"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317208",
+   "tip": "ORDIN",
+   "numar": "1703",
+   "data_act": "2026-12-09",
+   "titlu": "ORDIN nr. 1.703 din 9 decembrie 2026",
+   "descriere": "pentru abrogarea Ordinului preşedintelui Agenţiei Naţionale de Administrare Fiscală nr. 766/2017 pentru aprobarea Normelor tehnice privind acordarea statutului de expeditor şi/sau destinatar agreat în cadrul regimului de tranzit unional/comun",
+   "emitenti": [
+    "Agenția Națională de Administrare Fiscală"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317207",
+   "tip": "ORDIN",
+   "numar": "1057",
+   "data_act": "2026-12-07",
+   "titlu": "ORDIN nr. 1.057 din 7 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Normei sanitar-veterinare şi pentru siguranţa alimentelor de stabilire a condiţiilor privind reducerea frecvenţelor de prelevare a probelor privind criteriile microbiologice pentru carcase, carne tocată şi carne preparată, carne proaspătă de pasăre obţinute în unităţi cu producţie scăzută, precum şi a condiţiilor de adaptare a criteriilor care privesc numărul total de germeni care se aplică laptelui crud folosit pentru fabricarea produselor lactate de către unităţile cu un volum mic de producţie, aprobată prin Ordinul preşedintelui Autorităţii Naţionale Sanitare Veterinare şi pentru Siguranţa Alimentelor nr. 84/2023",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317206",
+   "tip": "HOTARARE",
+   "numar": "1028",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.028 din 10 decembrie 2026",
+   "descriere": "privind actualizarea valorii de inventar, ca urmare a finalizării unui obiectiv de investiţii şi a reevaluării, a unui imobil aflat în domeniul public al statului şi în administrarea Ministerului Afacerilor Interne - Inspectoratul pentru Situaţii de Urgenţă „Barbu Ştirbei“ al Judeţului Călăraşi, precum şi trecerea unei construcţii din cadrul acestui imobil din domeniul public al statului în domeniul privat al acestuia, în vederea scoaterii din funcţiune, casării şi valorificării",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317205",
+   "tip": "HOTARARE",
+   "numar": "1027",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.027 din 10 decembrie 2026",
+   "descriere": "privind trecerea imobilului cu nr. MF 102706 din domeniul public al statului şi din administrarea Ministerului Afacerilor Interne - Clubul Sportiv Dinamo Bucureşti în domeniul privat al statului şi în administrarea Ministerului Afacerilor Interne - Clubul Sportiv Dinamo Bucureşti",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Cultură, culte și sport",
+   "scor": 4,
+   "termeni": [
+    "spor",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": true
+  },
+  {
+   "id": "317204",
+   "tip": "HOTARARE",
+   "numar": "1026",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.026 din 10 decembrie 2026",
+   "descriere": "pentru completarea art. 26 din Normele metodologice pentru punerea în aplicare a prevederilor Legii locuinţei nr. 114/1996 , aprobate prin Hotărârea Guvernului nr. 1.275/2000",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317203",
+   "tip": "HOTARARE",
+   "numar": "1025",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.025 din 10 decembrie 2026",
+   "descriere": "privind actualizarea valorii de inventar a unor bunuri imobile înregistrate în domeniul public al statului cu nr. MF 34156, MF 28309, MF 35332 şi MF 38138, aflate în administrarea Direcţiei Generale Regionale a Finanţelor Publice Bucureşti, precum şi modificarea anexei nr. 9 la Hotărârea Guvernului nr. 1.705/2006 pentru aprobarea inventarului centralizat al bunurilor din domeniul public al statului",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317202",
+   "tip": "DECIZIE",
+   "numar": "558",
+   "data_act": "2026-05-28",
+   "titlu": "DECIZIA nr. 558 din 28 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 23 şi 38 din Legea-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, ale art. 1 din cap. II lit. I din anexa nr. VIII la Legea-cadru nr. 153/2017 , precum şi ale art. 34 alin. (2) din Ordonanţa de urgenţă a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investiţiilor publice şi a unor măsuri fiscal-bugetare, modificarea şi completarea unor acte normative şi prorogarea unor termene",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Muncă și dialog social",
+   "scor": 5,
+   "termeni": [
+    "salarizarea personalului",
+    "salarizare"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": true
+  },
+  {
+   "id": "317201",
+   "tip": "DECIZIE",
+   "numar": "13",
+   "data_act": "2026-11-09",
+   "titlu": "DECIZIA nr. 13 din 9 noiembrie 2026",
+   "descriere": "referitoare la interpretarea şi aplicarea unitară a dispoziţiilor art. 30 alin. (1) lit. i) şi alin. (4^4) din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările şi completările ulterioare, coroborate cu cele ale art. 158 din aceeaşi lege şi art. 125 şi 126 din Normele de aplicare a prevederilor Legii nr. 263/2010 privind sistemul unitar de pensii publice, aprobate prin Hotărârea Guvernului nr. 257/2011 , cu completările ulterioare",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1023",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [
+    "pensii"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317200",
+   "tip": "ORDIN",
+   "numar": "70",
+   "data_act": "2026-12-08",
+   "titlu": "ORDIN nr. 70 din 8 decembrie 2026",
+   "descriere": "pentru completarea Metodologiei de monitorizare a pieţei gazelor naturale, aprobată prin Ordinul preşedintelui Autorităţii Naţionale de Reglementare în Domeniul Energiei nr. 15/2023",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Energiei"
+   ],
+   "monitor_nr": "1023",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317199",
+   "tip": "ORDIN",
+   "numar": "69",
+   "data_act": "2026-12-08",
+   "titlu": "ORDIN nr. 69 din 8 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Regulamentului privind furnizarea gazelor naturale la clienţii finali, aprobat prin Ordinul preşedintelui Autorităţii Naţionale de Reglementare în Domeniul Energiei nr. 29/2016 , precum şi pentru modificarea Regulamentului privind accesul şi utilizarea sistemelor de distribuţie a gazelor naturale, aprobat prin Ordinul preşedintelui Autorităţii Naţionale de Reglementare în Domeniul Energiei nr. 7/2026",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Energiei"
+   ],
+   "monitor_nr": "1023",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
+  {
+   "id": "317198",
+   "tip": "ORDIN",
+   "numar": "640",
+   "data_act": "2026-12-11",
+   "titlu": "ORDIN nr. 640 din 11 decembrie 2026",
+   "descriere": "privind completarea anexei nr. 1 la Ordinul ministrului sănătăţii nr. 5.994/2024 pentru aprobarea preţurilor maximale ale medicamentelor de uz uman, valabile în România, care pot fi utilizate/comercializate de către deţinătorii de autorizaţie de punere pe piaţă a medicamentelor sau reprezentanţii acestora, distribuitorii angro şi furnizorii de servicii medicale şi medicamente pentru acele medicamente care fac obiectul unei relaţii contractuale cu Ministerul Sănătăţii, casele de asigurări de sănătate şi/sau direcţiile de sănătate publică judeţene şi a municipiului Bucureşti, cuprinse în Catalogul naţional al preţurilor medicamentelor autorizate de punere pe piaţă în România, a preţurilor de referinţă generice şi a preţurilor de referinţă inovative",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1023",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": true
+  },
+  {
+   "id": "317197",
+   "tip": "ORDIN",
+   "numar": "5972",
+   "data_act": "2026-11-11",
+   "titlu": "ORDIN nr. 5.972 din 11 noiembrie 2026",
+   "descriere": "pentru modificarea anexei nr. 4 la Ordinul ministrului sănătăţii publice şi al ministrului educaţiei, cercetării şi tineretului nr. 1.141/1.386/2007 privind modul de efectuare a pregătirii prin rezidenţiat în specialităţile prevăzute de Nomenclatorul specialităţilor medicale, medico-dentare şi farmaceutice pentru reţeaua de asistenţă medicală",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1023",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 5,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": true
+  },
+  {
+   "id": "317196",
+   "tip": "ORDIN",
+   "numar": "76",
+   "data_act": "2026-10-26",
+   "titlu": "ORDIN nr. 76 din 26 octombrie 2026",
+   "descriere": "pentru modificarea anexei nr. 4 la Ordinul ministrului sănătăţii publice şi al ministrului educaţiei, cercetării şi tineretului nr. 1.141/1.386/2007 privind modul de efectuare a pregătirii prin rezidenţiat în specialităţile prevăzute de Nomenclatorul specialităţilor medicale, medico-dentare şi farmaceutice pentru reţeaua de asistenţă medicală",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1023",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 5,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": true
+  },
+  {
+   "id": "317195",
+   "tip": "HOTARARE",
+   "numar": "1030",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.030 din 10 decembrie 2026",
+   "descriere": "privind modificarea valorii de inventar a unui bun imobil aflat în domeniul public al statului şi în administrarea Staţiunii de Cercetare-Dezvoltare pentru Viticultură şi Vinificaţie Iaşi din subordinea Academiei de Ştiinţe Agricole şi Silvice \"Gheorghe Ionescu-Şişeşti\", ca urmare a efectuării unor lucrări de reparaţii capitale",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1023",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-15",
+   "are_text": false
+  },
   {
    "id": "317194",
    "tip": "DECIZIE",
