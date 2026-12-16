@@ -1,29 +1,692 @@
 {
- "generated_at": "2026-12-15T14:00:05+00:00",
+ "generated_at": "2026-12-16T06:05:07+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2845,
- "new_this_run": 16,
+ "total": 2876,
+ "new_this_run": 31,
  "pages_scanned": 6,
  "categories": {
-  "Altele": 270,
+  "Justiție și afaceri interne": 350,
+  "Cultură, culte și sport": 37,
+  "Agricultură și dezvoltare rurală": 88,
+  "Altele": 272,
+  "Fiscalitate și buget": 220,
+  "Energie și mediu": 396,
+  "Administrație publică": 388,
+  "Afaceri externe și UE": 33,
+  "Transporturi și infrastructură": 159,
+  "Protecție socială și pensii": 62,
   "Sănătate": 130,
-  "Fiscalitate și buget": 214,
   "Economie, IMM și comerț": 200,
-  "Cultură, culte și sport": 35,
-  "Administrație publică": 379,
   "Muncă și dialog social": 44,
-  "Protecție socială și pensii": 61,
-  "Energie și mediu": 395,
   "Educație și cercetare": 439,
-  "Transporturi și infrastructură": 157,
-  "Justiție și afaceri interne": 344,
-  "Agricultură și dezvoltare rurală": 87,
-  "Afaceri externe și UE": 32,
   "Apărare și securitate națională": 21,
   "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317241",
+   "tip": "DECIZIE",
+   "numar": "117",
+   "data_act": "2026-10-26",
+   "titlu": "DECIZIA nr. 117 din 26 octombrie 2026",
+   "descriere": "referitoare la interpretarea dispozițiilor art. 144 din Legea nr. 360/2023",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317240",
+   "tip": "AMENDAMENT",
+   "numar": "",
+   "data_act": "2026-04-16",
+   "titlu": "AMENDAMENT din 16 aprilie 2026",
+   "descriere": "convenit între Guvernul României şi Banca de Dezvoltare a Consiliului Europei, prin schimbul de scrisori semnate la Bucureşti la 16 aprilie 2026 şi la Paris la 24 iunie 2026, la Acordul-cadru de împrumut dintre România şi Banca de Dezvoltare a Consiliului Europei, destinat finanţării proiectului privind reabilitarea monumentelor istorice din România, semnat la Bucureşti la 12 decembrie 2006 şi la Paris la 18 decembrie 2006",
+   "emitenti": [
+    "Act Internațional"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Cultură, culte și sport",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317239",
+   "tip": "HOTARARE",
+   "numar": "1024",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.024 din 10 decembrie 2026",
+   "descriere": "pentru aprobarea amendamentului convenit între Guvernul României şi Banca de Dezvoltare a Consiliului Europei, prin schimbul de scrisori semnate la Bucureşti la 16 aprilie 2026 şi la Paris la 24 iunie 2026, la Acordul-cadru de împrumut dintre România şi Banca de Dezvoltare a Consiliului Europei, destinat finanţării proiectului privind reabilitarea monumentelor istorice din România, semnat la Bucureşti la 12 decembrie 2006 şi la Paris la 18 decembrie 2006",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Cultură, culte și sport",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317238",
+   "tip": "ORD DE URGENTA",
+   "numar": "53",
+   "data_act": "2026-12-14",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 53 din 14 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea unor acte normative în domeniul agricol",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317237",
+   "tip": "DECRET",
+   "numar": "942",
+   "data_act": "2026-12-15",
+   "titlu": "DECRET nr. 942 din 15 decembrie 2026",
+   "descriere": "privind eliberarea din funcţie a unui procuror",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317236",
+   "tip": "DECRET",
+   "numar": "941",
+   "data_act": "2026-12-15",
+   "titlu": "DECRET nr. 941 din 15 decembrie 2026",
+   "descriere": "privind eliberarea din funcţie a unui judecător",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317235",
+   "tip": "DECRET",
+   "numar": "940",
+   "data_act": "2026-12-15",
+   "titlu": "DECRET nr. 940 din 15 decembrie 2026",
+   "descriere": "privind eliberarea din funcţie a unui judecător",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317234",
+   "tip": "DECRET",
+   "numar": "939",
+   "data_act": "2026-12-15",
+   "titlu": "DECRET nr. 939 din 15 decembrie 2026",
+   "descriere": "privind eliberarea din funcţie a unui judecător",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317233",
+   "tip": "DECRET",
+   "numar": "938",
+   "data_act": "2026-12-15",
+   "titlu": "DECRET nr. 938 din 15 decembrie 2026",
+   "descriere": "privind eliberarea din funcţie a unui judecător",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1026",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317232",
+   "tip": "HOTARARE",
+   "numar": "164",
+   "data_act": "2026-12-09",
+   "titlu": "HOTĂRÂRE nr. 164 din 9 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Regulamentului de organizare şi funcţionare a Inspecţiei Judiciare, aprobat prin Hotărârea Plenului Consiliului Superior al Magistraturii nr. 139/2024",
+   "emitenti": [
+    "Consiliul Superior al Magistraturii"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317231",
+   "tip": "ORDIN",
+   "numar": "183",
+   "data_act": "2026-12-08",
+   "titlu": "ORDIN nr. 183 din 8 decembrie 2026",
+   "descriere": "pentru modificarea Metodologiei pentru stabilirea distanţelor adecvate faţă de sursele potenţiale de risc din cadrul amplasamentelor care se încadrează în prevederile Legii nr. 59/2016 privind controlul asupra pericolelor de accident major în care sunt implicate substanţe periculoase în activităţile de amenajare a teritoriului şi urbanism, aprobată prin Ordinul viceprim-ministrului, ministrul dezvoltării regionale, administraţiei publice şi fondurilor europene, al viceprim-ministrului, ministrul mediului, şi al ministrului afacerilor interne nr. 3.710/1.212/99/2017",
+   "emitenti": [
+    "Ministerul Afacerilor Interne"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2027-01-14",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317230",
+   "tip": "ORDIN",
+   "numar": "2350",
+   "data_act": "2026-11-20",
+   "titlu": "ORDIN nr. 2.350 din 20 noiembrie 2026",
+   "descriere": "pentru modificarea Metodologiei pentru stabilirea distanţelor adecvate faţă de sursele potenţiale de risc din cadrul amplasamentelor care se încadrează în prevederile Legii nr. 59/2016 privind controlul asupra pericolelor de accident major în care sunt implicate substanţe periculoase în activităţile de amenajare a teritoriului şi urbanism, aprobată prin Ordinul viceprim-ministrului, ministrul dezvoltării regionale, administraţiei publice şi fondurilor europene, al viceprim-ministrului, ministrul mediului, şi al ministrului afacerilor interne nr. 3.710/1.212/99/2017",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2027-01-14",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317229",
+   "tip": "ORDIN",
+   "numar": "1396",
+   "data_act": "2026-11-10",
+   "titlu": "ORDIN nr. 1.396 din 10 noiembrie 2026",
+   "descriere": "pentru modificarea Metodologiei pentru stabilirea distanţelor adecvate faţă de sursele potenţiale de risc din cadrul amplasamentelor care se încadrează în prevederile Legii nr. 59/2016 privind controlul asupra pericolelor de accident major în care sunt implicate substanţe periculoase în activităţile de amenajare a teritoriului şi urbanism, aprobată prin Ordinul viceprim-ministrului, ministrul dezvoltării regionale, administraţiei publice şi fondurilor europene, al viceprim-ministrului, ministrul mediului, şi al ministrului afacerilor interne nr. 3.710/1.212/99/2017",
+   "emitenti": [
+    "Ministerul Dezvoltarii, Lucrarilor Publice si Administratiei"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2027-01-14",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317228",
+   "tip": "DECIZIE",
+   "numar": "557",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 557 din 15 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, prin detaşare, de către doamna Florentina Horgea a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Arad",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317227",
+   "tip": "DECIZIE",
+   "numar": "556",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 556 din 15 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, prin detaşare, de către doamna Isabela Sabin a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Neamţ",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317226",
+   "tip": "DECIZIE",
+   "numar": "555",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 555 din 15 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Alina-Mihaela Ciobotoiu a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Vâlcea",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317225",
+   "tip": "DECIZIE",
+   "numar": "554",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 554 din 15 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Melinda-Cecilia Aczél a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Covasna",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317224",
+   "tip": "DECIZIE",
+   "numar": "553",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 553 din 15 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Dana-Florentina Galan a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Brăila",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317223",
+   "tip": "DECIZIE",
+   "numar": "552",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 552 din 15 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către domnul Gigi-Dorinel Iancu a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Teleorman",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317222",
+   "tip": "DECIZIE",
+   "numar": "551",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 551 din 15 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către domnul Cristian-Gabriel Ordean a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Tulcea",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317221",
+   "tip": "DECIZIE",
+   "numar": "550",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 550 din 15 decembrie 2026",
+   "descriere": "privind numirea domnului Bogdan-Florin Cristea în funcţia de secretar de stat în cadrul Ministerului Dezvoltării, Lucrărilor Publice şi Administraţiei",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317220",
+   "tip": "DECIZIE",
+   "numar": "549",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 549 din 15 decembrie 2026",
+   "descriere": "privind numirea domnului Aurelian-Robert Călinoiu în funcţia de vicepreşedinte, cu rang de subsecretar de stat, al Centrului Euro-Atlantic pentru Rezilienţă",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317219",
+   "tip": "DECIZIE",
+   "numar": "548",
+   "data_act": "2026-12-15",
+   "titlu": "DECIZIE nr. 548 din 15 decembrie 2026",
+   "descriere": "privind constituirea, organizarea şi stabilirea atribuţiilor Comitetului interministerial pentru susţinerea industriei auto",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317218",
+   "tip": "HOTARARE",
+   "numar": "1043",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.043 din 14 decembrie 2026",
+   "descriere": "privind numirea unui consul general",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317217",
+   "tip": "HOTARARE",
+   "numar": "1042",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.042 din 14 decembrie 2026",
+   "descriere": "privind suplimentarea bugetului Secretariatului General al Guvernului pe anul 2026 din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317216",
+   "tip": "HOTARARE",
+   "numar": "1041",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.041 din 14 decembrie 2026",
+   "descriere": "privind alocarea unor sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea bugetului Ministerului Transporturilor şi Infrastructurii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317215",
+   "tip": "HOTARARE",
+   "numar": "1040",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.040 din 14 decembrie 2026",
+   "descriere": "privind alocarea unor sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea bugetului Ministerului Transporturilor şi Infrastructurii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317214",
+   "tip": "HOTARARE",
+   "numar": "1039",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.039 din 14 decembrie 2026",
+   "descriere": "privind alocarea unei sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea transferurilor din bugetul de stat către bugetul Fondului naţional unic de asigurări sociale de sănătate",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 6,
+   "termeni": [
+    "asigurari sociale",
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317213",
+   "tip": "HOTARARE",
+   "numar": "1038",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.038 din 14 decembrie 2026",
+   "descriere": "privind alocarea unei sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru municipiul Râmnicu Vâlcea, judeţul Vâlcea",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317212",
+   "tip": "HOTARARE",
+   "numar": "1037",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.037 din 14 decembrie 2026",
+   "descriere": "privind alocarea unei sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru judeţul Neamţ",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317211",
+   "tip": "HOTARARE",
+   "numar": "1036",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.036 din 14 decembrie 2026",
+   "descriere": "privind alocarea unor sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea bugetului Înaltei Curţi de Casaţie şi Justiţie, Parchetului de pe lângă Înalta Curte de Casaţie şi Justiţie şi Consiliului Superior al Magistraturii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1025",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
   {
    "id": "317210",
    "tip": "DECIZIE",
