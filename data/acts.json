@@ -1,29 +1,287 @@
 {
- "generated_at": "2026-12-16T06:05:07+00:00",
+ "generated_at": "2026-12-16T14:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2876,
- "new_this_run": 31,
+ "total": 2889,
+ "new_this_run": 13,
  "pages_scanned": 6,
  "categories": {
+  "Economie, IMM și comerț": 201,
+  "Sănătate": 133,
+  "Agricultură și dezvoltare rurală": 91,
+  "Altele": 274,
+  "Educație și cercetare": 440,
+  "Transporturi și infrastructură": 161,
+  "Fiscalitate și buget": 221,
   "Justiție și afaceri interne": 350,
   "Cultură, culte și sport": 37,
-  "Agricultură și dezvoltare rurală": 88,
-  "Altele": 272,
-  "Fiscalitate și buget": 220,
   "Energie și mediu": 396,
   "Administrație publică": 388,
   "Afaceri externe și UE": 33,
-  "Transporturi și infrastructură": 159,
   "Protecție socială și pensii": 62,
-  "Sănătate": 130,
-  "Economie, IMM și comerț": 200,
   "Muncă și dialog social": 44,
-  "Educație și cercetare": 439,
   "Apărare și securitate națională": 21,
   "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317253",
+   "tip": "ORDIN",
+   "numar": "1649",
+   "data_act": "2026-12-07",
+   "titlu": "ORDIN nr. 1.649 din 7 decembrie 2026",
+   "descriere": "privind aprobarea Ghidului solicitantului elaborat în baza Hotărârii Guvernului nr. 486/2026 privind stimularea investiţiilor în vederea realizării de produse cu deficit comercial din industria prelucrătoare - Revizia 2",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1027",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317252",
+   "tip": "NORMA",
+   "numar": "",
+   "data_act": "2026-12-07",
+   "titlu": "NORMA SANITAR-VETERINARĂ din 7 decembrie 2026",
+   "descriere": "privind procedurile de emitere şi de retragere de către direcţia sanitar-veterinară şi pentru siguranţa alimentelor judeţeană, respectiv a municipiului Bucureşti a documentului de împuternicire care atestă calitatea de medic veterinar de liberă practică împuternicit în exploataţiile comerciale, precum şi de păstrare a evidenţei, pentru fiecare exploataţie, a informaţiilor actualizate, conform art. 14 alin. (3) din anexa nr. 2^1 la Ordonanţa Guvernului nr. 42/2004 privind organizarea activităţii sanitar-veterinare şi pentru siguranţa alimentelor",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "1027",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317251",
+   "tip": "ORDIN",
+   "numar": "1059",
+   "data_act": "2026-12-07",
+   "titlu": "ORDIN nr. 1.059 din 7 decembrie 2026",
+   "descriere": "pentru aprobarea Normei sanitar-veterinare privind procedurile de emitere şi de retragere de către direcţia sanitar-veterinară şi pentru siguranţa alimentelor judeţeană, respectiv a municipiului Bucureşti a documentului de împuternicire care atestă calitatea de medic veterinar de liberă practică împuternicit în exploataţiile comerciale, precum şi de păstrare a evidenţei, pentru fiecare exploataţie, a informaţiilor actualizate, conform art. 14 alin. (3) din anexa nr. 2^1 la Ordonanţa Guvernului nr. 42/2004 privind organizarea activităţii sanitar-veterinare şi pentru siguranţa alimentelor",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "1027",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317250",
+   "tip": "HOTARARE",
+   "numar": "1048",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.048 din 14 decembrie 2026",
+   "descriere": "pentru modificarea art. 8 alin. (1^1) din Hotărârea Guvernului nr. 325/2025 privind aprobarea schemei \"Ajutor de minimis pentru aplicarea Programului de susţinere a producţiei de legume cultivate în spaţii protejate\", în perioada 2025-2027, a art. 8 alin. (1) din Hotărârea Guvernului nr. 402/2026 pentru aprobarea schemei \"Ajutor de minimis pentru aplicarea Programului de susţinere a producţiei de usturoi\", precum şi a art. 8 alin. (1) din Hotărârea Guvernului nr. 638/2026 privind aprobarea schemei \"Ajutor de minimis pentru aplicarea Programului de susţinere a producţiei de cartof de consum\" în anul 2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1027",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317249",
+   "tip": "PR-LEGE",
+   "numar": "969",
+   "data_act": "2026-11-23",
+   "titlu": "PROIECT DE LEGE nr. 969 din 23 noiembrie 2026",
+   "descriere": "privind regimul juridic al asociaţiilor de proprietari",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 4,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317248",
+   "tip": "ORDIN",
+   "numar": "5193",
+   "data_act": "2026-08-27",
+   "titlu": "ORDIN nr. 5.193 din 27 august 2026",
+   "descriere": "privind acordarea acreditării unităţii de învăţământ preuniversitar de stat Liceul Tehnologic de Transporturi Auto Craiova din judeţul Dolj",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317247",
+   "tip": "ORDIN",
+   "numar": "1253",
+   "data_act": "2026-12-11",
+   "titlu": "ORDIN nr. 1.253 din 11 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli modificat pe anul 2026 al Autorităţii Rutiere Române - ARR",
+   "emitenti": [
+    "Ministerul Transporturilor și Infrastructurii"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317246",
+   "tip": "ORDIN",
+   "numar": "701",
+   "data_act": "2026-12-14",
+   "titlu": "ORDIN nr. 701 din 14 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Ordinului ministrului sănătăţii publice nr. 1.509/2008 privind aprobarea Nomenclatorului de specialităţi medicale, medico-dentare şi farmaceutice pentru reţeaua de asistenţă medicală",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": true
+  },
+  {
+   "id": "317245",
+   "tip": "HOTARARE",
+   "numar": "1046",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.046 din 14 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli aferent activităţii de privatizare şi valorificare a activelor statului pe anul 2026 al Autorităţii pentru Administrarea Activelor Statului",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317244",
+   "tip": "HOTARARE",
+   "numar": "1045",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.045 din 14 decembrie 2026",
+   "descriere": "pentru modificarea anexei nr. 1 la Hotărârea Guvernului nr. 294/2015 privind aprobarea Programului naţional de cadastru şi carte funciară",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317243",
+   "tip": "HOTARARE",
+   "numar": "1044",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.044 din 14 decembrie 2026",
+   "descriere": "pentru modificarea Hotărârii Guvernului nr. 1.570/2022 privind stabilirea cadrului general de implementare a intervenţiilor specifice dezvoltării rurale cuprinse în Planul strategic PAC 2023-2027",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317242",
+   "tip": "HOTARARE",
+   "numar": "1013",
+   "data_act": "2026-12-04",
+   "titlu": "HOTĂRÂRE nr. 1.013 din 4 decembrie 2026",
+   "descriere": "pentru aprobarea Planului de management şi a Regulamentului Rezervaţiei Biosferei \"Delta Dunării\"",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1028",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-16",
+   "are_text": false
+  },
   {
    "id": "317241",
    "tip": "DECIZIE",
@@ -686,6 +944,26 @@
    ],
    "first_seen": "2026-12-16",
    "are_text": true
+  },
+  {
+   "id": "316380",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-15",
+   "titlu": "COMUNICAT din 15 decembrie 2026",
+   "descriere": "privind renunțarea la aplicarea pedepsei în cazul infracțiunii de conducere a unui vehicul fără permis de conducere și a infracțiunii de conducere a unui vehicul sub influența alcoolului sau a altor substanțe comise ulterior intrării în vigoare a Legii nr. 172 din 31 mai 2024",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2026-12-15",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-16",
+   "are_text": false
   },
   {
    "id": "317210",
