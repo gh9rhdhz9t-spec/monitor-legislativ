@@ -1,29 +1,285 @@
 {
- "generated_at": "2026-12-17T06:00:21+00:00",
+ "generated_at": "2026-12-17T14:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2903,
- "new_this_run": 14,
+ "total": 2918,
+ "new_this_run": 15,
  "pages_scanned": 6,
  "categories": {
-  "Sănătate": 136,
-  "Educație și cercetare": 441,
+  "Educație și cercetare": 443,
+  "Transporturi și infrastructură": 162,
+  "Sănătate": 141,
+  "Fiscalitate și buget": 226,
+  "Economie, IMM și comerț": 203,
+  "Justiție și afaceri interne": 352,
   "Energie și mediu": 398,
   "Altele": 276,
-  "Fiscalitate și buget": 224,
   "Administrație publică": 390,
   "Agricultură și dezvoltare rurală": 92,
-  "Economie, IMM și comerț": 201,
-  "Transporturi și infrastructură": 161,
-  "Justiție și afaceri interne": 350,
+  "Protecție socială și pensii": 63,
   "Cultură, culte și sport": 37,
   "Afaceri externe și UE": 33,
-  "Protecție socială și pensii": 62,
   "Muncă și dialog social": 44,
   "Apărare și securitate națională": 21,
   "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317280",
+   "tip": "ORDIN",
+   "numar": "6072",
+   "data_act": "2026-11-16",
+   "titlu": "ORDIN nr. 6.072 din 16 noiembrie 2026",
+   "descriere": "privind aprobarea programelor pentru examenul naţional pentru definitivare în învăţământul preuniversitar",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": true
+  },
+  {
+   "id": "317279",
+   "tip": "ORDIN",
+   "numar": "1256",
+   "data_act": "2026-12-11",
+   "titlu": "ORDIN nr. 1.256 din 11 decembrie 2026",
+   "descriere": "pentru modificarea anexei la Ordinul ministrului transporturilor şi infrastructurii nr. 1.448/2023 pentru aprobarea listei proiectelor analizate, aprobate şi propuse spre implementare potrivit prevederilor art. 11^2 din Ordonanţa de urgenţă a Guvernului nr. 12/1998 privind transportul pe căile ferate române şi reorganizarea Societăţii Naţionale a Căilor Ferate Române, precum şi pentru mandatarea companiei naţionale care administrează infrastructura feroviară pentru constituirea parteneriatelor şi pentru încheierea protocoalelor de implementare a proiectelor",
+   "emitenti": [
+    "Ministerul Transporturilor și Infrastructurii"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317278",
+   "tip": "ORDIN",
+   "numar": "1072",
+   "data_act": "2026-12-14",
+   "titlu": "ORDIN nr. 1.072 din 14 decembrie 2026",
+   "descriere": "privind modificarea Ordinului preşedintelui Autorităţii Naţionale Sanitare Veterinare şi pentru Siguranţa Alimentelor nr. 64/2007 pentru aprobarea Normei sanitare veterinare privind organizarea şi desfăşurarea activităţii de control oficial sanitar-veterinar efectuat de către personalul de specialitate în unităţile care produc alimente de origine animală",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317277",
+   "tip": "ORDIN",
+   "numar": "1056",
+   "data_act": "2026-12-07",
+   "titlu": "ORDIN nr. 1.056 din 7 decembrie 2026",
+   "descriere": "pentru modificarea Ordinului preşedintelui Autorităţii Naţionale Sanitare Veterinare şi pentru Siguranţa Alimentelor nr. 113/2008 privind aprobarea Instrucţiunilor pentru organizarea şi desfăşurarea activităţii de control oficial în unităţile de prelucrare, procesare, depozitare, transport, valorificare şi comercializare a produselor şi subproduselor alimentare de origine nonanimală",
+   "emitenti": [
+    "Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317276",
+   "tip": "ORDIN",
+   "numar": "612",
+   "data_act": "2026-12-10",
+   "titlu": "ORDIN nr. 612 din 10 decembrie 2026",
+   "descriere": "pentru completarea anexei la Ordinul ministrului sănătăţii publice nr. 1.597/2006 pentru numirea membrilor comisiilor de avizare a donării de la donatorul viu",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": true
+  },
+  {
+   "id": "317275",
+   "tip": "ORDIN",
+   "numar": "203",
+   "data_act": "2026-12-07",
+   "titlu": "ORDIN nr. 203 din 7 decembrie 2026",
+   "descriere": "pentru stabilirea procedurii de punere în aplicare a prevederilor art. VIII alin. (1) din Ordonanţa de urgenţă a Guvernului nr. 156/2024 privind unele măsuri fiscal-bugetare în domeniul cheltuielilor publice pentru fundamentarea bugetului general consolidat pe anul 2025, pentru modificarea şi completarea unor acte normative, precum şi pentru prorogarea unor termene, precum şi ale art. XXIII alin. (1) din Legea nr. 141/2025 privind unele măsuri fiscal-bugetare",
+   "emitenti": [
+    "Autoritatea pentru Administrarea Activelor Statului"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317274",
+   "tip": "HOTARARE",
+   "numar": "1051",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.051 din 14 decembrie 2026",
+   "descriere": "privind actualizarea elementelor-cadru de descriere tehnică şi a valorilor de inventar ale unor imobile aflate în domeniul public al statului şi în administrarea Ministerului Sănătăţii prin Institutul Naţional de Boli Infecţioase \"Prof. Dr. Matei Balş\"",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317273",
+   "tip": "HOTARARE",
+   "numar": "1034",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.034 din 10 decembrie 2026",
+   "descriere": "privind modificarea şi completarea Hotărârii Guvernului nr. 601/2026 pentru aprobarea programului de sprijin pentru românii din diaspora care doresc să îşi deschidă afaceri în România \"Diaspora investeşte acasă\" şi mandatarea Băncii de Investiţii şi Dezvoltare - S.A. cu implementarea acestuia",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317272",
+   "tip": "HOTARARE",
+   "numar": "1031",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.031 din 10 decembrie 2026",
+   "descriere": "privind trecerea unor bunuri imobile aflate în administrarea Staţiunii de Cercetări Sericicole Băneasa Bucureşti din subordinea Academiei de Ştiinţe Agricole şi Silvice \"Gheorghe Ionescu-Şişeşti\" din domeniul public al statului în domeniul privat al acestuia, în vederea scoaterii din funcţiune, valorificării şi, după caz, casării",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317271",
+   "tip": "HOTARARE",
+   "numar": "1029",
+   "data_act": "2026-12-10",
+   "titlu": "HOTĂRÂRE nr. 1.029 din 10 decembrie 2026",
+   "descriere": "privind actualizarea valorii de inventar a unui imobil aflat în domeniul public al statului şi în administrarea Ministerului Afacerilor Interne - Inspectoratul de Poliţie Judeţean Ialomiţa, ca urmare a finalizării unui obiectiv de investiţii şi a reevaluării",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317270",
+   "tip": "DECIZIE",
+   "numar": "207",
+   "data_act": "2026-03-05",
+   "titlu": "DECIZIA nr. 207 din 5 martie 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a sintagmelor \"funcţionar public\" şi \"folos patrimonial\" din cuprinsul dispoziţiilor art. 301 din Codul penal",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1031",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 3,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317269",
+   "tip": "NORMA",
+   "numar": "",
+   "data_act": "2026-12-16",
+   "titlu": "NORME METODOLOGICE din 16 decembrie 2026",
+   "descriere": "privind încheierea exerciţiului bugetar al anului 2026",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
   {
    "id": "317267",
    "tip": "ORDIN",
@@ -328,6 +584,48 @@
    "are_text": false
   },
   {
+   "id": "316382",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-16",
+   "titlu": "COMUNICAT din 16 decembrie 2026",
+   "descriere": "privind încălcarea principiului egalității în drepturi prin reglementarea diferențiată a pensiilor de serviciu ale consilierilor de conturi",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [
+    "pensii"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "316381",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-16",
+   "titlu": "COMUNICAT din 16 decembrie 2026",
+   "descriere": "privind obiecția de neconstituționalitate a dispozițiilor art. I și art. II din Legea privind aprobarea Ordonanței Guvernului nr. 43/2024 pentru modificarea și completarea Legii nr. 422/2001 privind protejarea monumentelor istorice",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
    "id": "317253",
    "tip": "ORDIN",
    "numar": "1649",
@@ -583,6 +881,26 @@
     "guvernul"
    ],
    "first_seen": "2026-12-16",
+   "are_text": false
+  },
+  {
+   "id": "317268",
+   "tip": "ANEXA",
+   "numar": "",
+   "data_act": "2026-11-19",
+   "titlu": "ANEXE din 19 noiembrie 2026",
+   "descriere": "privind aprobarea procedurii de control şi evaluare a unităţilor farmaceutice cu privire la Regulile de bună practică",
+   "emitenti": [
+    "Colegiul Farmaciștilor din România"
+   ],
+   "monitor_nr": "1024",
+   "data_publicare": "2026-12-15",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-17",
    "are_text": false
   },
   {
