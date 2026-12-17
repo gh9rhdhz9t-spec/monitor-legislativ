@@ -1,21 +1,21 @@
 {
- "generated_at": "2026-12-16T14:00:05+00:00",
+ "generated_at": "2026-12-17T06:00:21+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2889,
- "new_this_run": 13,
+ "total": 2903,
+ "new_this_run": 14,
  "pages_scanned": 6,
  "categories": {
+  "Sănătate": 136,
+  "Educație și cercetare": 441,
+  "Energie și mediu": 398,
+  "Altele": 276,
+  "Fiscalitate și buget": 224,
+  "Administrație publică": 390,
+  "Agricultură și dezvoltare rurală": 92,
   "Economie, IMM și comerț": 201,
-  "Sănătate": 133,
-  "Agricultură și dezvoltare rurală": 91,
-  "Altele": 274,
-  "Educație și cercetare": 440,
   "Transporturi și infrastructură": 161,
-  "Fiscalitate și buget": 221,
   "Justiție și afaceri interne": 350,
   "Cultură, culte și sport": 37,
-  "Energie și mediu": 396,
-  "Administrație publică": 388,
   "Afaceri externe și UE": 33,
   "Protecție socială și pensii": 62,
   "Muncă și dialog social": 44,
@@ -24,6 +24,309 @@
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317267",
+   "tip": "ORDIN",
+   "numar": "2191",
+   "data_act": "2026-11-27",
+   "titlu": "ORDIN nr. 2.191 din 27 noiembrie 2026",
+   "descriere": "pentru completarea Ordinului preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 516/2023 privind aprobarea regulilor de confirmare din punctul de vedere al datelor clinice şi medicale la nivel de pacient pentru cazurile spitalizate în regim de spitalizare continuă şi de zi , precum şi a metodologiei de evaluare a cazurilor neconfirmate din punctul de vedere al datelor clinice şi medicale pentru care se solicită reconfirmarea",
+   "emitenti": [
+    "Casa Națională de Asigurări de Sănătate"
+   ],
+   "monitor_nr": "1030",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "casa nationala de asigurari de sanatate"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": true
+  },
+  {
+   "id": "317266",
+   "tip": "ORDIN",
+   "numar": "6297",
+   "data_act": "2026-12-15",
+   "titlu": "ORDIN nr. 6.297 din 15 decembrie 2026",
+   "descriere": "pentru completarea anexei la Ordinul ministrului sănătăţii şi al ministrului educaţiei şi cercetării nr. 1.462/5.761/2026 privind aprobarea Metodologiei pentru desfăşurarea concursului de admitere în rezidenţiat pe loc şi pe post în medicină, medicină dentară şi farmacie, sesiunea 15 noiembrie 2026",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1030",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": true
+  },
+  {
+   "id": "317265",
+   "tip": "ORDIN",
+   "numar": "700",
+   "data_act": "2026-12-14",
+   "titlu": "ORDIN nr. 700 din 14 decembrie 2026",
+   "descriere": "pentru completarea anexei la Ordinul ministrului sănătăţii şi al ministrului educaţiei şi cercetării nr. 1.462/5.761/2026 privind aprobarea Metodologiei pentru desfăşurarea concursului de admitere în rezidenţiat pe loc şi pe post în medicină, medicină dentară şi farmacie, sesiunea 15 noiembrie 2026",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1030",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": true
+  },
+  {
+   "id": "317264",
+   "tip": "HOTARARE",
+   "numar": "1049",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.049 din 14 decembrie 2026",
+   "descriere": "pentru completarea art. 2 din Hotărârea Guvernului nr. 1.084/2021 privind actualizarea valorii de inventar a imobilului 3006, aflat în domeniul public al statului şi în administrarea Ministerului Apărării Naţionale, transmiterea acestuia în domeniul public al municipiului Galaţi, judeţul Galaţi, şi modificarea anexei nr. 4 la Hotărârea Guvernului nr. 1.705/2006 pentru aprobarea inventarului centralizat al bunurilor din domeniul public al statului",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1030",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317263",
+   "tip": "HOTARARE",
+   "numar": "179",
+   "data_act": "2026-12-16",
+   "titlu": "HOTĂRÂRE nr. 179 din 16 decembrie 2026",
+   "descriere": "pentru modificarea Hotărârii Senatului nr. 134/2024 privind aprobarea componenţei numerice şi nominale a comisiilor permanente ale Senatului",
+   "emitenti": [
+    "Senatul"
+   ],
+   "monitor_nr": "1030",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "senatul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317262",
+   "tip": "HOTARARE",
+   "numar": "178",
+   "data_act": "2026-12-16",
+   "titlu": "HOTĂRÂRE nr. 178 din 16 decembrie 2026",
+   "descriere": "privind bugetul Senatului României pe anul 2027",
+   "emitenti": [
+    "Senatul"
+   ],
+   "monitor_nr": "1030",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "senatul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317261",
+   "tip": "ORDIN",
+   "numar": "1683",
+   "data_act": "2026-12-16",
+   "titlu": "ORDIN nr. 1.683 din 16 decembrie 2026",
+   "descriere": "pentru aprobarea Normelor metodologice privind încheierea exerciţiului bugetar al anului 2026",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317260",
+   "tip": "DECIZIE",
+   "numar": "559",
+   "data_act": "2026-12-16",
+   "titlu": "DECIZIE nr. 559 din 16 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, prin detaşare, de către doamna Teodora-Elena Zaldea a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Autorităţii Naţionale pentru Cercetare",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317259",
+   "tip": "DECIZIE",
+   "numar": "558",
+   "data_act": "2026-12-16",
+   "titlu": "DECIZIE nr. 558 din 16 decembrie 2026",
+   "descriere": "privind numirea doamnei Nicoleta-Claudia Popa în funcţia de secretar de stat al Departamentului pentru Românii de Pretutindeni",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317258",
+   "tip": "HOTARARE",
+   "numar": "1050",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.050 din 14 decembrie 2026",
+   "descriere": "privind actualizarea valorii de inventar a unor bunuri imobile aflate în domeniul public al statului şi în administrarea Ministerului Sănătăţii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317257",
+   "tip": "DECRET",
+   "numar": "944",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 944 din 16 decembrie 2026",
+   "descriere": "privind trecerea în rezervă a unui general-maior cu două stele din Ministerul Apărării Naţionale",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317256",
+   "tip": "DECRET",
+   "numar": "943",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 943 din 16 decembrie 2026",
+   "descriere": "pentru eliberarea din funcţie a unui consilier de stat",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317255",
+   "tip": "HOTARARE",
+   "numar": "89",
+   "data_act": "2026-12-16",
+   "titlu": "HOTĂRÂRE nr. 89 din 16 decembrie 2026",
+   "descriere": "privind bugetul Camerei Deputaţilor pe anul 2027",
+   "emitenti": [
+    "Camera Deputaților"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "camera deputatilor"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
+  {
+   "id": "317254",
+   "tip": "MOTIUNE",
+   "numar": "3",
+   "data_act": "2026-12-16",
+   "titlu": "MOŢIUNE SIMPLĂ nr. MS3 din 16 decembrie 2026",
+   "descriere": "\"Ministrul agriculturii: promisiuni la hectar, rezultate la cântar\"",
+   "emitenti": [
+    "Camera Deputaților"
+   ],
+   "monitor_nr": "1029",
+   "data_publicare": "2026-12-16",
+   "data_vigoare": "2026-12-16",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [
+    "camera deputatilor"
+   ],
+   "first_seen": "2026-12-17",
+   "are_text": false
+  },
   {
    "id": "317253",
    "tip": "ORDIN",
