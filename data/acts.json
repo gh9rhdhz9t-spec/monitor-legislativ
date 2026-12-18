@@ -1,29 +1,595 @@
 {
- "generated_at": "2026-12-18T06:01:21+00:00",
+ "generated_at": "2026-12-18T14:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 2918,
- "new_this_run": 0,
+ "total": 2945,
+ "new_this_run": 27,
  "pages_scanned": 6,
  "categories": {
-  "Educație și cercetare": 443,
-  "Transporturi și infrastructură": 162,
-  "Sănătate": 141,
-  "Fiscalitate și buget": 226,
-  "Economie, IMM și comerț": 203,
-  "Justiție și afaceri interne": 352,
+  "Sănătate": 145,
+  "Educație și cercetare": 445,
+  "Economie, IMM și comerț": 209,
+  "Agricultură și dezvoltare rurală": 95,
+  "Fiscalitate și buget": 227,
+  "Transporturi și infrastructură": 165,
+  "Altele": 277,
+  "Administrație publică": 391,
+  "Cultură, culte și sport": 39,
+  "Digitalizare și comunicații": 29,
+  "Justiție și afaceri interne": 354,
   "Energie și mediu": 398,
-  "Altele": 276,
-  "Administrație publică": 390,
-  "Agricultură și dezvoltare rurală": 92,
   "Protecție socială și pensii": 63,
-  "Cultură, culte și sport": 37,
   "Afaceri externe și UE": 33,
   "Muncă și dialog social": 44,
   "Apărare și securitate națională": 21,
-  "Digitalizare și comunicații": 27,
   "Economie socială": 10
  },
  "acts": [
+  {
+   "id": "317306",
+   "tip": "HOTARARE",
+   "numar": "43",
+   "data_act": "2026-12-03",
+   "titlu": "HOTĂRÂRE nr. 43 din 3 decembrie 2026",
+   "descriere": "pentru completarea Hotărârii Consiliului naţional al Ordinului Asistenţilor Medicali Generalişti, Moaşelor şi Asistenţilor Medicali din România nr. 35/2015 privind eliberarea Certificatului de membru al Ordinului Asistenţilor Medicali Generalişti, Moaşelor şi Asistenţilor Medicali din România însoţit de avizul anual",
+   "emitenti": [
+    "Ordinul Asistenților Medicali Generaliști, Moașelor și Asistenților Medicali din România"
+   ],
+   "monitor_nr": "1034",
+   "data_publicare": "2026-12-18",
+   "data_vigoare": "2026-12-18",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317305",
+   "tip": "METODOLOGIE",
+   "numar": "",
+   "data_act": "2026-12-08",
+   "titlu": "METODOLOGIE din 8 decembrie 2026",
+   "descriere": "privind fundamentarea cifrei de şcolarizare pentru învăţământul preuniversitar de stat, evidenţa efectivelor de antepreşcolari/preşcolari şi elevi şcolarizaţi în unităţile de învăţământ particular pentru anul şcolar 2027-2028",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1034",
+   "data_publicare": "2026-12-18",
+   "data_vigoare": "2026-12-18",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317304",
+   "tip": "ORDIN",
+   "numar": "6235",
+   "data_act": "2026-12-08",
+   "titlu": "ORDIN nr. 6.235 din 8 decembrie 2026",
+   "descriere": "pentru aprobarea Metodologiei privind fundamentarea cifrei de şcolarizare pentru învăţământul preuniversitar de stat, evidenţa efectivelor de antepreşcolari/preşcolari şi elevi şcolarizaţi în unităţile de învăţământ particular pentru anul şcolar 2027-2028",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1034",
+   "data_publicare": "2026-12-18",
+   "data_vigoare": "2026-12-18",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317303",
+   "tip": "INSTRUCTIUNI",
+   "numar": "",
+   "data_act": "2026-12-10",
+   "titlu": "INSTRUCȚIUNE TEHNICĂ din 10 decembrie 2026",
+   "descriere": "pentru punerea în aplicare a Legii nr. 141/2026 privind aplicarea unor măsuri pentru accelerarea implementării investiţiilor publice în domeniul construcţiilor, în cazul proiectelor finanţate prin Programul operaţional regional 2014-2020 declarate nefuncţionale",
+   "emitenti": [
+    "Ministerul Investitiilor si Proiectelor Europene"
+   ],
+   "monitor_nr": "1034",
+   "data_publicare": "2026-12-18",
+   "data_vigoare": "2026-12-18",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317302",
+   "tip": "ORDIN",
+   "numar": "2280",
+   "data_act": "2026-12-10",
+   "titlu": "ORDIN nr. 2.280 din 10 decembrie 2026",
+   "descriere": "privind aprobarea Instrucţiunii tehnice pentru punerea în aplicare a Legii nr. 141/2026 privind aplicarea unor măsuri pentru accelerarea implementării investiţiilor publice în domeniul construcţiilor, în cazul proiectelor finanţate prin Programul operaţional regional 2014-2020 declarate nefuncţionale",
+   "emitenti": [
+    "Ministerul Investitiilor si Proiectelor Europene"
+   ],
+   "monitor_nr": "1034",
+   "data_publicare": "2026-12-18",
+   "data_vigoare": "2026-12-18",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317301",
+   "tip": "ORDIN",
+   "numar": "487",
+   "data_act": "2026-11-26",
+   "titlu": "ORDIN nr. 487 din 26 noiembrie 2026",
+   "descriere": "privind aprobarea Regulamentului de organizare şi funcţionare al Spitalului Clinic de Urgenţă \"Sf. Pantelimon\"",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1034",
+   "data_publicare": "2026-12-18",
+   "data_vigoare": "2026-12-18",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317300",
+   "tip": "ORDIN",
+   "numar": "340",
+   "data_act": "2026-12-15",
+   "titlu": "ORDIN nr. 340 din 15 decembrie 2026",
+   "descriere": "privind modificarea Ordinului ministrului agriculturii şi dezvoltării rurale nr. 57/2026 privind aprobarea denumirilor comerciale ale speciilor de peşti şi altor vieţuitoare acvatice, acceptate pe teritoriul României",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "1034",
+   "data_publicare": "2026-12-18",
+   "data_vigoare": "2026-12-18",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317298",
+   "tip": "ORDIN",
+   "numar": "72",
+   "data_act": "2026-12-15",
+   "titlu": "ORDIN nr. 72 din 15 decembrie 2026",
+   "descriere": "privind aprobarea contribuţiei pentru cogenerarea de înaltă eficienţă",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Energiei"
+   ],
+   "monitor_nr": "1033",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317297",
+   "tip": "ORDIN",
+   "numar": "1284",
+   "data_act": "2026-12-17",
+   "titlu": "ORDIN nr. 1.284 din 17 decembrie 2026",
+   "descriere": "pentru modificarea Ordinului ministrului transporturilor şi infrastructurii nr. 153/2011 privind modificarea şi completarea Regulamentului pentru circulaţia trenurilor şi manevra vehiculelor feroviare - nr. 005, aprobat prin Ordinul ministrului transporturilor, construcţiilor şi turismului nr. 1.816/2005 , şi pentru definirea trenurilor de călători în funcţie de serviciile oferite de operatorii de transport feroviar de călători",
+   "emitenti": [
+    "Ministerul Transporturilor și Infrastructurii"
+   ],
+   "monitor_nr": "1033",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317296",
+   "tip": "ORDIN",
+   "numar": "339",
+   "data_act": "2026-12-15",
+   "titlu": "ORDIN nr. 339 din 15 decembrie 2026",
+   "descriere": "pentru modificarea Ordinului ministrului agriculturii şi dezvoltării rurale nr. 57/2023 privind aprobarea modelelor cererilor de plată pentru intervenţia DR-06 - Bunăstarea animalelor din cadrul Planului strategic PAC 2023-2027",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317295",
+   "tip": "ORDIN",
+   "numar": "338",
+   "data_act": "2026-12-15",
+   "titlu": "ORDIN nr. 338 din 15 decembrie 2026",
+   "descriere": "pentru modificarea anexei la Ordinul ministrului agriculturii şi dezvoltării rurale nr. 537/2024 privind aprobarea modalităţii de implementare, de îndeplinire a criteriilor de eligibilitate, a condiţiilor şi altor cerinţe specifice, inclusiv tipurile de documente justificative, începând cu anul 2025, pentru intervenţia DR-06 Bunăstarea animalelor din cadrul Planului strategic PAC 2023-2027 şi pentru modificarea art. 3 din Ordinul ministrului agriculturii şi dezvoltării rurale nr. 57/2023 privind aprobarea modelelor cererilor de plată pentru intervenţia DR-06 - Bunăstarea animalelor din cadrul Planului strategic PAC 2023-2027",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317294",
+   "tip": "DECIZIE",
+   "numar": "560",
+   "data_act": "2026-12-17",
+   "titlu": "DECIZIE nr. 560 din 17 decembrie 2026",
+   "descriere": "pentru modificarea Deciziei prim-ministrului nr. 412/2024 privind constituirea Comitetului interministerial de coordonare pentru pregătirea, organizarea şi desfăşurarea Festivalului Olimpic al Tineretului European - F.O.T.E. - ediţia de iarnă, 2027",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317293",
+   "tip": "HOTARARE",
+   "numar": "1047",
+   "data_act": "2026-12-14",
+   "titlu": "HOTĂRÂRE nr. 1.047 din 14 decembrie 2026",
+   "descriere": "privind actualizarea valorii de inventar a unor bunuri imobile aflate în domeniul public al statului şi în administrarea Ministerului Dezvoltării, Lucrărilor Publice şi Administraţiei",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317292",
+   "tip": "DECRET",
+   "numar": "950",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 950 din 16 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru completarea art. 35 din Ordonanţa de urgenţă a Guvernului nr. 195/2002 privind circulaţia pe drumurile publice",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317291",
+   "tip": "LEGE",
+   "numar": "230",
+   "data_act": "2026-12-17",
+   "titlu": "LEGE nr. 230 din 17 decembrie 2026",
+   "descriere": "pentru completarea art. 35 din Ordonanţa de urgenţă a Guvernului nr. 195/2002 privind circulaţia pe drumurile publice",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-20",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 4,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317290",
+   "tip": "DECRET",
+   "numar": "949",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 949 din 16 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru modificarea şi completarea art. 22 din Ordonanţa Guvernului nr. 38/2015 privind soluţionarea alternativă a litigiilor dintre consumatori şi comercianţi",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317289",
+   "tip": "LEGE",
+   "numar": "229",
+   "data_act": "2026-12-17",
+   "titlu": "LEGE nr. 229 din 17 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea art. 22 din Ordonanţa Guvernului nr. 38/2015 privind soluţionarea alternativă a litigiilor dintre consumatori şi comercianţi",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-20",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 4,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317288",
+   "tip": "DECRET",
+   "numar": "948",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 948 din 16 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru modificarea şi completarea Legii nr. 95/2006 privind reforma în domeniul sănătăţii",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317287",
+   "tip": "LEGE",
+   "numar": "228",
+   "data_act": "2026-12-17",
+   "titlu": "LEGE nr. 228 din 17 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Legii nr. 95/2006 privind reforma în domeniul sănătăţii",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-20",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 5,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317286",
+   "tip": "DECRET",
+   "numar": "947",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 947 din 16 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru aprobarea majorării capitalului deţinut de România la Banca pentru Comerţ şi Dezvoltare a Mării Negre, în conformitate cu Rezoluţia nr. 220 a Consiliului guvernatorilor Băncii pentru Comerţ şi Dezvoltare a Mării Negre privind finalizarea alocării cotelor subscrise de statele membre şi încheierea celei de-a doua majorări de capital a Băncii pentru Comerţ şi Dezvoltare a Mării Negre",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "alocatie"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317285",
+   "tip": "LEGE",
+   "numar": "227",
+   "data_act": "2026-12-17",
+   "titlu": "LEGE nr. 227 din 17 decembrie 2026",
+   "descriere": "pentru aprobarea majorării capitalului deţinut de România la Banca pentru Comerţ şi Dezvoltare a Mării Negre, în conformitate cu Rezoluţia nr. 220 a Consiliului guvernatorilor Băncii pentru Comerţ şi Dezvoltare a Mării Negre privind finalizarea alocării cotelor subscrise de statele membre şi încheierea celei de-a doua majorări de capital a Băncii pentru Comerţ şi Dezvoltare a Mării Negre",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-20",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 5,
+   "termeni": [
+    "alocatie",
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317284",
+   "tip": "DECRET",
+   "numar": "946",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 946 din 16 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru completarea Legii educaţiei fizice şi sportului nr. 69/2000",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Cultură, culte și sport",
+   "scor": 4,
+   "termeni": [
+    "spor"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317283",
+   "tip": "LEGE",
+   "numar": "226",
+   "data_act": "2026-12-17",
+   "titlu": "LEGE nr. 226 din 17 decembrie 2026",
+   "descriere": "pentru completarea Legii educaţiei fizice şi sportului nr. 69/2000",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-20",
+   "vigoare_text": "",
+   "categorie": "Cultură, culte și sport",
+   "scor": 6,
+   "termeni": [
+    "spor",
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "317282",
+   "tip": "DECRET",
+   "numar": "945",
+   "data_act": "2026-12-16",
+   "titlu": "DECRET nr. 945 din 16 decembrie 2026",
+   "descriere": "pentru promulgarea Legii privind aprobarea plăţii cotizaţiilor de participare a Directoratului Naţional de Securitate Cibernetică la Forumul Internaţional al Echipelor de Răspuns la Incidente de Securitate Cibernetică (Forum of Incident Response and Security Teams-FIRST) şi la Forumul TF/CSIRT Trusted Introducer (TI)",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Digitalizare și comunicații",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317281",
+   "tip": "LEGE",
+   "numar": "225",
+   "data_act": "2026-12-17",
+   "titlu": "LEGE nr. 225 din 17 decembrie 2026",
+   "descriere": "privind aprobarea plăţii cotizaţiilor de participare a Directoratului Naţional de Securitate Cibernetică la Forumul Internaţional al Echipelor de Răspuns la Incidente de Securitate Cibernetică (Forum of Incident Response and Security Teams-FIRST) şi la Forumul TF/CSIRT Trusted Introducer (TI)",
+   "emitenti": [
+    "Parlamentul"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-20",
+   "vigoare_text": "",
+   "categorie": "Digitalizare și comunicații",
+   "scor": 4,
+   "termeni": [
+    "parlamentul"
+   ],
+   "first_seen": "2026-12-18",
+   "are_text": true
+  },
+  {
+   "id": "316384",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-17",
+   "titlu": "COMUNICAT din 17 decembrie 2026",
+   "descriere": "privind neconstituționalitatea reglementării conflictului de interese în domeniul reformei sănătății prin raportare la principiile legalității, dreptului la muncă și dreptului la viața privată",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "316383",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-17",
+   "titlu": "COMUNICAT din 17 decembrie 2026",
+   "descriere": "privind interpretarea art. 938 alin. (5) din Codul de procedură civilă privind posibilitatea instituirii măsurilor de ocrotire în lipsa consimțământului și a evaluărilor medicale și psihologice",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-18",
+   "are_text": false
+  },
   {
    "id": "317280",
    "tip": "ORDIN",
