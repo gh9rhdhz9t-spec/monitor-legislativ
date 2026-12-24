@@ -2084,3 +2084,347 @@ Cele mai relevante acte din aceasta rulare:
   [8] Fiscalitate și buget — ORDIN nr. 685 din 29 mai 2026
   [8] Muncă și dialog social — DECIZIA nr. 40 din 9 martie 2026
 dist/radar-legislativ.html — 1200 acte, 161 cu text integral, 4.24 MB
+[2026-12-19 11:20:51] Gata: 0 acte noi, 2945 în total. Artefactul poate fi republicat.
+[2026-12-19 11:20:51] Date noi publicate pe GitHub; rutina din cloud le va prelua.
+[2026-12-19 16:00:05] ── pornesc actualizarea ──
+  ! HTTP Error 500: Internal Server Error (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 500: Internal Server Error (incercarea 2/5), reincerc in 10s
+  ! HTTP Error 500: Internal Server Error (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 500: Internal Server Error (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 500: Internal Server Error (incercarea 2/5), reincerc in 10s
+  ! HTTP Error 500: Internal Server Error (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 500: Internal Server Error (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 500: Internal Server Error (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+  · sesiune initializata (1 cookie-uri)
+  50 acte (total unic: 50)
+→ pagina 2/6
+  50 acte (total unic: 100)
+→ pagina 3/6
+  · sesiune initializata (1 cookie-uri)
+  50 acte (total unic: 150)
+→ pagina 4/6
+  50 acte (total unic: 200)
+→ pagina 5/6
+  · sesiune initializata (1 cookie-uri)
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=5&rezultatePerPagina=5: HTTP Error 500: Internal Server Error
+[2026-12-19 16:03:22] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-19 16:03:22] Colectarea a eșuat (cod 1).
+[2026-12-20 08:11:12] ── pornesc actualizarea ──
+  ! HTTP Error 500: Internal Server Error (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 500: Internal Server Error (incercarea 2/5), reincerc in 10s
+  ! The read operation timed out (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 500: Internal Server Error (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 500: Internal Server Error (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+  · sesiune initializata (1 cookie-uri)
+  · sesiune initializata (1 cookie-uri)
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 500: Internal Server Error
+[2026-12-20 09:37:55] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-20 09:37:55] Colectarea a eșuat (cod 1).
+[2026-12-20 16:00:05] ── pornesc actualizarea ──
+  ! HTTP Error 500: Internal Server Error (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 500: Internal Server Error (incercarea 2/5), reincerc in 10s
+  ! HTTP Error 500: Internal Server Error (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 500: Internal Server Error (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 500: Internal Server Error (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+  · sesiune initializata (1 cookie-uri)
+  · sesiune initializata (1 cookie-uri)
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 500: Internal Server Error
+[2026-12-20 16:02:29] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-20 16:02:29] Colectarea a eșuat (cod 1).
+[2026-12-21 08:11:39] ── pornesc actualizarea ──
+  ! nu am putut initializa sesiunea: HTTP Error 500: Internal Server Error
+  ! HTTP Error 500: Internal Server Error (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 500: Internal Server Error (incercarea 2/5), reincerc in 10s
+  ! nu am putut initializa sesiunea: HTTP Error 500: Internal Server Error
+  ! The read operation timed out (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 500: Internal Server Error (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 500: Internal Server Error (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 500: Internal Server Error
+[2026-12-21 08:53:07] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-21 08:53:07] Colectarea a eșuat (cod 1).
+[2026-12-21 16:00:05] ── pornesc actualizarea ──
+  ! nu am putut initializa sesiunea: The read operation timed out
+  ! The read operation timed out (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 502: Bad Gateway (incercarea 2/5), reincerc in 10s
+  ! nu am putut initializa sesiunea: The read operation timed out
+  ! The read operation timed out (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 502: Bad Gateway (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 502: Bad Gateway (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 502: Bad Gateway
+[2026-12-21 16:06:21] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-21 16:06:21] Colectarea a eșuat (cod 1).
+[2026-12-22 08:00:05] ── pornesc actualizarea ──
+  ! nu am putut initializa sesiunea: HTTP Error 403: Forbidden
+  ! HTTP Error 403: Forbidden (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 403: Forbidden (incercarea 2/5), reincerc in 10s
+  ! nu am putut initializa sesiunea: HTTP Error 403: Forbidden
+  ! HTTP Error 403: Forbidden (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 403: Forbidden (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 403: Forbidden (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 403: Forbidden
+[2026-12-22 08:02:22] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-22 08:02:22] Colectarea a eșuat (cod 1).
+[2026-12-22 16:00:01] ── pornesc actualizarea ──
+  ! nu am putut initializa sesiunea: HTTP Error 403: Forbidden
+  ! HTTP Error 403: Forbidden (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 403: Forbidden (incercarea 2/5), reincerc in 10s
+  ! nu am putut initializa sesiunea: HTTP Error 403: Forbidden
+  ! HTTP Error 403: Forbidden (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 403: Forbidden (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 403: Forbidden (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 403: Forbidden
+[2026-12-22 16:02:18] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-22 16:02:18] Colectarea a eșuat (cod 1).
+[2026-12-23 08:00:05] ── pornesc actualizarea ──
+  ! nu am putut initializa sesiunea: HTTP Error 403: Forbidden
+  ! HTTP Error 403: Forbidden (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 403: Forbidden (incercarea 2/5), reincerc in 10s
+  ! nu am putut initializa sesiunea: HTTP Error 403: Forbidden
+  ! HTTP Error 403: Forbidden (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 403: Forbidden (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 403: Forbidden (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 403: Forbidden
+[2026-12-23 08:02:21] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-23 08:02:21] Colectarea a eșuat (cod 1).
+[2026-12-23 16:00:05] ── pornesc actualizarea ──
+  ! nu am putut initializa sesiunea: HTTP Error 429: Too Many Requests
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! nu am putut initializa sesiunea: HTTP Error 429: Too Many Requests
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 2/5), reincerc in 10s
+  ! HTTP Error 429: Too Many Requests (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 429: Too Many Requests (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 429: Too Many Requests (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+  50 acte (total unic: 50)
+→ pagina 2/6
+  · sesiune initializata (1 cookie-uri)
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=2&rezultatePerPagina=5: HTTP Error 429: Too Many Requests
+[2026-12-23 16:02:32] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-23 16:02:32] Colectarea a eșuat (cod 1).
+[2026-12-24 08:00:05] ── pornesc actualizarea ──
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 2/5), reincerc in 10s
+  ! nu am putut initializa sesiunea: HTTP Error 429: Too Many Requests
+  ! HTTP Error 429: Too Many Requests (incercarea 3/5), reincerc in 20s
+  ! HTTP Error 429: Too Many Requests (incercarea 4/5), reincerc in 40s
+  ! HTTP Error 429: Too Many Requests (incercarea 5/5), reincerc in 60s
+Baza existenta: 2945 acte
+→ pagina 1/6
+  · sesiune initializata (1 cookie-uri)
+Traceback (most recent call last):
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 633, in <module>
+    main()
+    ~~~~^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 558, in main
+    acts = scrape()
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 474, in scrape
+    chunks = split_items(fetch(url))
+                         ~~~~~^^^^^
+  File "/Users/radustochita/monitor-legislativ/scripts/scrape.py", line 189, in fetch
+    raise RuntimeError("Nu am putut descarca %s: %s" % (url, last))
+RuntimeError: Nu am putut descarca https://legislatie.just.ro/Public/RezultateCautare?page=1&rezultatePerPagina=5: HTTP Error 429: Too Many Requests
+[2026-12-24 08:02:23] EȘEC: colectarea nu s-a încheiat cu bine; nu public nimic.
+[2026-12-24 08:02:23] Colectarea a eșuat (cod 1).
+[2026-12-24 16:00:05] ── pornesc actualizarea ──
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+  ! HTTP Error 429: Too Many Requests (incercarea 2/5), reincerc in 10s
+  ! HTTP Error 429: Too Many Requests (incercarea 1/5), reincerc in 5s
+Baza existenta: 2945 acte
+→ pagina 1/6
+  · sesiune initializata (1 cookie-uri)
+  50 acte (total unic: 50)
+→ pagina 2/6
+  50 acte (total unic: 100)
+→ pagina 3/6
+  50 acte (total unic: 150)
+→ pagina 4/6
+  50 acte (total unic: 200)
+→ pagina 5/6
+  50 acte (total unic: 250)
+→ pagina 6/6
+  50 acte (total unic: 300)
+
+Text integral: 39 de descarcat (0 in coada)
+  · sesiune initializata (1 cookie-uri)
+  ✓ LEGE 243
+  ✓ LEGE 242
+  ✓ LEGE 241
+  ✓ HOTARARE 1096
+  ✓ HOTARARE 1095
+  ✓ HOTARARE 1094
+  ✓ HOTARARE 1093
+  ✓ LEGE 239
+  ✓ LEGE 240
+  ✓ DECRET 963
+  ✓ LEGE 238
+  ✓ LEGE 237
+  ✓ LEGE 236
+  ✓ LEGE 235
+  ✓ LEGE 234
+  ✓ LEGE 233
+  ✓ LEGE 232
+  ✓ LEGE 231
+  ✓ ORDIN 809
+  ✓ HOTARARE 1091
+  ✓ HOTARARE 1090
+  ✓ ORDIN 2151
+  ✓ ORDIN 807
+  ✓ ORDIN 821
+  ✓ ORDIN 756
+  · sesiune initializata (1 cookie-uri)
+  ✓ HOTARARE 1060
+  ✓ SCHEMA 317360
+  ✓ ORDIN 2128
+  ✓ ORDIN 1068
+  ✓ HOTARARE 1067
+  ✓ HOTARARE 1066
+  ✓ ORD DE URGENTA 59
+  ✓ ORD DE URGENTA 57
+  ✓ REGULAMENT 317644
+  ✓ HOTARARE 1059
+  ✓ HOTARARE 1054
+  ✓ ORDIN 1069
+  ✓ ORDIN 626
+  ✓ HOTARARE 177
+Text integral disponibil pentru 545 acte (0 fisiere eliminate)
+
+3152 acte in baza (207 noi, 0 eliminate prin retentie)
+
+Cele mai relevante acte din aceasta rulare:
+  [10] Muncă și dialog social — ORDIN nr. 1.069 din 10 decembrie 2026
+  [8] Muncă și dialog social — DECIZIA nr. 92 din 12 octombrie 2026
+  [10] Muncă și dialog social — ORDIN nr. 1.018 din 6 noiembrie 2026
+  [8] Protecție socială și pensii — ORDIN nr. 1.277 din 14 septembrie 2026
+  [10] Muncă și dialog social — HOTĂRÂRE nr. 726 din 11 septembrie 2026
+  [9] Protecție socială și pensii — DECIZIA nr. 182 din 26 februarie 2026
+  [8] Muncă și dialog social — DECIZIA nr. 77 din 22 iunie 2026
+  [8] Protecție socială și pensii — ANEXE din 12 august 2026
+  [8] Protecție socială și pensii — ORDIN nr. 197 din 12 august 2026
+  [8] Fiscalitate și buget — ORDIN nr. 685 din 29 mai 2026
+dist/radar-legislativ.html — 1200 acte, 186 cu text integral, 4.64 MB
