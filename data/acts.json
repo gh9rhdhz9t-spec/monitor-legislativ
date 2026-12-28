@@ -1,29 +1,220 @@
 {
- "generated_at": "2026-12-27T14:00:04+00:00",
+ "generated_at": "2026-12-28T14:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 3152,
- "new_this_run": 0,
+ "total": 3162,
+ "new_this_run": 10,
  "pages_scanned": 6,
  "categories": {
-  "Altele": 305,
+  "Afaceri externe și UE": 35,
+  "Protecție socială și pensii": 68,
+  "Agricultură și dezvoltare rurală": 105,
+  "Administrație publică": 417,
+  "Altele": 306,
+  "Justiție și afaceri interne": 391,
+  "Sănătate": 153,
   "Economie, IMM și comerț": 222,
   "Energie și mediu": 426,
-  "Agricultură și dezvoltare rurală": 103,
-  "Justiție și afaceri interne": 390,
   "Fiscalitate și buget": 248,
   "Educație și cercetare": 451,
   "Economie socială": 12,
   "Transporturi și infrastructură": 187,
-  "Protecție socială și pensii": 67,
-  "Administrație publică": 415,
   "Muncă și dialog social": 50,
-  "Sănătate": 152,
   "Cultură, culte și sport": 41,
   "Digitalizare și comunicații": 29,
-  "Afaceri externe și UE": 33,
   "Apărare și securitate națională": 21
  },
  "acts": [
+  {
+   "id": "318033",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-12-21",
+   "titlu": "PROCEDURĂ din 21 decembrie 2026",
+   "descriere": "privind activitatea de supraveghere şi control desfăşurată de personalul cu atribuţii de control din cadrul aparatului propriu al Autorităţii Naţionale pentru Protecţia Consumatorilor şi al structurilor subordonate",
+   "emitenti": [
+    "Autoritatea Națională pentru Protecția Consumatorilor"
+   ],
+   "monitor_nr": "1058",
+   "data_publicare": "2026-12-28",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
+  {
+   "id": "318032",
+   "tip": "ORDIN",
+   "numar": "803",
+   "data_act": "2026-12-21",
+   "titlu": "ORDIN nr. 803 din 21 decembrie 2026",
+   "descriere": "pentru aprobarea Procedurii privind activitatea de supraveghere şi control desfăşurată de personalul cu atribuţii de control din cadrul aparatului propriu al Autorităţii Naţionale pentru Protecţia Consumatorilor şi al structurilor subordonate",
+   "emitenti": [
+    "Autoritatea Națională pentru Protecția Consumatorilor"
+   ],
+   "monitor_nr": "1058",
+   "data_publicare": "2026-12-28",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
+  {
+   "id": "318031",
+   "tip": "ORD DE URGENTA",
+   "numar": "60",
+   "data_act": "2026-12-23",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 60 din 23 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 133/2021 privind gestionarea financiară a fondurilor europene pentru perioada de programare 2021-2027 alocate României din Fondul european de dezvoltare regională, Fondul de coeziune, Fondul social european Plus, Fondul pentru o tranziţie justă",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1056",
+   "data_publicare": "2026-12-24",
+   "data_vigoare": "2026-12-24",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 3,
+   "termeni": [
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
+  {
+   "id": "318030",
+   "tip": "ORDIN",
+   "numar": "351",
+   "data_act": "2026-12-23",
+   "titlu": "ORDIN nr. 351 din 23 decembrie 2026",
+   "descriere": "privind stabilirea cotei pentru decontarea cheltuielilor aferente consumului de energie electrică pentru irigaţii realizat în anul 2026",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "1055",
+   "data_publicare": "2026-12-24",
+   "data_vigoare": "2026-12-24",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
+  {
+   "id": "318029",
+   "tip": "DECIZIE",
+   "numar": "567",
+   "data_act": "2026-12-24",
+   "titlu": "DECIZIE nr. 567 din 24 decembrie 2026",
+   "descriere": "privind încetarea, la cerere, a exercitării, cu caracter temporar, prin detaşare, de către doamna Rodica-Maria Picu a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Agenţiei Naţionale Anti-Doping",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1055",
+   "data_publicare": "2026-12-24",
+   "data_vigoare": "2026-12-24",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
+  {
+   "id": "318028",
+   "tip": "HOTARARE",
+   "numar": "1099",
+   "data_act": "2026-12-23",
+   "titlu": "HOTĂRÂRE nr. 1.099 din 23 decembrie 2026",
+   "descriere": "pentru modificarea Hotărârii Guvernului nr. 366/2025 privind aprobarea încheierii unui contract de concesiune a unor bunuri imobile proprietate publică a statului către Societatea Pirochim Victoria - S.A. şi aprobarea închirierii unor bunuri proprietate publică a statului către Societatea Viromet - S.A.",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1055",
+   "data_publicare": "2026-12-24",
+   "data_vigoare": "2026-12-24",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 4,
+   "termeni": [
+    "concediu",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-28",
+   "are_text": true
+  },
+  {
+   "id": "318027",
+   "tip": "HOTARARE",
+   "numar": "1098",
+   "data_act": "2026-12-23",
+   "titlu": "HOTĂRÂRE nr. 1.098 din 23 decembrie 2026",
+   "descriere": "privind modificarea alineatului (2) al articolului 1 din Hotărârea Guvernului nr. 514/2019 privind înscrierea în inventarul centralizat al bunurilor din domeniul public al statului şi darea în administrarea Ministerului Afacerilor Interne - Inspectoratul pentru Situaţii de Urgenţă \"Horea\" al Judeţului Mureş a unui imobil trecut în proprietatea publică a statului",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1055",
+   "data_publicare": "2026-12-24",
+   "data_vigoare": "2026-12-24",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
+  {
+   "id": "318026",
+   "tip": "DECIZIE",
+   "numar": "556",
+   "data_act": "2026-05-28",
+   "titlu": "DECIZIA nr. 556 din 28 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 144 alin. (2) din Codul de procedură civilă",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1055",
+   "data_publicare": "2026-12-24",
+   "data_vigoare": "2026-12-24",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
+  {
+   "id": "318025",
+   "tip": "DECRET",
+   "numar": "985",
+   "data_act": "2026-12-24",
+   "titlu": "DECRET nr. 985 din 24 decembrie 2026",
+   "descriere": "pentru numirea unui membru în Consiliul de administraţie al Casei Naţionale de Asigurări de Sănătate",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1055",
+   "data_publicare": "2026-12-24",
+   "data_vigoare": "2026-12-24",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-28",
+   "are_text": false
+  },
   {
    "id": "318024",
    "tip": "HOTARARE",
@@ -4490,6 +4681,26 @@
    "scor": 2,
    "termeni": [],
    "first_seen": "2026-12-18",
+   "are_text": false
+  },
+  {
+   "id": "317386",
+   "tip": "ANEXA",
+   "numar": "",
+   "data_act": "2026-12-15",
+   "titlu": "ANEXĂ din 15 decembrie 2026",
+   "descriere": "pentru modificarea anexei la Ordinul ministrului agriculturii și dezvoltării rurale nr. 537/2024 privind aprobarea modalității de implementare, de îndeplinire a criteriilor de eligibilitate, a condițiilor și altor cerințe specifice, inclusiv tipurile de documente justificative, începând cu anul 2025, pentru intervenția DR-06 Bunăstarea animalelor din cadrul Planului strategic PAC 2023-2027 și pentru modificarea art. 3 din Ordinul ministrului agriculturii și dezvoltării rurale nr. 57/2023 privind aprobarea modelelor cererilor de plată pentru intervenția DR-06 - Bunăstarea animalelor din cadrul Planului strategic PAC 2023-2027",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "1032",
+   "data_publicare": "2026-12-17",
+   "data_vigoare": "2026-12-17",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-28",
    "are_text": false
   },
   {
