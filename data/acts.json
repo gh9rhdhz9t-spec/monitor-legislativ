@@ -1,29 +1,780 @@
 {
- "generated_at": "2026-12-30T06:16:42+00:00",
+ "generated_at": "2026-12-30T14:00:04+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 3202,
- "new_this_run": 0,
+ "total": 3237,
+ "new_this_run": 35,
  "pages_scanned": 6,
  "categories": {
-  "Sănătate": 156,
-  "Energie și mediu": 431,
-  "Altele": 307,
-  "Transporturi și infrastructură": 189,
+  "Energie și mediu": 434,
+  "Educație și cercetare": 455,
+  "Economie, IMM și comerț": 227,
+  "Transporturi și infrastructură": 191,
+  "Altele": 311,
+  "Agricultură și dezvoltare rurală": 107,
+  "Sănătate": 159,
+  "Fiscalitate și buget": 274,
+  "Protecție socială și pensii": 69,
+  "Administrație publică": 418,
+  "Justiție și afaceri interne": 398,
+  "Economie socială": 14,
   "Afaceri externe și UE": 36,
-  "Economie socială": 13,
-  "Fiscalitate și buget": 265,
   "Muncă și dialog social": 51,
-  "Justiție și afaceri interne": 396,
-  "Economie, IMM și comerț": 223,
   "Digitalizare și comunicații": 31,
-  "Educație și cercetare": 452,
-  "Protecție socială și pensii": 68,
-  "Agricultură și dezvoltare rurală": 105,
-  "Administrație publică": 417,
   "Cultură, culte și sport": 41,
   "Apărare și securitate națională": 21
  },
  "acts": [
+  {
+   "id": "318111",
+   "tip": "ORDIN",
+   "numar": "86",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 86 din 29 decembrie 2026",
+   "descriere": "privind stabilirea unor măsuri de informare a clienţilor casnici beneficiari ai serviciului universal şi de facilitare a încheierii contractelor de furnizare a energiei electrice în piaţa concurenţială",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Energiei"
+   ],
+   "monitor_nr": "1069",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318110",
+   "tip": "ORDIN",
+   "numar": "6430",
+   "data_act": "2026-12-28",
+   "titlu": "ORDIN nr. 6.430 din 28 decembrie 2026",
+   "descriere": "privind completarea Metodologiei de elaborare, validare, aprobare şi gestionare a standardelor ocupaţionale, aprobată prin Ordinul ministrului educaţiei şi al ministrului muncii şi solidarităţii sociale nr. 6.250/2.156/2022",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1069",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318109",
+   "tip": "ORDIN",
+   "numar": "2015",
+   "data_act": "2026-12-22",
+   "titlu": "ORDIN nr. 2.015 din 22 decembrie 2026",
+   "descriere": "privind completarea Metodologiei de elaborare, validare, aprobare şi gestionare a standardelor ocupaţionale, aprobată prin Ordinul ministrului educaţiei şi al ministrului muncii şi solidarităţii sociale nr. 6.250/2.156/2022",
+   "emitenti": [
+    "Ministerul Muncii, Familiei, Tineretului și Solidarității Sociale"
+   ],
+   "monitor_nr": "1069",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 5,
+   "termeni": [
+    "ministerul muncii"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318108",
+   "tip": "HOTARARE",
+   "numar": "1129",
+   "data_act": "2026-12-29",
+   "titlu": "HOTĂRÂRE nr. 1.129 din 29 decembrie 2026",
+   "descriere": "pentru reaprobarea indicatorilor tehnico-economici ai obiectivului de investiţii \"Sală Polivalentă 5.000 locuri, municipiul Suceava, judeţul Suceava\"",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1069",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318107",
+   "tip": "HOTARARE",
+   "numar": "1128",
+   "data_act": "2026-12-29",
+   "titlu": "HOTĂRÂRE nr. 1.128 din 29 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli rectificat pe anul 2026 al Companiei Naţionale de Administrare a Infrastructurii Rutiere - S.A., aflată sub autoritatea Ministerului Transporturilor şi Infrastructurii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1069",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318106",
+   "tip": "HOTARARE",
+   "numar": "83",
+   "data_act": "2026-11-25",
+   "titlu": "HOTĂRÂRE nr. 83 din 25 noiembrie 2026",
+   "descriere": "privind înfiinţarea Comisiei parlamentare de anchetă pentru verificarea utilizării resurselor Serviciului de Protecţie şi Pază de către fostul prim-ministru al României, Ilie Bolojan",
+   "emitenti": [
+    "Camera Deputaților"
+   ],
+   "monitor_nr": "1069",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "camera deputatilor"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318105",
+   "tip": "PROCEDURA",
+   "numar": "",
+   "data_act": "2026-12-22",
+   "titlu": "PROCEDURĂ din 22 decembrie 2026",
+   "descriere": "privind constituirea, executarea şi restituirea/eliberarea garanţiei financiare prevăzute la art. 19^1 din Regulamentul pentru acordarea licenţelor şi autorizaţiilor în sectorul energiei electrice, aprobat prin Ordinul preşedintelui Autorităţii Naţionale de Reglementare în Domeniul Energiei nr. 6/2025",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Energiei"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318104",
+   "tip": "ORDIN",
+   "numar": "84",
+   "data_act": "2026-12-22",
+   "titlu": "ORDIN nr. 84 din 22 decembrie 2026",
+   "descriere": "pentru aprobarea Procedurii privind constituirea, executarea şi restituirea/eliberarea garanţiei financiare prevăzute la art. 19^1 din Regulamentul pentru acordarea licenţelor şi autorizaţiilor în sectorul energiei electrice, aprobat prin Ordinul preşedintelui Autorităţii Naţionale de Reglementare în Domeniul Energiei nr. 6/2025 , şi pentru modificarea şi completarea unor ordine ale preşedintelui Autorităţii Naţionale de Reglementare în Domeniul Energiei",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Energiei"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318103",
+   "tip": "ORDIN",
+   "numar": "313",
+   "data_act": "2026-12-17",
+   "titlu": "ORDIN nr. 313 din 17 decembrie 2026",
+   "descriere": "privind publicarea efectuării radierii din Registrul general şi din Registrul special Instituţii Financiare Nebancare a Societăţii FONDUL LOCAL DE GARANTARE FOCŞANI IFN - S.A. - FILIALA FNGCIMM",
+   "emitenti": [
+    "Banca Națională a României"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318102",
+   "tip": "ORDIN",
+   "numar": "317",
+   "data_act": "2026-11-17",
+   "titlu": "ORDIN nr. 317 din 17 noiembrie 2026",
+   "descriere": "privind modificarea anexei la Ordinul ministrului educaţiei naţionale şi al ministrului agriculturii şi dezvoltării rurale nr. 4.215/296/2019 pentru aprobarea listei liceelor tehnologice cu profil preponderent agricol",
+   "emitenti": [
+    "Ministerul Agriculturii și Dezvoltării Rurale"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318101",
+   "tip": "ORDIN",
+   "numar": "6305",
+   "data_act": "2026-12-17",
+   "titlu": "ORDIN nr. 6.305 din 17 decembrie 2026",
+   "descriere": "privind modificarea anexei la Ordinul ministrului educaţiei naţionale şi al ministrului agriculturii şi dezvoltării rurale nr. 4.215/296/2019 pentru aprobarea listei liceelor tehnologice cu profil preponderent agricol",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318100",
+   "tip": "ORDIN",
+   "numar": "1346",
+   "data_act": "2026-12-28",
+   "titlu": "ORDIN nr. 1.346 din 28 decembrie 2026",
+   "descriere": "privind modificarea anexei la Ordinul ministrului transporturilor, construcţiilor şi turismului nr. 1.817/2005 pentru aprobarea Instrucţiunilor privind revizia tehnică şi întreţinerea vagoanelor în exploatare nr. 250",
+   "emitenti": [
+    "Ministerul Transporturilor și Infrastructurii"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318099",
+   "tip": "ORDIN",
+   "numar": "2391",
+   "data_act": "2026-12-22",
+   "titlu": "ORDIN nr. 2.391 din 22 decembrie 2026",
+   "descriere": "privind modificarea şi completarea Normelor metodologice de aplicare a Hotărârii Guvernului nr. 521/2023 pentru aprobarea pachetelor de servicii şi a Contractului-cadru care reglementează condiţiile acordării asistenţei medicale, a medicamentelor şi a dispozitivelor medicale, în cadrul sistemului de asigurări sociale de sănătate, aprobate prin Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 1.857/441/2023",
+   "emitenti": [
+    "Casa Națională de Asigurări de Sănătate"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 5,
+   "termeni": [
+    "asigurari sociale",
+    "casa nationala de asigurari de sanatate"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318098",
+   "tip": "ORDIN",
+   "numar": "1024",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 1.024 din 29 decembrie 2026",
+   "descriere": "privind modificarea şi completarea Normelor metodologice de aplicare a Hotărârii Guvernului nr. 521/2023 pentru aprobarea pachetelor de servicii şi a Contractului-cadru care reglementează condiţiile acordării asistenţei medicale, a medicamentelor şi a dispozitivelor medicale, în cadrul sistemului de asigurări sociale de sănătate, aprobate prin Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 1.857/441/2023",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 5,
+   "termeni": [
+    "asigurari sociale",
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318097",
+   "tip": "HOTARARE",
+   "numar": "1106",
+   "data_act": "2026-12-23",
+   "titlu": "HOTĂRÂRE nr. 1.106 din 23 decembrie 2026",
+   "descriere": "privind stabilirea cadrului instituţional şi a unor măsuri pentru punerea în aplicare a Regulamentului (UE) 2023/2.411 al Parlamentului European şi al Consiliului din 18 octombrie 2023 privind protecţia indicaţiilor geografice pentru produsele artizanale şi industriale şi de modificare a Regulamentelor (UE) 2017/1.001 şi (UE) 2019/1.753",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1068",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2027-01-29",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318096",
+   "tip": "DECRET",
+   "numar": "988",
+   "data_act": "2026-12-29",
+   "titlu": "DECRET nr. 988 din 29 decembrie 2026",
+   "descriere": "pentru promulgarea Legii bugetului de stat pe anul 2027",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1067",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318094",
+   "tip": "ORDIN",
+   "numar": "2261",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 2.261 din 29 decembrie 2026",
+   "descriere": "pentru modificarea Normelor metodologice privind încheierea exerciţiului bugetar al anului 2026, aprobate prin Ordinul ministrului finanţelor nr. 1.683/2026",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1066",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318093",
+   "tip": "HOTARARE",
+   "numar": "1126",
+   "data_act": "2026-12-29",
+   "titlu": "HOTĂRÂRE nr. 1.126 din 29 decembrie 2026",
+   "descriere": "pentru aprobarea plăţii unei contribuţii financiare voluntare a României, în 2026, la bugetul Universităţii Internaţionale de Limbă Franceză în Serviciul Dezvoltării Africane, Senghor, din Alexandria, Egipt",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1066",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318092",
+   "tip": "HOTARARE",
+   "numar": "1125",
+   "data_act": "2026-12-29",
+   "titlu": "HOTĂRÂRE nr. 1.125 din 29 decembrie 2026",
+   "descriere": "privind alocarea unei sume din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026, pentru suplimentarea transferurilor din bugetul de stat către bugetul Fondului naţional unic de asigurări sociale de sănătate",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1066",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Protecție socială și pensii",
+   "scor": 6,
+   "termeni": [
+    "asigurari sociale",
+    "alocatie",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318091",
+   "tip": "HOTARARE",
+   "numar": "1124",
+   "data_act": "2026-12-29",
+   "titlu": "HOTĂRÂRE nr. 1.124 din 29 decembrie 2026",
+   "descriere": "privind suplimentarea bugetului Ministerului Justiţiei pe anul 2026 din Fondul de rezervă bugetară la dispoziţia Guvernului, prevăzut în bugetul de stat pe anul 2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1066",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318090",
+   "tip": "HOTARARE",
+   "numar": "1123",
+   "data_act": "2026-12-29",
+   "titlu": "HOTĂRÂRE nr. 1.123 din 29 decembrie 2026",
+   "descriere": "privind numirea doamnei Constantinescu Andreea-Marina în funcţia de prefect al judeţului Ilfov",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1066",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318089",
+   "tip": "ORD DE URGENTA",
+   "numar": "65",
+   "data_act": "2026-12-29",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 65 din 29 decembrie 2026",
+   "descriere": "pentru prorogarea unor termene şi stabilirea unor măsuri în domeniul sănătăţii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1066",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318088",
+   "tip": "ORD DE URGENTA",
+   "numar": "63",
+   "data_act": "2026-12-29",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 63 din 29 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 60/2019 privind reglementarea unor măsuri pentru stingerea unor obligaţii fiscale şi bugetare, precum şi unele măsuri referitoare la obligaţiile de plată aferente împrumuturilor din venituri din privatizare şi împrumuturilor contractate de statul român de la instituţii de credit şi subîmprumutate operatorilor economici, precum şi pentru modificarea unor acte normative",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1066",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318087",
+   "tip": "DECRET",
+   "numar": "989",
+   "data_act": "2026-12-29",
+   "titlu": "DECRET nr. 989 din 29 decembrie 2026",
+   "descriere": "pentru promulgarea Legii bugetului asigurărilor sociale de stat pe anul 2027",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1065",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "asigurari sociale"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318085",
+   "tip": "RECTIFICARE",
+   "numar": "43",
+   "data_act": "2026-10-30",
+   "titlu": "RECTIFICARE nr. 43 din 30 octombrie 2026",
+   "descriere": "referitoare la Ordonanţa de urgenţă a Guvernului nr. 43/2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1065",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318084",
+   "tip": "DECIZIE",
+   "numar": "544",
+   "data_act": "2026-05-28",
+   "titlu": "DECIZIA nr. 544 din 28 mai 2026",
+   "descriere": "referitoare la excepţia de neconstituţionalitate a dispoziţiilor art. 1.024 alin. (1) , (2) , (6) şi (7) din Codul de procedură civilă",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1065",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318083",
+   "tip": "DECRET",
+   "numar": "987",
+   "data_act": "2026-12-29",
+   "titlu": "DECRET nr. 987 din 29 decembrie 2026",
+   "descriere": "privind promulgarea Legii pentru aprobarea plafoanelor unor indicatori specificaţi în cadrul fiscal-bugetar pe anul 2027",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1065",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318081",
+   "tip": "DECIZIE",
+   "numar": "1284",
+   "data_act": "2026-12-29",
+   "titlu": "DECIZIA nr. 1.284 din 29 decembrie 2026",
+   "descriere": "referitoare la obiecţia de neconstituţionalitate a Legii bugetului de stat pe anul 2027",
+   "emitenti": [
+    "Curtea Constituțională"
+   ],
+   "monitor_nr": "1064",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318080",
+   "tip": "ORDIN",
+   "numar": "6306",
+   "data_act": "2026-12-17",
+   "titlu": "ORDIN nr. 6.306 din 17 decembrie 2026",
+   "descriere": "privind aprobarea programei şcolare pentru disciplina \"Cetăţenie digitală. Eu şi lumea digitală - drepturi, alegeri, responsabilităţi\", pentru clasa a VII-a sau clasa a VIII-a, învăţământ gimnazial, disciplină de tip opţional integrat inclus în oferta naţională (CDEOŞ)",
+   "emitenti": [
+    "Ministerul Educației și Cercetării"
+   ],
+   "monitor_nr": "1063",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "ministerul educatiei"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318079",
+   "tip": "ORDIN",
+   "numar": "2173",
+   "data_act": "2026-12-28",
+   "titlu": "ORDIN nr. 2.173 din 28 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Normelor metodologice privind angajarea, lichidarea, ordonanţarea şi plata cheltuielilor bugetare, aprobate prin Ordinul ministrului finanţelor nr. 1.140/2025",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1063",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 4,
+   "termeni": [
+    "angajator",
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318078",
+   "tip": "ORDIN",
+   "numar": "1921",
+   "data_act": "2026-12-17",
+   "titlu": "ORDIN nr. 1.921 din 17 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli rectificat pe anul 2026 pentru Societatea Uzina Mecanică Cugir - S.A. - filiala Companiei Naţionale ROMARM - S.A., aflată sub autoritatea Ministerului Economiei, Digitalizării, Antreprenoriatului şi Turismului",
+   "emitenti": [
+    "Ministerul Muncii, Familiei, Tineretului și Solidarității Sociale"
+   ],
+   "monitor_nr": "1063",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 5,
+   "termeni": [
+    "ministerul muncii"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": true
+  },
+  {
+   "id": "318077",
+   "tip": "ORDIN",
+   "numar": "1922",
+   "data_act": "2026-12-23",
+   "titlu": "ORDIN nr. 1.922 din 23 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli rectificat pe anul 2026 pentru Societatea Uzina Mecanică Cugir - S.A. - filiala Companiei Naţionale ROMARM - S.A., aflată sub autoritatea Ministerului Economiei, Digitalizării, Antreprenoriatului şi Turismului",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1063",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318076",
+   "tip": "ORDIN",
+   "numar": "2105",
+   "data_act": "2026-12-14",
+   "titlu": "ORDIN nr. 2.105 din 14 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli rectificat pe anul 2026 pentru Societatea Uzina Mecanică Cugir - S.A. - filiala Companiei Naţionale ROMARM - S.A., aflată sub autoritatea Ministerului Economiei, Digitalizării, Antreprenoriatului şi Turismului",
+   "emitenti": [
+    "Ministerul Economiei, Digitalizării, Antreprenoriatului și Turismului"
+   ],
+   "monitor_nr": "1063",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "318075",
+   "tip": "HOTARARE",
+   "numar": "1121",
+   "data_act": "2026-12-28",
+   "titlu": "HOTĂRÂRE nr. 1.121 din 28 decembrie 2026",
+   "descriere": "privind aprobarea contribuţiei financiare voluntare a României către mecanismul Prioritised Ukraine Requirements List",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1063",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Economie socială",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
+  {
+   "id": "316387",
+   "tip": "COMUNICAT",
+   "numar": "",
+   "data_act": "2026-12-29",
+   "titlu": "COMUNICAT din 29 decembrie 2026",
+   "descriere": "privind interpretare sintgmei ”o singură locuinţă achiziționată pe timpul carierei” în materia compensării chiriei polițiștilor",
+   "emitenti": [
+    "Înalta Curte de Casație și Justiție"
+   ],
+   "monitor_nr": "0",
+   "data_publicare": "2026-12-29",
+   "data_vigoare": "2026-12-29",
+   "vigoare_text": "",
+   "categorie": "Justiție și afaceri interne",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-30",
+   "are_text": false
+  },
   {
    "id": "318072",
    "tip": "ORDIN",
