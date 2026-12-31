@@ -1,29 +1,555 @@
 {
- "generated_at": "2026-12-30T14:00:04+00:00",
+ "generated_at": "2026-12-31T06:06:56+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 3237,
- "new_this_run": 35,
+ "total": 3261,
+ "new_this_run": 24,
  "pages_scanned": 6,
  "categories": {
-  "Energie și mediu": 434,
-  "Educație și cercetare": 455,
-  "Economie, IMM și comerț": 227,
-  "Transporturi și infrastructură": 191,
-  "Altele": 311,
-  "Agricultură și dezvoltare rurală": 107,
-  "Sănătate": 159,
-  "Fiscalitate și buget": 274,
+  "Educație și cercetare": 457,
+  "Energie și mediu": 438,
+  "Afaceri externe și UE": 37,
+  "Fiscalitate și buget": 275,
+  "Sănătate": 164,
+  "Apărare și securitate națională": 22,
+  "Altele": 314,
+  "Economie, IMM și comerț": 228,
+  "Agricultură și dezvoltare rurală": 108,
+  "Administrație publică": 422,
+  "Transporturi și infrastructură": 192,
   "Protecție socială și pensii": 69,
-  "Administrație publică": 418,
   "Justiție și afaceri interne": 398,
   "Economie socială": 14,
-  "Afaceri externe și UE": 36,
   "Muncă și dialog social": 51,
   "Digitalizare și comunicații": 31,
-  "Cultură, culte și sport": 41,
-  "Apărare și securitate națională": 21
+  "Cultură, culte și sport": 41
  },
  "acts": [
+  {
+   "id": "318141",
+   "tip": "HOTARARE",
+   "numar": "1145",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.145 din 30 decembrie 2026",
+   "descriere": "privind aprobarea Actului adiţional nr. 6/2026 la Licenţa de concesiune nr. 1.577/2000 a activităţii miniere de exploatare a huilei din perimetrul Lupeni Nord, judeţul Hunedoara",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1073",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "concediu",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318140",
+   "tip": "HOTARARE",
+   "numar": "1144",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.144 din 30 decembrie 2026",
+   "descriere": "privind aprobarea Actului adiţional nr. 5/2026 la Licenţa de concesiune nr. 1.571/2000 a activităţii miniere de exploatare a huilei din perimetrul Lonea, judeţul Hunedoara",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1073",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Educație și cercetare",
+   "scor": 4,
+   "termeni": [
+    "concediu",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318139",
+   "tip": "HOTARARE",
+   "numar": "1142",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.142 din 30 decembrie 2026",
+   "descriere": "privind stabilirea cuantumului ajutorului anual pentru acoperirea unei părţi din costul chiriei, energiei electrice şi energiei termice pentru nevoi casnice, cuvenit veteranilor de război şi văduvelor de război, precum şi accidentaţilor de război în afara serviciului ordonat, pentru anul 2026",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1073",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318138",
+   "tip": "ORD DE URGENTA",
+   "numar": "66",
+   "data_act": "2026-12-30",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 66 din 30 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea unor acte normative din domeniul prevenirii şi combaterii traficului şi consumului ilicit de droguri şi a altor substanţe susceptibile de a avea efecte psihoactive",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1073",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 2,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318137",
+   "tip": "ORDIN",
+   "numar": "87",
+   "data_act": "2026-12-30",
+   "titlu": "ORDIN nr. 87 din 30 decembrie 2026",
+   "descriere": "pentru aprobarea bugetului de venituri şi cheltuieli al Autorităţii Naţionale de Reglementare în Domeniul Energiei pe anul 2027 şi a bugetului proiectelor cu finanţare din fonduri externe nerambursabile",
+   "emitenti": [
+    "Autoritatea Națională de Reglementare în Domeniul Energiei"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318136",
+   "tip": "ORDIN",
+   "numar": "3673",
+   "data_act": "2026-12-30",
+   "titlu": "ORDIN nr. 3.673 din 30 decembrie 2026",
+   "descriere": "privind modificarea Ordinului preşedintelui Autorităţii Vamale Române nr. 729/2026 privind aprobarea Procedurii de înregistrare a operatorilor economici care comercializează în sistem en détail produse energetice - benzine, motorine, petrol lampant, gaz petrolier lichefiat, păcură şi biocombustibili, precum şi pentru aprobarea modelului şi conţinutului unor formulare",
+   "emitenti": [
+    "Autoritatea Vamală Română"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318132",
+   "tip": "ORDIN",
+   "numar": "1437",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 1.437 din 29 decembrie 2026",
+   "descriere": "privind modificarea Schemei de ajutor de minimis prevăzute în cadrul Programului \"ELECTRIC UP\" privind finanţarea întreprinderilor mici şi mijlocii şi a operatorilor economici care activează în domeniul HORECA pentru instalarea sistemelor de panouri fotovoltaice pentru producerea de energie electrică cu o putere instalată cuprinsă între 27 kWp şi 150 kWp necesară consumului propriu, a unui sistem de stocare a energiei produse pentru creşterea gradului de autoconsum, a cel puţin o staţie de reîncărcare de minimum 22 kW pentru vehicule electrice şi electrice hibrid plug-in pentru reducerea emisiilor de gaze cu efect de seră în transporturi, prin promovarea infrastructurii pentru vehiculele de transport rutier nepoluant din punct de vedere energetic, precum şi a sistemului alternativ de încălzire/răcire pentru creşterea gradului de utilizare a energiei produse din surse regenerabile în încălzire şi răcire, aprobată prin Ordinul ministrului energiei nr. 1.440/2024",
+   "emitenti": [
+    "Ministerul Energiei"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318131",
+   "tip": "ORDIN",
+   "numar": "2425",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 2.425 din 29 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Normelor de aplicare a prevederilor Ordonanţei de urgenţă a Guvernului nr. 158/2005 privind concediile şi indemnizaţiile de asigurări sociale de sănătate, aprobate prin Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 15/2018/1.311/2017",
+   "emitenti": [
+    "Casa Națională de Asigurări de Sănătate"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 7,
+   "termeni": [
+    "concediu",
+    "asigurari sociale",
+    "indemnizatie",
+    "casa nationala de asigurari de sanatate"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318130",
+   "tip": "ORDIN",
+   "numar": "1094",
+   "data_act": "2026-12-30",
+   "titlu": "ORDIN nr. 1.094 din 30 decembrie 2026",
+   "descriere": "pentru modificarea şi completarea Normelor de aplicare a prevederilor Ordonanţei de urgenţă a Guvernului nr. 158/2005 privind concediile şi indemnizaţiile de asigurări sociale de sănătate, aprobate prin Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 15/2018/1.311/2017",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 7,
+   "termeni": [
+    "concediu",
+    "asigurari sociale",
+    "indemnizatie",
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318129",
+   "tip": "ORDIN",
+   "numar": "2451",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 2.451 din 29 decembrie 2026",
+   "descriere": "privind modificarea anexelor nr. 1 şi 2 la Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 564/499/2021 pentru aprobarea protocoalelor terapeutice privind prescrierea medicamentelor aferente denumirilor comune internaţionale prevăzute în Lista cuprinzând denumirile comune internaţionale corespunzătoare medicamentelor de care beneficiază asiguraţii, cu sau fără contribuţie personală, pe bază de prescripţie medicală, în sistemul de asigurări sociale de sănătate, precum şi denumirile comune internaţionale corespunzătoare medicamentelor care se acordă în cadrul programelor naţionale de sănătate, aprobată prin Hotărârea Guvernului nr. 720/2008 , şi a normelor metodologice privind implementarea acestora",
+   "emitenti": [
+    "Casa Națională de Asigurări de Sănătate"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 5,
+   "termeni": [
+    "asigurari sociale",
+    "casa nationala de asigurari de sanatate"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318128",
+   "tip": "ORDIN",
+   "numar": "1022",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 1.022 din 29 decembrie 2026",
+   "descriere": "privind modificarea anexelor nr. 1 şi 2 la Ordinul ministrului sănătăţii şi al preşedintelui Casei Naţionale de Asigurări de Sănătate nr. 564/499/2021 pentru aprobarea protocoalelor terapeutice privind prescrierea medicamentelor aferente denumirilor comune internaţionale prevăzute în Lista cuprinzând denumirile comune internaţionale corespunzătoare medicamentelor de care beneficiază asiguraţii, cu sau fără contribuţie personală, pe bază de prescripţie medicală, în sistemul de asigurări sociale de sănătate, precum şi denumirile comune internaţionale corespunzătoare medicamentelor care se acordă în cadrul programelor naţionale de sănătate, aprobată prin Hotărârea Guvernului nr. 720/2008 , şi a normelor metodologice privind implementarea acestora",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 5,
+   "termeni": [
+    "asigurari sociale",
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318127",
+   "tip": "ORDIN",
+   "numar": "263",
+   "data_act": "2026-12-18",
+   "titlu": "ORDIN nr. M.263 din 18 decembrie 2026",
+   "descriere": "pentru modificarea pct. g3 al lit. g) din pct. 2 al cap. III din anexa nr. 2 la Statutul studentului militar, aprobat prin Ordinul ministrului apărării naţionale nr. M.162/2024",
+   "emitenti": [
+    "Ministerul Apărării Naționale"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Apărare și securitate națională",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318125",
+   "tip": "ORDIN",
+   "numar": "1013",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 1.013 din 29 decembrie 2026",
+   "descriere": "privind modificarea şi completarea Ordinului ministrului sănătăţii nr. 3.262/2022 pentru aprobarea organizării şi funcţionării unui program-pilot de vaccinare a populaţiei împotriva gripei sezoniere la nivelul farmaciilor comunitare",
+   "emitenti": [
+    "Ministerul Sănătății"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Sănătate",
+   "scor": 4,
+   "termeni": [
+    "ministerul sanatatii"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318124",
+   "tip": "DECIZIE",
+   "numar": "574",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 574 din 30 decembrie 2026",
+   "descriere": "pentru modificarea Deciziei prim-ministrului nr. 305/2023 privind stabilirea componenţei nominale a Comisiei speciale pentru acordarea despăgubirilor",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318123",
+   "tip": "DECIZIE",
+   "numar": "573",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 573 din 30 decembrie 2026",
+   "descriere": "pentru modificarea anexei la Decizia prim-ministrului nr. 350/2022 privind constituirea Comisiei pentru examinarea investiţiilor străine directe CEISD",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318122",
+   "tip": "DECIZIE",
+   "numar": "572",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 572 din 30 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, prin detaşare, de către domnul Dumitru Jeacă a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general adjunct al Ministerului Agriculturii şi Dezvoltării Rurale",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Agricultură și dezvoltare rurală",
+   "scor": 1,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318120",
+   "tip": "DECIZIE",
+   "numar": "570",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 570 din 30 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către doamna Carmen Toderaşc a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Bistriţa-Năsăud",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318119",
+   "tip": "DECIZIE",
+   "numar": "569",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 569 din 30 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, prin detaşare, de către doamna Florela-Antonela Ghiţă a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Municipiul Bucureşti",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici",
+    "detasare"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318117",
+   "tip": "HOTARARE",
+   "numar": "1127",
+   "data_act": "2026-12-29",
+   "titlu": "HOTĂRÂRE nr. 1.127 din 29 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli rectificat pe anul 2026 al Companiei Naţionale de Căi Ferate \"C.F.R.\" - S.A., aflată sub autoritatea Ministerului Transporturilor şi Infrastructurii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318116",
+   "tip": "ORDIN",
+   "numar": "2662",
+   "data_act": "2026-12-29",
+   "titlu": "ORDIN nr. 2.662 din 29 decembrie 2026",
+   "descriere": "privind modificarea şi completarea Schemei de ajutor de stat pentru compensarea costurilor de investiţii necesare pentru dezvoltarea infrastructurii de management al deşeurilor municipale din România, aprobată prin Ordinul ministrului mediului, apelor şi pădurilor nr. 1.541/2022",
+   "emitenti": [
+    "Ministerul Mediului, Apelor și Pădurilor"
+   ],
+   "monitor_nr": "1070",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Energie și mediu",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318115",
+   "tip": "REGULAMENT",
+   "numar": "",
+   "data_act": "2026-12-29",
+   "titlu": "REGULAMENT din 29 decembrie 2026",
+   "descriere": "privind recrutarea, numirea şi promovarea funcţionarilor publici cu statut special din cadrul Departamentului pentru lupta antifraudă - DLAF, precum şi evaluarea performanţelor profesionale individuale ale acestora",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1070",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 5,
+   "termeni": [
+    "functionari publici",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318114",
+   "tip": "ORD DE URGENTA",
+   "numar": "64",
+   "data_act": "2026-12-29",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 64 din 29 decembrie 2026",
+   "descriere": "pentru aprobarea Regulamentului privind recrutarea, numirea şi promovarea funcţionarilor publici cu statut special din cadrul Departamentului pentru lupta antifraudă - DLAF, precum şi evaluarea performanţelor profesionale individuale ale acestora",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1070",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 4,
+   "termeni": [
+    "functionari publici",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318113",
+   "tip": "ORD DE URGENTA",
+   "numar": "62",
+   "data_act": "2026-12-29",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 62 din 29 decembrie 2026",
+   "descriere": "pentru înfiinţarea şi organizarea centrelor de screening, precum şi pentru modificarea şi completarea unor acte normative în domeniul străinilor",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1070",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318112",
+   "tip": "DECRET",
+   "numar": "990",
+   "data_act": "2026-12-30",
+   "titlu": "DECRET nr. 990 din 30 decembrie 2026",
+   "descriere": "privind acordarea calităţii de consilier onorific al Preşedintelui României domnului Năsulea Christian",
+   "emitenti": [
+    "Președintele României"
+   ],
+   "monitor_nr": "1070",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 2,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
   {
    "id": "318111",
    "tip": "ORDIN",
