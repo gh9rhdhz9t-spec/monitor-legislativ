@@ -1,29 +1,228 @@
 {
- "generated_at": "2026-12-31T06:06:56+00:00",
+ "generated_at": "2026-12-31T14:00:05+00:00",
  "source": "https://legislatie.just.ro/Public/RezultateCautare",
- "total": 3261,
- "new_this_run": 24,
+ "total": 3276,
+ "new_this_run": 15,
  "pages_scanned": 6,
  "categories": {
+  "Altele": 316,
+  "Fiscalitate și buget": 280,
+  "Muncă și dialog social": 53,
+  "Transporturi și infrastructură": 193,
+  "Economie, IMM și comerț": 230,
+  "Afaceri externe și UE": 38,
   "Educație și cercetare": 457,
   "Energie și mediu": 438,
-  "Afaceri externe și UE": 37,
-  "Fiscalitate și buget": 275,
   "Sănătate": 164,
   "Apărare și securitate națională": 22,
-  "Altele": 314,
-  "Economie, IMM și comerț": 228,
   "Agricultură și dezvoltare rurală": 108,
-  "Administrație publică": 422,
-  "Transporturi și infrastructură": 192,
+  "Administrație publică": 424,
   "Protecție socială și pensii": 69,
   "Justiție și afaceri interne": 398,
   "Economie socială": 14,
-  "Muncă și dialog social": 51,
   "Digitalizare și comunicații": 31,
   "Cultură, culte și sport": 41
  },
  "acts": [
+  {
+   "id": "318150",
+   "tip": "RECTIFICARE",
+   "numar": "457",
+   "data_act": "2025-05-08",
+   "titlu": "RECTIFICARE nr. 457 din 8 mai 2025",
+   "descriere": "referitoare la Hotărârea Guvernului nr. 457/2025",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1074",
+   "data_publicare": "2026-12-31",
+   "data_vigoare": "2026-12-31",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318149",
+   "tip": "RECTIFICARE",
+   "numar": "418",
+   "data_act": "2025-04-24",
+   "titlu": "RECTIFICARE nr. 418 din 24 aprilie 2025",
+   "descriere": "referitoare la Hotărârea Guvernului nr. 418/2025",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1074",
+   "data_publicare": "2026-12-31",
+   "data_vigoare": "2026-12-31",
+   "vigoare_text": "",
+   "categorie": "Altele",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318148",
+   "tip": "HOTARARE",
+   "numar": "1150",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.150 din 30 decembrie 2026",
+   "descriere": "privind aprobarea rectificării bugetului de venituri şi cheltuieli pe anul 2026 al Regiei Autonome \"Administraţia Patrimoniului Protocolului de Stat\", regie autonomă de interes naţional aflată sub autoritatea Secretariatului General al Guvernului",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1074",
+   "data_publicare": "2026-12-31",
+   "data_vigoare": "2026-12-31",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318147",
+   "tip": "HOTARARE",
+   "numar": "1147",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.147 din 30 decembrie 2026",
+   "descriere": "pentru aprobarea bugetului rectificat de venituri şi cheltuieli pe anul 2026 al Agenţiei Naţionale pentru Locuinţe, instituţie publică aflată sub autoritatea Ministerului Dezvoltării, Lucrărilor Publice şi Administraţiei",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1074",
+   "data_publicare": "2026-12-31",
+   "data_vigoare": "2026-12-31",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318146",
+   "tip": "HOTARARE",
+   "numar": "1143",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.143 din 30 decembrie 2026",
+   "descriere": "privind stabilirea contingentului de lucrători străini nou-admişi pe piaţa muncii din România în anul 2027",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1074",
+   "data_publicare": "2026-12-31",
+   "data_vigoare": "2026-12-31",
+   "vigoare_text": "",
+   "categorie": "Muncă și dialog social",
+   "scor": 6,
+   "termeni": [
+    "piata muncii",
+    "lucratori",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318145",
+   "tip": "HOTARARE",
+   "numar": "1141",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.141 din 30 decembrie 2026",
+   "descriere": "privind aprobarea bugetului de venituri şi cheltuieli rectificat pe anul 2026 al Societăţii de Transport cu Metroul Bucureşti \"METROREX\" - S.A., aflată sub autoritatea Ministerului Transporturilor şi Infrastructurii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1074",
+   "data_publicare": "2026-12-31",
+   "data_vigoare": "2026-12-31",
+   "vigoare_text": "",
+   "categorie": "Transporturi și infrastructură",
+   "scor": 1,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318144",
+   "tip": "ORD DE URGENTA",
+   "numar": "67",
+   "data_act": "2026-12-30",
+   "titlu": "ORDONANŢĂ DE URGENŢĂ nr. 67 din 30 decembrie 2026",
+   "descriere": "privind modificarea şi completarea Legii nr. 108/1999 pentru înfiinţarea şi organizarea Inspecţiei Muncii",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1074",
+   "data_publicare": "2026-12-31",
+   "data_vigoare": "2026-12-31",
+   "vigoare_text": "",
+   "categorie": "Muncă și dialog social",
+   "scor": 4,
+   "termeni": [
+    "inspectia muncii",
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318143",
+   "tip": "DECIZIE",
+   "numar": "575",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 575 din 30 decembrie 2026",
+   "descriere": "privind numirea doamnei Ana-Maria Cătăuţă în funcţia de preşedinte, cu rang de secretar de stat, al Agenţiei Române pentru Investiţii şi Comerţ Exterior",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1073",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 1,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318142",
+   "tip": "HOTARARE",
+   "numar": "1149",
+   "data_act": "2026-12-30",
+   "titlu": "HOTĂRÂRE nr. 1.149 din 30 decembrie 2026",
+   "descriere": "privind numirea unui consul general",
+   "emitenti": [
+    "Guvernul"
+   ],
+   "monitor_nr": "1073",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Afaceri externe și UE",
+   "scor": 3,
+   "termeni": [
+    "guvernul"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
   {
    "id": "318141",
    "tip": "HOTARARE",
@@ -150,6 +349,70 @@
    "vigoare_text": "",
    "categorie": "Energie și mediu",
    "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318135",
+   "tip": "ORDIN",
+   "numar": "2085",
+   "data_act": "2026-12-30",
+   "titlu": "ORDIN nr. 2.085 din 30 decembrie 2026",
+   "descriere": "pentru aprobarea bugetului de venituri şi cheltuieli pe anul 2026 pentru Minprest Serv - S.A.",
+   "emitenti": [
+    "Ministerul Muncii, Familiei, Tineretului și Solidarității Sociale"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 5,
+   "termeni": [
+    "ministerul muncii"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": true
+  },
+  {
+   "id": "318134",
+   "tip": "ORDIN",
+   "numar": "2306",
+   "data_act": "2026-12-30",
+   "titlu": "ORDIN nr. 2.306 din 30 decembrie 2026",
+   "descriere": "pentru aprobarea bugetului de venituri şi cheltuieli pe anul 2026 pentru Minprest Serv - S.A.",
+   "emitenti": [
+    "Ministerul Finanțelor"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 3,
+   "termeni": [
+    "ministerul finantelor"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318133",
+   "tip": "ORDIN",
+   "numar": "1444",
+   "data_act": "2026-12-30",
+   "titlu": "ORDIN nr. 1.444 din 30 decembrie 2026",
+   "descriere": "pentru aprobarea bugetului de venituri şi cheltuieli pe anul 2026 pentru Minprest Serv - S.A.",
+   "emitenti": [
+    "Ministerul Energiei"
+   ],
+   "monitor_nr": "1072",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Fiscalitate și buget",
+   "scor": 2,
    "termeni": [],
    "first_seen": "2026-12-31",
    "are_text": false
@@ -291,6 +554,26 @@
    "are_text": false
   },
   {
+   "id": "318126",
+   "tip": "REGULAMENT",
+   "numar": "11",
+   "data_act": "2026-12-29",
+   "titlu": "REGULAMENT nr. 11 din 29 decembrie 2026",
+   "descriere": "privind înfiinţarea şi funcţionarea conturilor de economii şi de investiţii",
+   "emitenti": [
+    "Autoritatea de Supraveghere Financiară"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2027-01-01",
+   "vigoare_text": "",
+   "categorie": "Economie, IMM și comerț",
+   "scor": 3,
+   "termeni": [],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
    "id": "318125",
    "tip": "ORDIN",
    "numar": "1013",
@@ -376,6 +659,28 @@
    "are_text": false
   },
   {
+   "id": "318121",
+   "tip": "DECIZIE",
+   "numar": "571",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 571 din 30 decembrie 2026",
+   "descriere": "privind exercitarea, cu caracter temporar, de către domnul Horaţiu Coţa a funcţiei publice vacante din categoria înalţilor funcţionari publici de secretar general al Instituţiei Prefectului - Judeţul Cluj",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [
+    "functionari publici"
+   ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
    "id": "318120",
    "tip": "DECIZIE",
    "numar": "570",
@@ -417,6 +722,26 @@
     "functionari publici",
     "detasare"
    ],
+   "first_seen": "2026-12-31",
+   "are_text": false
+  },
+  {
+   "id": "318118",
+   "tip": "DECIZIE",
+   "numar": "568",
+   "data_act": "2026-12-30",
+   "titlu": "DECIZIE nr. 568 din 30 decembrie 2026",
+   "descriere": "privind numirea domnului Adrian-Viorel Dragomir în funcţia de vicepreşedinte, cu rang de subsecretar de stat, al Autorităţii pentru Digitalizarea României, precum şi unele măsuri pentru asigurarea conducerii Autorităţii pentru Digitalizarea României",
+   "emitenti": [
+    "Prim-Ministrul"
+   ],
+   "monitor_nr": "1071",
+   "data_publicare": "2026-12-30",
+   "data_vigoare": "2026-12-30",
+   "vigoare_text": "",
+   "categorie": "Administrație publică",
+   "scor": 1,
+   "termeni": [],
    "first_seen": "2026-12-31",
    "are_text": false
   },
